@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "minimol"
 version = "0.1.0"
-description = "Tiny research models for regulatory DNA, CDS annotation, and molecular property experiments."
+description = "Versioned molecular and biological datasets, compact research models, and training environments."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
@@ -19,10 +19,12 @@ dependencies = [
   "pydantic>=2",
   "pyyaml>=6",
   "tqdm>=4",
+  "requests>=2.31",
   "torch>=2.2",
 ]
 
 [project.optional-dependencies]
+reg-runtime = ["safetensors>=0.4"]
 chem = ["rdkit"]
 serve = ["fastapi>=0.110", "uvicorn>=0.27", "httpx>=0.27"]
 export = ["onnx>=1.16", "onnxruntime>=1.18"]
@@ -33,6 +35,21 @@ dev = ["pytest>=8", "ruff>=0.6", "httpx>=0.27"]
 
 [project.scripts]
 minimol = "minimol.cli:cli"
+minimol-hub = "minimol.hub.__main__:main"
+minimol-studio = "minimol.hub.studio:main"
+minimol-panel = "minimol.hub.panel:main"
+minimol-research = "minimol.research:main"
+minimol-predict = "minimol.runtime:main"
+minimol-predict-v2 = "minimol.runtime_v2:main"
+minimol-cyp = "minimol.cyp_runtime:main"
+minimol-context = "minimol.research_bigsol_flow:main"
+minimol-solv-context = "minimol.solv_context_runtime:main"
+minimol-solv-context-cv = "minimol.solv_context_cv_inference:main"
+minimol-mixture = "minimol.mixture_inference:main"
+minimol-mixture-descriptor = "minimol.mixture_descriptor_inference:main"
+minimol-rna-castillo = "minimol.rna_castillo_inference:main"
+minimol-rna-castillo-q8 = "minimol.rna_castillo_q8:main"
+minimol-rna-castillo-storage = "minimol.rna_castillo_storage:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

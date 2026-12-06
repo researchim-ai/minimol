@@ -1,0 +1,45 @@
+{
+  "jobs": [
+    {
+      "id": "export",
+      "request": {
+        "operation": "rna.bundle.export",
+        "parameters": {
+          "config": "configs/research/rna_bundle_single_v1.json"
+        },
+        "wall_seconds": 60
+      }
+    },
+    {
+      "bindings": {
+        "bundle": "export"
+      },
+      "depends_on": [
+        "export"
+      ],
+      "id": "verify",
+      "request": {
+        "operation": "rna.bundle.verify",
+        "wall_seconds": 30
+      }
+    },
+    {
+      "bindings": {
+        "bundle": "export"
+      },
+      "depends_on": [
+        "export",
+        "verify"
+      ],
+      "id": "benchmark",
+      "request": {
+        "operation": "rna.bundle.benchmark",
+        "wall_seconds": 30
+      }
+    }
+  ],
+  "max_attempts_per_job": 2,
+  "schema_version": "minimol_research_session_v1",
+  "title": "Frozen own RNA -> portable bundle -> verification -> CPU timing",
+  "wall_budget_seconds": 180
+}

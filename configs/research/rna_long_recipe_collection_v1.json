@@ -1,0 +1,9 @@
+{
+  "schema": "minimol_rna_recipe_collection_v1",
+  "protocol": "configs/research/rna_long_recipe_protocol_v1.json",
+  "models": [
+    "artifacts/rna_long_recipe_v1/serial_seed11_agent_run/model",
+    "artifacts/rna_long_recipe_v1/recovery_seed29_agent_run/model",
+    "artifacts/rna_long_recipe_v1/serial_seed47_agent_run/model"
+  ]
+}

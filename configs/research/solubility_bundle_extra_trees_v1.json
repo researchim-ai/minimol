@@ -1,0 +1,10 @@
+{
+  "schema": "minimol_admet_continuous_export_v1",
+  "kind": "extra_trees",
+  "sources": [
+    {
+      "run": "artifacts/solubility_pilot_v1/controls_recovered_agent_run_v2/controls",
+      "report_sha256": "e1fb10a6b4c4befe6a9d2298a6e5e60548549e0ca842ed2c7494575ccba538f8"
+    }
+  ]
+}

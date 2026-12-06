@@ -1,0 +1,34 @@
+{
+  "batch": 1024,
+  "comparison": "same90epoch reference/projected/fixed recipe;normalize across valid positions only",
+  "data_report_sha256": "8cc028f16a44588304d5c889feaeaa71251bfb8338cdd7201706ffefc4d59c1c",
+  "epochs": 90,
+  "heldout_scoring": false,
+  "human_fit": false,
+  "identity": "38a4e2ce9dc318d02a7cbbb7389d65fe6e45c15d467112eb42fa24b43e2e5e8c",
+  "jobs": [
+    {
+      "config": "configs/research/rna_grouped_11_v1.json",
+      "seed": 11,
+      "sha256": "fd624ebdc387e06679b3c62890498e728d0e71c6fd261c4cfb1f39f10a0adab7"
+    },
+    {
+      "config": "configs/research/rna_grouped_29_v1.json",
+      "seed": 29,
+      "sha256": "479246a3ac45b47b2760bda2d2e142d3d15f4140068bc077e805a681f700f8d5"
+    },
+    {
+      "config": "configs/research/rna_grouped_47_v1.json",
+      "seed": 47,
+      "sha256": "c2160943e3c00791b991e09c7e68ea629d74c4f7b5a1a6c8612898774876317d"
+    }
+  ],
+  "lr_sweep": false,
+  "one_architecture_only": true,
+  "parameters": 31681,
+  "primary": "validation meanMAE vs matched714681paramreference;paired suffix-clusterCI upper<0",
+  "prior_test_already_viewed": true,
+  "publication": false,
+  "runtime_sha256": "47ede85c3be5a6b69ae7db49c6e950068d2358aff3389ff4067706c762ac4718",
+  "schema": "minimol_rna_grouped_protocol_v1"
+}

@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "artifacts/cyp_canonical_v1/cyp2c9_substrate_carbonmangels_agent_run/training/report.json": "f426793553ddd843a1d855e4fd56f7e45df283b19b62c4e4aca513a5ed4c0345",
+    "artifacts/cyp_canonical_v1/cyp2c9_veith_agent_run/training/report.json": "c1d6474e6c836c27737b0b0f249f360c1314fb0068b096551b0f28307d345268",
+    "artifacts/cyp_canonical_v1/cyp2d6_substrate_carbonmangels_agent_run/training/report.json": "434b64392fb557a3b0b3b56989745c8b0d26f7b1f549430031cc774f625b2f4e",
+    "artifacts/cyp_canonical_v1/cyp2d6_veith_agent_run/training/report.json": "366e06028d3c708de2c60407db877c7eb62237fe53ab9518dace4e03d348b58f",
+    "artifacts/cyp_canonical_v1/cyp3a4_substrate_carbonmangels_agent_run/training/report.json": "3da7f962fbc9b88f14b18d6bf45431cfc95109b2ea153519d735badf2e1a9136",
+    "artifacts/cyp_canonical_v1/cyp3a4_veith_agent_run/training/report.json": "feb498ea1feb847c328ce5fac5ef6bc9499df954650542793057430db1eece4a",
+    "configs/research/cyp_training_v1.json": "010632e190a6714cdb24454856a9523ab7c795f22354b40f1f4a81ffa6bfa689",
+    "src/minimol/research_cyp_verify.py": "aecd3bbe219984770a1f082be2ff622bbc963ca3f3acdcebea00eb744cf387cf"
+  },
+  "runs": {
+    "cyp2c9_substrate_carbonmangels": "artifacts/cyp_canonical_v1/cyp2c9_substrate_carbonmangels_agent_run/training",
+    "cyp2c9_veith": "artifacts/cyp_canonical_v1/cyp2c9_veith_agent_run/training",
+    "cyp2d6_substrate_carbonmangels": "artifacts/cyp_canonical_v1/cyp2d6_substrate_carbonmangels_agent_run/training",
+    "cyp2d6_veith": "artifacts/cyp_canonical_v1/cyp2d6_veith_agent_run/training",
+    "cyp3a4_substrate_carbonmangels": "artifacts/cyp_canonical_v1/cyp3a4_substrate_carbonmangels_agent_run/training",
+    "cyp3a4_veith": "artifacts/cyp_canonical_v1/cyp3a4_veith_agent_run/training"
+  },
+  "schema": "minimol_cyp_verification_protocol_v1",
+  "training_protocol": "configs/research/cyp_training_v1.json"
+}

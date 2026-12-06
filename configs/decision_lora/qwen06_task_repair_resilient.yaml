@@ -1,0 +1,19 @@
+# New attempt after an interrupted run without recoverable weights.
+# Periodic evaluation/checkpoints; separate from multi-seed confirmation.
+model: artifacts/hf_cache/models--Qwen--Qwen3-0.6B/snapshots/c1899de289a04d12100db370d81485cdf75e47ca
+revision: c1899de289a04d12100db370d81485cdf75e47ca
+initial_adapter: artifacts/decision_stage2_v1/qwen06_choice_lora_seed11/adapter
+rank: 16
+alpha: 32
+dropout: 0.05
+max_length: 512
+batch_size: 1
+accumulation: 16
+lr: 0.00002
+warmup_ratio: 0.05
+epochs: 1
+seed: 11
+max_steps: -1
+eval_steps: 250
+qlora: false
+rslora: false

@@ -1,0 +1,22 @@
+{
+  "members": [
+    {
+      "path": "artifacts/cds_reference_v1/seed11",
+      "report_sha256": "e1e278a26fe923ab89a7f1c1c6472bfcd58f66b856109a68d3946139c9d37b51"
+    },
+    {
+      "path": "artifacts/cds_reference_v1/seed29",
+      "report_sha256": "e4e65eaba74ac581f25d980738863aa8612fdd83f65976f6b0e00b890bb29581"
+    },
+    {
+      "path": "artifacts/cds_reference_v1/seed47",
+      "report_sha256": "98605f1292577f50f725eb6cdb8b63866a3f14bd775ccf1e497126105180f3e1"
+    }
+  ],
+  "schema": "minimol_cds_reference_ensemble_plan_v1",
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ]
+}

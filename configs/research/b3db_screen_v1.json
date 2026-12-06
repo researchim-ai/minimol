@@ -1,0 +1,37 @@
+{
+  "schema": "minimol_b3db_screen_config_v1",
+  "data": "artifacts/b3db_models_v1/data",
+  "data_report_sha256": "25d12c78686a9bcd8c189d9d414628c04c4e5f7ee5be3a5a5f2f39254abc89b6",
+  "code_pins": {
+    "src/minimol/research_b3db_screen.py": "b40be69b33fc96127c435710dff57f65c7571059111340e9a9fb73d78626df2c",
+    "src/minimol/research_b3db_data.py": "3e37a4c423490c4359e0f1b1328d77397807f5b035e10abab5578442f5359d6f",
+    "src/minimol/research_lipo.py": "5c4ccf84f16da314dab0bb5804e5fcb96da785165ec5a6d6512a5879d2dbd382",
+    "src/minimol/data/featurize.py": "bbd7da9ef016fb64cc88717a70b5db3fb2b8208703dcf4dfda5c087a0034ac62",
+    "src/minimol/models/gnn.py": "8c0c4ce28f164c4ab767e09e95a4f69a31b77549cdbb7d242cd423781ac0d03d",
+    "src/minimol/models/blocks.py": "6e00dde6d8bf1e2870cb9c9825a15e56c6bddd2d58f7277a051148b237f62826"
+  },
+  "families": [
+    "count_mlp",
+    "stereo_dmpnn"
+  ],
+  "sizes": [
+    "small",
+    "large"
+  ],
+  "seeds": [
+    11,
+    29
+  ],
+  "fit_seconds": 90,
+  "epochs": 120,
+  "batch_size": 64,
+  "selection": "mean_validation_auroc_across_two_seeds; fixed candidate order breaks ties",
+  "early_stopping": "validation AUROC; minimum 15 complete epochs, patience 10; time cap takes precedence",
+  "eligibility": "at least 5 completed epochs per seed",
+  "loss": "masked BCE logits + 0.2 masked train-standardized logBB MSE",
+  "optimizer": "AdamW lr0.001 weight_decay0.0001 grad_clip5",
+  "holdout_access": false,
+  "external_access": false,
+  "automatic_publication": false,
+  "scope": "fast architecture screen; equal wall time is not equal optimization or convergence"
+}

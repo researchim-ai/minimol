@@ -1,0 +1,21 @@
+{
+  "source_manifest": "configs/models/reg_ensemble_research_v1.json",
+  "cache": "data/processed/malinois_full_author_v1",
+  "source_validation": "artifacts/reg_dual_full_v1/validation_own.npz",
+  "width": 32,
+  "hidden": 64,
+  "epochs": 20,
+  "validation_epochs": [5, 10, 15, 20],
+  "batch_candidates": [4096, 8192, 16384],
+  "lr": 0.0003,
+  "seed": 11,
+  "parameter_cap": 4107183,
+  "memory_cap_gib": 20,
+  "stage_cap_seconds": 600,
+  "mae_gain": 0.0025,
+  "rmse_gain": 0.005,
+  "guard_regression": 0.005,
+  "test_access": false,
+  "published_model_or_targets": false,
+  "authorization": "User corrects objective: own models, not own-plus-Malinois mixture. One own-feature cross-fusion architecture trained on measured full-train labels only; retain old models, no foreign inference component/teacher targets, no test tuning or publication."
+}

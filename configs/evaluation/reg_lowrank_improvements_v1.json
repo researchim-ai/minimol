@@ -1,0 +1,27 @@
+{
+  "anchor_manifest": "configs/models/reg_lowrank_research_anchor_v1.json",
+  "previous_allocation": "artifacts/reg_ensemble_lowrank_v1/allocation.json",
+  "teacher_manifest": "configs/models/reg_ensemble_research_v1.json",
+  "cache": "data/processed/malinois_full_author_v1",
+  "teacher_validation": "artifacts/reg_own_ensemble_benchmark_v1/validation_ensemble.npz",
+  "malinois_validation": "artifacts/reg_validation_gap_v1/predictions.npz",
+  "compact_validation": "artifacts/reg_construct_own_distill_v2/distilled/validation_predictions.npz",
+  "parameter_cap": 2053591,
+  "calibration_rows": 2048,
+  "sensitivity_rows": 512,
+  "repair_rows": 8192,
+  "wide_rows": 32768,
+  "probe_rows": 2048,
+  "ridge": 0.0001,
+  "batch_size": 128,
+  "repair_lr": 0.0001,
+  "seed": 11,
+  "arms": [
+    {"name": "output_sensitive", "allocation": "output_MSE", "repair": "repair", "repair_epochs": 16},
+    {"name": "diverse_repair", "allocation": "previous", "repair": "wide", "repair_epochs": 4}
+  ],
+  "stage_cap_seconds": 900,
+  "precision": "fp32",
+  "automatic_follow_on": false,
+  "test_access": false
+}

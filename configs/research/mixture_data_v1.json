@@ -1,0 +1,18 @@
+{
+  "audit": "artifacts/mixture_source_v1/overlap",
+  "automatic_publication": false,
+  "automatic_training": false,
+  "composition": "canonical component order,convert declared mass basis using RDKit average molar masses,no density inference",
+  "old_model_confirmation": false,
+  "phase_verified": false,
+  "pins": {
+    "artifacts/mixture_source_v1/overlap/report.json": "0e528fa0ebbdeac2e9e995d27c1ec26c768d4c2fd9dbb996e2b3fbca04da2326",
+    "data/raw/mixturesol_v1/report.json": "01689d2c05d830845ba274db0d0aac09150c4a5bb83947c71b505f6d6ba0dc8a",
+    "src/minimol/research_mixture_audit.py": "851c006269cf74d4f39ae8547f07815a13fdf4e48b0362ae094a0a0665e9003d",
+    "src/minimol/research_mixture_data.py": "27f44cd0ec7a2e890d618cf385c0f181650c9aab2ec3cf11b9bae7fe1ab07cd7",
+    "src/minimol/research_mixture_source.py": "db42b0d6447c8368d31899cfb6e92118e200dc88b411ae11b57c8c56713b1da2"
+  },
+  "schema": "minimol_mixture_data_config_v1",
+  "source": "data/raw/mixturesol_v1",
+  "task": "binary_mixture_reported_log_mole_fraction"
+}

@@ -1,0 +1,16 @@
+{
+  "automatic_training": false,
+  "future_test_allowed": false,
+  "old_sample2019_fit_allowed": false,
+  "partition": "artifacts/rna_castillo_partition_v1/data",
+  "pins": {
+    "artifacts/rna_castillo_partition_v1/data/report.json": "d4a6256082887767c83c17f3ab00dd0b2bfc7fc48947d65ba433f1491a054420",
+    "data/raw/rna_castillo2024_v1/report.json": "f4578aade901e4cd455b2caf373f3ba11847fe6408d78429e4e6f7fe049d1681",
+    "src/minimol/research_rna_castillo_data.py": "0eb80433d30f0d9052517c360e5ca4479cdca6e8741d86b399f7bd142e4a8cc3",
+    "src/minimol/research_rna_castillo_partition.py": "9eba863de44dc4163f52c1f3723519792e21993912f5b9c0e39baa9c988de6c6",
+    "src/minimol/research_rna_castillo_source.py": "4781cdd3eb4283260724a9a49293bc7e28e9c38b54388d887eee19bc05e83dce"
+  },
+  "schema": "minimol_rna_castillo_training_data_protocol_v1",
+  "source": "data/raw/rna_castillo2024_v1",
+  "transfer_fit_allowed": false
+}

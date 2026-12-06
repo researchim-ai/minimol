@@ -1,0 +1,19 @@
+{
+  "accumulation": 1,
+  "base_lock": "artifacts/research_sft_v1/qwen05_base_lock.json",
+  "batch_size": 2,
+  "device": "cuda:0",
+  "export": "artifacts/research_sft_pilot_v2/data",
+  "learning_rate": 0.0002,
+  "max_base_parameters": 1000000000,
+  "max_examples": 256,
+  "max_length": 1024,
+  "max_seconds": 180,
+  "max_steps": 160,
+  "rank": 8,
+  "schema_version": "minimol_research_sft_v1",
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ]
+}

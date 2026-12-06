@@ -1,0 +1,9 @@
+{
+  "schema_version": "minimol_research_request_v1",
+  "operation": "rna.recipe.train",
+  "parameters": {
+    "protocol": "configs/research/rna_long_recipe_protocol_v1.json",
+    "seed": "47"
+  },
+  "wall_seconds": 240
+}

@@ -1,0 +1,325 @@
+{
+  "models": [
+    {
+      "family": "regulatory",
+      "id": "minimol-reg-ownpair-3.938m",
+      "manifest": "configs/models/reg_context_pair_benchmarked_v1.json",
+      "manifest_sha256": "cc785e506307d4cc34181e36a139f246f572a50f92ebf65ecba1e6b41a464fad",
+      "notes": "Own inference graph; historical transfer and LOCAL_USE preserved. Not a public release.",
+      "parameters": 3937767,
+      "status": "LOCAL_RESEARCH_WEIGHTS"
+    },
+    {
+      "family": "regulatory",
+      "id": "minimol-reg-standard-3.704m",
+      "manifest": "configs/models/reg_own_standard_v1.json",
+      "manifest_sha256": "73df0c079c4b2805e3f19c772d33f5229e0c419783edcfdecd5df6af6c97a294",
+      "notes": "Own inference graph; historical transfer and LOCAL_USE preserved. Not a public release.",
+      "parameters": 3703733,
+      "status": "LOCAL_RESEARCH_WEIGHTS"
+    },
+    {
+      "family": "regulatory",
+      "id": "minimol-reg-compact-2.054m",
+      "manifest": "configs/models/reg_lowrank_branch_research_v1.json",
+      "manifest_sha256": "6e74dad118d962c1af56d576809eaa9cc7f41a63fb469e49af9bce271403c47c",
+      "notes": "Own inference graph; historical transfer and LOCAL_USE preserved. Not a public release.",
+      "parameters": 2053540,
+      "status": "LOCAL_RESEARCH_WEIGHTS"
+    },
+    {
+      "family": "molecular_property",
+      "id": "minimol-hub-baseline-lipophilicity",
+      "manifest": "artifacts/minimol_hub_v1/lipophilicity/report.json",
+      "manifest_sha256": "b68d90dae5f409b04d75ddb2be0be99b02ae3e5a8fa23c51c90ac39ab3df40e1",
+      "notes": "Fixed train/validation baseline; not a released tiny neural model. Review metrics and group counts.",
+      "parameters": 2060,
+      "status": "DEVELOPMENT_CPU_BASELINE"
+    },
+    {
+      "family": "variant_effect",
+      "id": "minimol-hub-baseline-satmut",
+      "manifest": "artifacts/minimol_hub_v1/satmut/report.json",
+      "manifest_sha256": "394308a57dab9d2f9ca748680e0437801ed31446f536919b434f6183b28bf402",
+      "notes": "Fixed train/validation baseline; not a released tiny neural model. Review metrics and group counts.",
+      "parameters": 2060,
+      "status": "DEVELOPMENT_CPU_BASELINE"
+    },
+    {
+      "family": "single_target_activity",
+      "id": "minimol-hub-baseline-chembl_egfr_ic50",
+      "manifest": "artifacts/minimol_hub_v1/chembl_egfr_ic50/report.json",
+      "manifest_sha256": "19db0e624255400f9aff58a8c0644c623821eab9094b0446de2ff9c538ffbc4c",
+      "notes": "Fixed train/validation baseline; not a released tiny neural model. Review metrics and group counts.",
+      "parameters": 2060,
+      "status": "DEVELOPMENT_CPU_BASELINE"
+    },
+    {
+      "family": "molecular_property",
+      "id": "minimol-mol-small",
+      "manifest": null,
+      "manifest_sha256": null,
+      "notes": "No trained release claimed by this catalog entry.",
+      "parameters": null,
+      "status": "PLANNED"
+    },
+    {
+      "family": "molecule_target",
+      "id": "minimol-bind-multitarget",
+      "manifest": null,
+      "manifest_sha256": null,
+      "notes": "No trained release claimed by this catalog entry.",
+      "parameters": null,
+      "status": "PLANNED"
+    },
+    {
+      "family": "rna",
+      "id": "minimol-rna",
+      "manifest": null,
+      "manifest_sha256": null,
+      "notes": "No trained release claimed by this catalog entry.",
+      "parameters": null,
+      "status": "PLANNED"
+    },
+    {
+      "family": "protein",
+      "id": "minimol-protein",
+      "manifest": null,
+      "manifest_sha256": null,
+      "notes": "No trained release claimed by this catalog entry.",
+      "parameters": null,
+      "status": "PLANNED"
+    },
+    {
+      "family": "molecular_property",
+      "id": "minimol-hub-ames-linear-v2",
+      "manifest": "artifacts/hub_expansion_v2/ames_comparison/linear/report.json",
+      "manifest_sha256": "ebb1109c43098eacb572b99536a4e1d21023734ccc5f708a4e09418a7b66b418",
+      "notes": "Fixed development comparison, no test or deployed-winner claim. ExtraTrees tree node count and bytes are not neural parameter counts.",
+      "parameters": 2060,
+      "status": "DEVELOPMENT_CPU_BASELINE"
+    },
+    {
+      "family": "molecular_property",
+      "id": "minimol-hub-ames-trees-v2",
+      "manifest": "artifacts/hub_expansion_v2/ames_comparison/trees/report.json",
+      "manifest_sha256": "4cf2dfeb8596be3c19bb4e9292b1f2ad6aeee6d30fdb608ab2ac21f1468fe28c",
+      "notes": "Fixed development comparison, no test or deployed-winner claim. ExtraTrees tree node count and bytes are not neural parameter counts.",
+      "parameters": null,
+      "status": "DEVELOPMENT_CPU_BASELINE"
+    },
+    {
+      "family": "single_target_activity",
+      "id": "minimol-hub-egfr-linear-v2",
+      "manifest": "artifacts/hub_expansion_v2/egfr_comparison/linear/report.json",
+      "manifest_sha256": "907d3fafa04495be7d10981deb6cd82c62e052dd26bf9f091e897d172b6c03cb",
+      "notes": "Fixed development comparison, no test or deployed-winner claim. ExtraTrees tree node count and bytes are not neural parameter counts.",
+      "parameters": 2060,
+      "status": "DEVELOPMENT_CPU_BASELINE"
+    },
+    {
+      "family": "single_target_activity",
+      "id": "minimol-hub-egfr-trees-v2",
+      "manifest": "artifacts/hub_expansion_v2/egfr_comparison/trees/report.json",
+      "manifest_sha256": "eacb864457b192518a4f958fedefa88e6f898ebfb0383143bab858d18c97440f",
+      "notes": "Fixed development comparison, no test or deployed-winner claim. ExtraTrees tree node count and bytes are not neural parameter counts.",
+      "parameters": null,
+      "status": "DEVELOPMENT_CPU_BASELINE"
+    },
+    {
+      "family": "molecular_property",
+      "id": "minimol-mol-ames-mlp-561k",
+      "manifest": "artifacts/hub_neural_v1/ames_pinned/report.json",
+      "manifest_sha256": "7c0c751720389b8b3d389461abd6e2bf7f5dc89464d16a83cd7b33639bbd7e10",
+      "notes": "LOCAL_USE; fixed train/validation pilot, no independent test/release claim. See docs/Hub_RNA_Neural_v1.md.",
+      "parameters": 561153,
+      "status": "DEVELOPMENT_NEURAL_PILOT"
+    },
+    {
+      "family": "rna_translation",
+      "id": "minimol-rna-mrl-ridge-521",
+      "manifest": "artifacts/hub_rna_v1/egfp_unmod_rep2/report.json",
+      "manifest_sha256": "47294dd25433d6ff148b651ee2659e334e3bfd4e67862db6548a3e5774f747c9",
+      "notes": "LOCAL_USE; fixed train/validation pilot, no independent test/release claim. See docs/Hub_RNA_Neural_v1.md.",
+      "parameters": 521,
+      "status": "DEVELOPMENT_CPU_BASELINE"
+    },
+    {
+      "family": "molecular_property",
+      "id": "minimol-mol-multitask-297k",
+      "manifest": "artifacts/studio_v1/molecular4_checked/report.json",
+      "manifest_sha256": "f1108ff50779e0c312d1fe5d1ae1b52f9e96d90e570de3080d2b4423766e3598",
+      "notes": "Four endpoint heads; development seed11, matched controls on globally-filtered train; no test/release superiority claim.",
+      "parameters": 296580,
+      "status": "DEVELOPMENT_MULTITASK_PILOT"
+    },
+    {
+      "family": "acquisition_policy",
+      "id": "minimol-acquisition-solubility-v1",
+      "manifest": "artifacts/studio_v1/acquisition_solubility/report.json",
+      "manifest_sha256": "9665b0107cda60b056336135bc28fea8eaec7b65aa98bd7c7c7a15e0a355e488",
+      "notes": "Policy289 parameters on top of frozen296580-parameter predictor. Trained on600 measured-pool episodes; ties predictor greedy at4queries; not an independently superior agent.",
+      "parameters": 289,
+      "status": "DEVELOPMENT_TRAINED_POLICY"
+    },
+    {
+      "family": "molecular_assay_panel",
+      "id": "minimol-tox21-panel-298k",
+      "manifest": "artifacts/tox21_panel_v1/model/report.json",
+      "manifest_sha256": "8ea5b33d4ead96b65fe3bda1c1e75e6ba909c74c86c0f97dddc0cfadbb92277f",
+      "notes": "Fresh12head Tox21 original TRAINING-only archive, own grouped split. Calibration independent from model fit; development only, no clinical/official leaderboard or public release claim.",
+      "parameters": 297612,
+      "status": "DEVELOPMENT_PANEL_PREDICTOR"
+    },
+    {
+      "family": "molecular_assay_panel",
+      "id": "minimol-tox21-raw-ensemble-893k",
+      "manifest": "artifacts/tox21_followup_v2/ensemble3_raw/report.json",
+      "manifest_sha256": "2bc20e71bf3b2a6a2d07f5c11973f9e7c2f15b784a540e72947dc824b2d0e6c2",
+      "notes": "Three297612parameter networks, uniform mean; total892836, not one298k model. All seeds predeclared; raw comparator with no fitted calibration.",
+      "parameters": 892836,
+      "status": "DEVELOPMENT_FIXED_SEED_ENSEMBLE"
+    },
+    {
+      "family": "molecular_assay_panel",
+      "id": "minimol-tox21-calibration-cv-seed11",
+      "manifest": "artifacts/tox21_followup_v2/calibration_seed11/report.json",
+      "manifest_sha256": "2f1007f41c896a41a3daa78a196255405b3c07492b253b5ad4313f945b84228a",
+      "notes": "Fixed seed11 base, calibration-only scaffoldCV identity/temperature/Platt selection. Development Brier slightly worse than raw; experimental, no automatic promotion.",
+      "parameters": 297620,
+      "status": "DEVELOPMENT_CALIBRATION_WRAPPER"
+    },
+    {
+      "family": "molecular_property",
+      "id": "minimol-mol-solubility-141k-v1",
+      "manifest": "artifacts/research_regression_v1/solubility_run/model/model_card.json",
+      "manifest_sha256": "ccf560d16bf25eeedd8d9df964f3e3a7a92d5ddee92620efec98d2ab3e130d8a",
+      "notes": "Fresh compact regression network; full curated train; one development seed,checkpoint selected on validation; matched-feature Ridge control; LOCAL_USE,no publication approval.",
+      "parameters": 140929,
+      "stability": {
+        "path": "artifacts/regression_stability_v1_verified/series/solubility/series_card.json",
+        "scope": "three-seed development confirmation; default seed11 retained",
+        "sha256": "d7ec300baef031ff5ae72bee0b8484246f671ddc49b5dc8f8646b991e8b89e34"
+      },
+      "status": "LOCAL_RESEARCH_CANDIDATE"
+    },
+    {
+      "family": "molecular_property",
+      "id": "minimol-mol-lipophilicity-141k-v1",
+      "manifest": "artifacts/research_regression_v1/lipophilicity_run/model/model_card.json",
+      "manifest_sha256": "265125af2aabe24e1507d102cd335e789a86ab3760a587ffcd30a8adb5d81c79",
+      "notes": "Fresh compact regression network; full curated train; one development seed,checkpoint selected on validation; matched-feature Ridge control; LOCAL_USE,no publication approval.",
+      "parameters": 140929,
+      "stability": {
+        "path": "artifacts/regression_stability_v1_verified/series/lipophilicity/series_card.json",
+        "scope": "three-seed development confirmation; default seed11 retained",
+        "sha256": "037a8167485d62d9d870415ac210c459f3168ce778ee7ef68793f56d78eab9db"
+      },
+      "status": "LOCAL_RESEARCH_CANDIDATE"
+    },
+    {
+      "family": "rna_translation",
+      "id": "minimol-rna-mrl-75k-v1",
+      "manifest": "artifacts/research_regression_v1/rna_run/model/model_card.json",
+      "manifest_sha256": "7c83100db2e0f5b5c4c49950ea8e5d573befbe4a4f4f5a5edce9dcdb0d4b7b54",
+      "notes": "Fresh compact regression network; full curated train; one development seed,checkpoint selected on validation; matched-feature Ridge control; LOCAL_USE,no publication approval.",
+      "parameters": 75393,
+      "stability": {
+        "path": "artifacts/regression_stability_v1_verified/series/rna/series_card.json",
+        "scope": "three-seed development confirmation; default seed11 retained",
+        "sha256": "c14f68833bb8650616e236b769a7d86642ff6e74acf342dd1125e9a5fd5bb121"
+      },
+      "status": "LOCAL_RESEARCH_CANDIDATE"
+    },
+    {
+      "family": "rna_translation",
+      "id": "minimol-rna-seq-40k-v1",
+      "manifest": "artifacts/rna_sequence_encoder_v1/train_agent_run/model/model_card.json",
+      "manifest_sha256": "3c5f1bfeb40c4b554b500faef99e71d8987448f09e5fbace8c1a8fbd7e54649a",
+      "notes": "Own 40065param directional50nt CNN; fixed seeds11/29/47 on same full train/validation; development checkpoint selection; LOCAL_USE,fixed assay/cell/chemistry,no public release.",
+      "parameters": 40065,
+      "stability": {
+        "path": "artifacts/rna_encoder_stability_v1/train_agent_run/series/series_card.json",
+        "scope": "three-seed development confirmation; default seed11 retained; not independent test",
+        "sha256": "68befb0f81266ef56bee18e2ccfe75f2c9fb17fc3d07366badc48651698d32b5"
+      },
+      "status": "LOCAL_RESEARCH_CANDIDATE"
+    },
+    {
+      "context_metadata_correction": {
+        "evidence": "LICENSES/Sample2019_Replicate1_Attribution.md",
+        "legacy_contract_cell": "HEK293",
+        "primary_cell": "HEK293T",
+        "scope": "exactGEOaccession435/436 only;frozenoldcontractsunchanged;not a generalcellalias"
+      },
+      "family": "rna_translation",
+      "id": "minimol-rna-seq-40k-long-v1",
+      "manifest": "artifacts/rna_long_recipe_v1/serial_seed11_agent_run/model/model_card.json",
+      "manifest_sha256": "3fa50881f1f86282de092adb8ffbaef2d3c8fc29231d68bfafa9805b3a2197a0",
+      "notes": "Same40065paramCNN,30epochs;own24456rowhashholdoutmeanMAE.386039 vs originalCNN.411501;6.19%lower;LOCAL_USE,no external/SOTA/public release claim. Old models preserved.",
+      "parameters": 40065,
+      "stability": {
+        "path": "artifacts/rna_long_recipe_v1/summarize_agent_run/summary/report.json",
+        "scope": "three fixed seeds,development and locked own holdout;default11,not ensemble",
+        "sha256": "fdef5844f08ce57417e1b0c81920fb5477b1f357440a94f53c141c762a281cc8"
+      },
+      "status": "LOCAL_RESEARCH_CANDIDATE",
+      "transfer_evaluation": {
+        "mean_mae": 1.8312324629438959,
+        "original_cnn_mean_mae": 1.8283833005031946,
+        "path": "artifacts/rna_transfer_v3/evaluate_agent_run/evaluation/report.json",
+        "rows": 840,
+        "scope": "same study/differentreplicate,all source raw exact/Hamming1 excluded;smallselectedsubset,not externalmodelbenchmark;no fit/calibration",
+        "sha256": "bd847b502b95b618f923678cfd09a8e306d4edec35cb41d50bb5c51ed34d0ff7",
+        "status": "NO_CONFIRMED_TRANSFER_GAIN"
+      }
+    },
+    {
+      "comparison": {
+        "path": "artifacts/rna_author_benchmark_v1/evaluate_agent_run/evaluation/report.json",
+        "scope": "one seed3epochs,matched260ktrain/20ktest,authorstyleties;not originalOptimusmodel",
+        "sha256": "c84f84e144c76b3ed62844108580da946b71b6acda3cf4da52c1a7c6d7faaa4e"
+      },
+      "family": "rna_translation",
+      "id": "minimol-rna-rep1-rank-40k-v1",
+      "manifest": "artifacts/rna_author_benchmark_v1/small_agent_run/model/model_card.json",
+      "manifest_sha256": "2ddf78b3ef833b46ac3f9c872b47951514b159e67e7658c04f812b40159dd3ae",
+      "notes": "Fresh correctreplicate1 model;author-style rank comparison,not official IDs/SOTA;LOCAL_USE. Own40k architecture.",
+      "parameters": 40065,
+      "status": "LOCAL_RESEARCH_CANDIDATE"
+    },
+    {
+      "comparison": {
+        "path": "artifacts/rna_author_benchmark_v1/evaluate_agent_run/evaluation/report.json",
+        "scope": "one seed3epochs,matched260ktrain/20ktest,authorstyleties;not originalOptimusmodel",
+        "sha256": "c84f84e144c76b3ed62844108580da946b71b6acda3cf4da52c1a7c6d7faaa4e"
+      },
+      "family": "rna_translation",
+      "id": "reference-optimus-style-rank-475k-v1",
+      "manifest": "artifacts/rna_author_benchmark_v1/reference_agent_run/model/model_card.json",
+      "manifest_sha256": "764dc5c31c1b11f7f5fc1dbaeb59dcaea0346c74d7040a9d5aabab1ca95ae301",
+      "notes": "Fresh correctreplicate1 model;author-style rank comparison,not official IDs/SOTA;LOCAL_USE. Independent published-architecture reference,not own architectural invention or imported GPL code/weights.",
+      "parameters": 474681,
+      "status": "LOCAL_REFERENCE_BASELINE"
+    },
+    {
+      "comparison": {
+        "path": "artifacts/rna_development_v1/summarize_agent_run/summary/report.json",
+        "sha256": "9dd31906603506fb4c0669e13c6a3b6b05be2d5664f2eb6d2ebec6c337409590"
+      },
+      "family": "rna_translation",
+      "id": "minimol-rna-gated37k-dev-v1",
+      "manifest": "artifacts/rna_development_v1/gated37k_agent_run/model/model_card.json",
+      "manifest_sha256": "77f23f94ac6dc2f7323fa127073b7d1f6fe406447a3f5066d9bf013ecde9d752",
+      "notes": "Own37153paramgatedCNN;gain retained onfixed3seeds:meanvalidationMAE.292989 vs same30epochOptimus-style.333434(12.13%lower). Same previouslyselecteddevelopment,not independenttest/SOTA/originalpublishedweights. Default11andmanifestunchanged;LOCAL_USE.",
+      "parameters": 37153,
+      "stability": {
+        "path": "artifacts/rna_confirmation_v1/summarize_agent_run/summary/series_card.json",
+        "scope": "fixedseed11/29/47,samedevelopment;meanMAE.292989 vsreference.333434;defaultseed11unchanged,noensemble orindependenttestclaim",
+        "sha256": "deadf558fe7bd893d6490e6f79c310af5625c6ac263ff44c5c2b60db942da18f"
+      },
+      "status": "LOCAL_DEVELOPMENT_CANDIDATE"
+    }
+  ],
+  "schema": "minimol_model_series_v1"
+}

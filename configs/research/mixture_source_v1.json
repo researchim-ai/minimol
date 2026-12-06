@@ -1,0 +1,10 @@
+{
+  "files": [
+    "MixtureSolDB.csv"
+  ],
+  "metadata": "artifacts/mixture_source_candidates_v1/18660057.json",
+  "metadata_sha256": "66f2860931a50d5e503f620f5b4fcc0872d380c7c066c6f1d215783155ffe191",
+  "raw": "data/raw/mixturesol_v1",
+  "record": 18660057,
+  "schema": "minimol_mixture_source_config_v1"
+}

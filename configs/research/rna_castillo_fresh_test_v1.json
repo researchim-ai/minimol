@@ -1,0 +1,79 @@
+{
+  "all_finite_targets_required": true,
+  "all_six_seeds_reported": true,
+  "automatic_publication": false,
+  "bootstrap_draws": 1000,
+  "bootstrap_seed": 20261206,
+  "data": "artifacts/rna_castillo_training_v1/prepare_agent_run/data",
+  "models": [
+    {
+      "family": "gated37k",
+      "run": "artifacts/rna_castillo_continue_v1/seed11_agent_run/model",
+      "seed": 11
+    },
+    {
+      "family": "gated37k",
+      "run": "artifacts/rna_castillo_continue_v1/seed29_agent_run/model",
+      "seed": 29
+    },
+    {
+      "family": "gated37k",
+      "run": "artifacts/rna_castillo_continue_v1/seed47_agent_run/model",
+      "seed": 47
+    },
+    {
+      "family": "reference475k",
+      "run": "artifacts/rna_castillo_train_v1/reference475k_seed11_chunk0/model",
+      "seed": 11
+    },
+    {
+      "family": "reference475k",
+      "run": "artifacts/rna_castillo_train_v1/reference475k_seed29_chunk0/model",
+      "seed": 29
+    },
+    {
+      "family": "reference475k",
+      "run": "artifacts/rna_castillo_train_v1/reference475k_seed47_chunk0/model",
+      "seed": 47
+    }
+  ],
+  "no_future_retuning": true,
+  "pins": {
+    "LICENSES/CastilloHair2024_New_Only_Training_Review_v1.md": "52e94c22b4fe8faa495bc5f781ba30c436e3911421754e720bdb3b44fd940697",
+    "artifacts/rna_castillo_continue_v1/seed11_agent_run/model/model.pt": "a25af019e0e9c6c0546dfa4ef5766f597df71c3d0bc2e1a61ab73b0477aeb19d",
+    "artifacts/rna_castillo_continue_v1/seed11_agent_run/model/normalization.json": "8d91688faeebda67774006c69507f66f94db9e7635cdc3066389aced746eae7d",
+    "artifacts/rna_castillo_continue_v1/seed11_agent_run/model/report.json": "92a19d14392122d7a3bb98b8cccc46a372a16aa40ddf512aaff41522842db1f2",
+    "artifacts/rna_castillo_continue_v1/seed29_agent_run/model/model.pt": "07c9fff57a1e53271f1d1c2109719bd026326b4dee73d17d4e56cf53245c0537",
+    "artifacts/rna_castillo_continue_v1/seed29_agent_run/model/normalization.json": "8d91688faeebda67774006c69507f66f94db9e7635cdc3066389aced746eae7d",
+    "artifacts/rna_castillo_continue_v1/seed29_agent_run/model/report.json": "b9c1a4ec02572f46e35098e937f531e47b5d29af5f7b628cf549608fec50ac51",
+    "artifacts/rna_castillo_continue_v1/seed47_agent_run/model/model.pt": "b697ef1aef80791b6c0b161bafab78bd7b6ffd65aaf2c7bc4d46dd0c193aac93",
+    "artifacts/rna_castillo_continue_v1/seed47_agent_run/model/normalization.json": "8d91688faeebda67774006c69507f66f94db9e7635cdc3066389aced746eae7d",
+    "artifacts/rna_castillo_continue_v1/seed47_agent_run/model/report.json": "15f2a40ce99ccc48176802ef89e427499f9df8152e7d09508da030dfdbb3e1d6",
+    "artifacts/rna_castillo_continue_v1/verify_agent_run/verification/report.json": "772d860c9bea910678c551a7bae788142bbf75b6987d51aefe5974ffe4e1c412",
+    "artifacts/rna_castillo_train_v1/reference475k_seed11_chunk0/model/model.pt": "4193ae9e0493e460f7bb12538a104fa288ffca35e1d2ed73ff4e2c2fa16260fb",
+    "artifacts/rna_castillo_train_v1/reference475k_seed11_chunk0/model/normalization.json": "8d91688faeebda67774006c69507f66f94db9e7635cdc3066389aced746eae7d",
+    "artifacts/rna_castillo_train_v1/reference475k_seed11_chunk0/model/report.json": "8fefe2c079a7ec5fcd1de9930788df855eb6c36e904da016f76db6867cb7627b",
+    "artifacts/rna_castillo_train_v1/reference475k_seed29_chunk0/model/model.pt": "e90a00119e6f73fcb9ff215f91ec7112a0f5fa0b74c216cc1be0be7e78d37ac2",
+    "artifacts/rna_castillo_train_v1/reference475k_seed29_chunk0/model/normalization.json": "8d91688faeebda67774006c69507f66f94db9e7635cdc3066389aced746eae7d",
+    "artifacts/rna_castillo_train_v1/reference475k_seed29_chunk0/model/report.json": "d8b884f0ad11b34d161e1662431be6f580caaa5e49c1b90bcf94494fa25f565d",
+    "artifacts/rna_castillo_train_v1/reference475k_seed47_chunk0/model/model.pt": "0282fd3a133c581b98d78361e4f04e05521668069b69111db4bff452dd28d169",
+    "artifacts/rna_castillo_train_v1/reference475k_seed47_chunk0/model/normalization.json": "8d91688faeebda67774006c69507f66f94db9e7635cdc3066389aced746eae7d",
+    "artifacts/rna_castillo_train_v1/reference475k_seed47_chunk0/model/report.json": "6a8d9220c181da9112264fc5a7f02444c09878ac043022f3f89d4d73b6e4c8e8",
+    "artifacts/rna_castillo_train_v1/verify_agent_run/verification/report.json": "69ded0bbbf578288de6e3e716ca0e1320c9511e5c5890e18a591643c3161050a",
+    "artifacts/rna_castillo_training_v1/prepare_agent_run/data/report.json": "7735f5e595de1bbdff25c530a7c79089e6209727c7848b675fd1db356a4cea4a",
+    "configs/research/rna_castillo_continuation_v1.json": "d65ff157bd4758a1e06b5dac744c5043d7d652ca4d653b158abf1a3197f8478a",
+    "configs/research/rna_castillo_fresh_training_v1.json": "066b5f6ed01d94866e1c9c089f853b45a3acaa4e1f767e3ed2f9afd9321dfeba",
+    "data/raw/rna_castillo2024_v1/report.json": "f4578aade901e4cd455b2caf373f3ba11847fe6408d78429e4e6f7fe049d1681",
+    "src/minimol/research_rna_castillo_eval.py": "3e9656811890153f5572adcc7e46c214bdf533fcba3e5dcaba45c64b8a0e3a9a",
+    "src/minimol/research_rna_castillo_fresh_eval.py": "8979ac9d0c1ee6adc5c552344268f496ff668c81810527b10c169b411a400e5d",
+    "src/minimol/research_rna_castillo_partition.py": "9eba863de44dc4163f52c1f3723519792e21993912f5b9c0e39baa9c988de6c6",
+    "src/minimol/research_rna_castillo_source.py": "4781cdd3eb4283260724a9a49293bc7e28e9c38b54388d887eee19bc05e83dce"
+  },
+  "primary_cohort": "n50",
+  "primary_metric": "paired suffix-group bootstrap MAE delta,fixed arithmetic mean of three models per family",
+  "schema": "minimol_rna_castillo_fresh_test_protocol_v1",
+  "scope": "same experimental context,source group allocation reserved before MRL decoding;not independent lab,not original-author weights comparison",
+  "secondary_cohort": "n25",
+  "selection": "completed1..90 gated /1..30reference;lowest pooled VAL MAE eachseed;selected before any future target numeric decoding",
+  "source": "data/raw/rna_castillo2024_v1"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "minimol_b3db_assessment_config_v1",
+  "screen": "artifacts/b3db_models_v1/screen",
+  "screen_report_sha256": "124c4a756f47bbe5580e4ab7517a05fb5e6d4e46c8be7b2bdf6dedb71b18d4e7",
+  "confirmation": "artifacts/b3db_models_v1/confirmation",
+  "confirmation_report_sha256": "efb19efcb8240a3b8d123f1b841177fe2da72c8a4bb4cd576aed2c5a72f6d5ae",
+  "code_sha256": "75bab88eceda260c7a8087620e073350474c65108cc272ece12eb06765820624",
+  "primary": "seed11_single_minus_extra_trees_auroc",
+  "bootstrap_repeats": 1000,
+  "acceptance": "primary paired family bootstrap 95%CI lower bound >0; one primary comparison",
+  "secondary": "fixed 3-seed equal-mean ensemble;logistic;AP;Brier;auxiliary logBB MAE",
+  "external_scored": false,
+  "holdout_tuning_allowed": false,
+  "automatic_publication": false
+}

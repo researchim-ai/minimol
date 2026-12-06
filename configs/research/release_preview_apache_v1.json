@@ -1,0 +1,7 @@
+{
+  "schema": "minimol_licensed_preview_config_v1",
+  "base_config": "configs/research/release_preview_v2.json",
+  "base_config_sha256": "a6c327fafa099485a07203dc491981568c6daa03462f06a966868c5d5f98e263",
+  "policy": "configs/rights/model_weights_v1.json",
+  "policy_sha256": "5eebb54418c11d644b0b9ebdb96663ba248fd266f7c78793a378887278255ff1"
+}

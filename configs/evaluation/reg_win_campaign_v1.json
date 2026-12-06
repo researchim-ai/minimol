@@ -1,0 +1,90 @@
+{
+  "status": "PLANNED_NOT_LAUNCHED",
+  "date": "2026-11-26",
+  "plan": "docs/Reg_Win_Plan_2026_11_26.md",
+  "gpu": "0",
+  "budget": {
+    "parent": "artifacts/reg_median_finish_v1",
+    "remaining_seconds": 4757.893528582,
+    "new_allocation_seconds": 0,
+    "proposed_main_campaign_cap_seconds": 86400,
+    "main_campaign_allocated": false,
+    "reset_spent_budget": false
+  },
+  "benchmark": {
+    "train_rows": 627661,
+    "validation_rows": 58811,
+    "test_rows": 62582,
+    "metric": "macro raw log2FC MAE",
+    "malinois_validation_mae": 0.38182421431787156,
+    "malinois_test_mae": 0.3454403067968186,
+    "own_confirmed_test_mae": 0.36114435305686826,
+    "validation_target": 0.37800597217469284,
+    "test_target": 0.3419859037288504,
+    "known_public_test_already_inspected": true,
+    "per_cell_relative_worsening_max": 0.01,
+    "per_stratum_relative_worsening_max": 0.005,
+    "stage_A_self_improvement_alone_opens_test": false
+  },
+  "stages": [
+    {
+      "id": "A",
+      "task": "EMA existing heads + train median, both shuffle seeds",
+      "cap_seconds_proposed": 1200,
+      "head_seeds": [
+        11,
+        23
+      ],
+      "ema_decay": 0.999,
+      "epochs": 16,
+      "stop_after_failed_pair": true
+    },
+    {
+      "id": "B",
+      "task": "paired gap attribution on train-probe/validation, no new train holdout",
+      "cap_seconds_proposed": 600
+    },
+    {
+      "id": "C",
+      "task": "ConstructRegV2 implementation/profile, two parameter budgets",
+      "target_parameter_caps": [
+        2000000,
+        4000000
+      ],
+      "parameters_not_yet_measured": true
+    },
+    {
+      "id": "D",
+      "task": "full training and independent winner encoder seeds",
+      "encoder_seeds": [
+        11,
+        23,
+        47
+      ],
+      "max_epochs": 60,
+      "minimum_epochs_before_patience": 16,
+      "patience": 12,
+      "profile_must_not_rank_quality": true
+    },
+    {
+      "id": "E",
+      "task": "conditional SuRE/PARM novelty audit and measured transfer",
+      "conditional": true,
+      "data_not_training_ready": true
+    },
+    {
+      "id": "F",
+      "task": "conditional own-teacher distillation to 1M/2M",
+      "conditional": true,
+      "requires_teacher_win": true
+    }
+  ],
+  "forbidden": [
+    "relax_completed_run_gates",
+    "test_based_hyperparameter_selection",
+    "repeat_seeds_until_one_wins",
+    "claim_short_rung_is_full_training",
+    "present_teacher_predictions_as_experimental_labels",
+    "implicit_budget_reset"
+  ]
+}

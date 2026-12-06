@@ -1,0 +1,256 @@
+{
+  "scope": "previously inspected public test, no test-based selection",
+  "rows": 62582,
+  "models": [
+    {
+      "key": "compact_anchor",
+      "label": "\u041a\u043e\u043c\u043f\u0430\u043a\u0442\u043d\u0430\u044f",
+      "path": "artifacts/reg_encoder_mix20_benchmark_v1/test_candidate.npz",
+      "parameters": 2053540,
+      "color": "#2563a6",
+      "metrics": {
+        "macro_mae": 0.3435240523807453,
+        "macro_rmse": 0.528100710764423,
+        "macro_pearson": 0.877022669170547,
+        "macro_spearman": 0.824870708898971,
+        "per_cell": {
+          "K562": {
+            "mae": 0.35188801176700896,
+            "rmse": 0.5468947077041216,
+            "pearson": 0.8794386988704335,
+            "spearman": 0.8106756975180629,
+            "bias": -0.03276250994967532
+          },
+          "HepG2": {
+            "mae": 0.3215949146292535,
+            "rmse": 0.4849153335806065,
+            "pearson": 0.8798929055764687,
+            "spearman": 0.8338727542549624,
+            "bias": -0.009611952959051658
+          },
+          "SK-N-SH": {
+            "mae": 0.3570892307459733,
+            "rmse": 0.5524920910085407,
+            "pearson": 0.8717364030647385,
+            "spearman": 0.8300636749238877,
+            "bias": -0.017159378765982707
+          }
+        },
+        "strata": {
+          "weak": {
+            "rows": 32672,
+            "mae": 0.22875162644428257,
+            "rmse": 0.31244600691860513,
+            "per_cell_mae": [
+              0.22140476574736867,
+              0.21911426901299239,
+              0.2457358445724867
+            ]
+          },
+          "moderate": {
+            "rows": 22069,
+            "mae": 0.3564693285363774,
+            "rmse": 0.4815185315037187,
+            "per_cell_mae": [
+              0.3710386589768259,
+              0.33727674360840704,
+              0.3610925830238993
+            ]
+          },
+          "strong": {
+            "rows": 7841,
+            "mae": 0.7853242565278518,
+            "rmse": 1.083537718397784,
+            "per_cell_mae": [
+              0.8416868869972395,
+              0.7044753341973626,
+              0.8098105483889532
+            ]
+          }
+        },
+        "cell_choice_accuracy_untied": 0.6359016969735707,
+        "cell_choice_untied_rows": 62582,
+        "cell_choice_mean_regret": 0.11112551215225339
+      },
+      "interval": {
+        "candidate_minus_reference": -0.0019146729847442654,
+        "descriptive_locus_bootstrap_CI95": [
+          -0.005194753686620213,
+          0.0013109238955200412
+        ],
+        "replicates": 2000,
+        "loci": 20944,
+        "rows": 62582,
+        "scope": "exploratory paired interval; no correction for prior adaptive development"
+      },
+      "prediction_sha256": "d985ee9b0f49c4f20c9230e9500b4ccd965c9d6e6700a0e553c0f3db931d53c9"
+    },
+    {
+      "key": "malinois",
+      "label": "Malinois",
+      "path": "artifacts/reg_dual_public_benchmark_v1/test_malinois.npz",
+      "parameters": 4107183,
+      "color": "#575757",
+      "metrics": {
+        "macro_mae": 0.34543872536548953,
+        "macro_rmse": 0.5187283707073517,
+        "macro_pearson": 0.8838977695707522,
+        "macro_spearman": 0.8248666859243863,
+        "per_cell": {
+          "K562": {
+            "mae": 0.3538328778715851,
+            "rmse": 0.5417722226361205,
+            "pearson": 0.8843951277160751,
+            "spearman": 0.8105288029469426,
+            "bias": -0.029546755890704258
+          },
+          "HepG2": {
+            "mae": 0.32273304376636025,
+            "rmse": 0.4737311550546941,
+            "pearson": 0.888295674647392,
+            "spearman": 0.8336357676912707,
+            "bias": -0.003752797063647661
+          },
+          "SK-N-SH": {
+            "mae": 0.35975025445852316,
+            "rmse": 0.5406817344312405,
+            "pearson": 0.8790025063487894,
+            "spearman": 0.8304354871349455,
+            "bias": 0.005676154656482289
+          }
+        },
+        "strata": {
+          "weak": {
+            "rows": 32672,
+            "mae": 0.24484779674675655,
+            "rmse": 0.3303570374737141,
+            "per_cell_mae": [
+              0.23511524024959926,
+              0.23440611781454737,
+              0.265022032176123
+            ]
+          },
+          "moderate": {
+            "rows": 22069,
+            "mae": 0.34119700595541114,
+            "rmse": 0.4582616156277656,
+            "per_cell_mae": [
+              0.3537084335389376,
+              0.3230053020075557,
+              0.3468772823197402
+            ]
+          },
+          "strong": {
+            "rows": 7841,
+            "mae": 0.7765211543276452,
+            "rmse": 1.0535116696303037,
+            "per_cell_mae": [
+              0.8488576219555952,
+              0.6900087557383904,
+              0.7906970852889502
+            ]
+          }
+        },
+        "cell_choice_accuracy_untied": 0.6405196382346362,
+        "cell_choice_untied_rows": 62582,
+        "cell_choice_mean_regret": 0.10438399297148505
+      },
+      "interval": {
+        "candidate_minus_reference": 0.0,
+        "descriptive_locus_bootstrap_CI95": [
+          0.0,
+          0.0
+        ],
+        "replicates": 2000,
+        "loci": 20944,
+        "rows": 62582,
+        "scope": "exploratory paired interval; no correction for prior adaptive development"
+      },
+      "prediction_sha256": "1ed42b6d5f73e5137181aa15f722cb9759b8b9797699642e75e019f5aa464112"
+    },
+    {
+      "key": "mixture",
+      "label": "\u0421\u043c\u0435\u0441\u044c \u0441 Malinois",
+      "path": "artifacts/reg_dual_public_benchmark_v1/test_mixture.npz",
+      "parameters": 7810916,
+      "color": "#b26a17",
+      "metrics": {
+        "macro_mae": 0.3290762983049201,
+        "macro_rmse": 0.500392482149922,
+        "macro_pearson": 0.8923888795491903,
+        "macro_spearman": 0.8391452213794887,
+        "per_cell": {
+          "K562": {
+            "mae": 0.3372427641833265,
+            "rmse": 0.521247399842094,
+            "pearson": 0.8933884373602415,
+            "spearman": 0.8246405468837745,
+            "bias": -0.03259619078294538
+          },
+          "HepG2": {
+            "mae": 0.30726653327027537,
+            "rmse": 0.4567027476253538,
+            "pearson": 0.896391766981991,
+            "spearman": 0.8488974584536805,
+            "bias": -0.008330281251676777
+          },
+          "SK-N-SH": {
+            "mae": 0.34271959746115843,
+            "rmse": 0.5232272989823182,
+            "pearson": 0.8873864343053388,
+            "spearman": 0.843897658801011,
+            "bias": -0.0074117626510871015
+          }
+        },
+        "strata": {
+          "weak": {
+            "rows": 32672,
+            "mae": 0.22829214056243963,
+            "rmse": 0.3087265327639341,
+            "per_cell_mae": [
+              0.22058889101454837,
+              0.21811898514532174,
+              0.24616854552744877
+            ]
+          },
+          "moderate": {
+            "rows": 22069,
+            "mae": 0.32861474797881435,
+            "rmse": 0.4420544284586516,
+            "per_cell_mae": [
+              0.34095074503351686,
+              0.3102447315368479,
+              0.3346487673660784
+            ]
+          },
+          "strong": {
+            "rows": 7841,
+            "mae": 0.7503243477768178,
+            "rmse": 1.0290546909646647,
+            "per_cell_mae": [
+              0.8128815748946476,
+              0.6703455837477013,
+              0.7677458846881045
+            ]
+          }
+        },
+        "cell_choice_accuracy_untied": 0.6501390176088971,
+        "cell_choice_untied_rows": 62582,
+        "cell_choice_mean_regret": 0.10008893137796979
+      },
+      "interval": {
+        "candidate_minus_reference": -0.016362427060569413,
+        "descriptive_locus_bootstrap_CI95": [
+          -0.017962274204752014,
+          -0.014788528254207348
+        ],
+        "replicates": 2000,
+        "loci": 20944,
+        "rows": 62582,
+        "scope": "exploratory paired interval; no correction for prior adaptive development"
+      },
+      "prediction_sha256": "f05e96e99e10cbcf1c8338cf06046a2f6fd044bd22363d2248646ddad24c5fad"
+    }
+  ],
+  "benchmark_sha256": "1c42d5fcc3c6357ac5cc499c22d75d435cca1fe47b2834d8a724c057d568fe18"
+}

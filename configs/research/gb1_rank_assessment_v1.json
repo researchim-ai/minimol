@@ -1,0 +1,22 @@
+{
+  "schema": "minimol_gb1_rank_assessment_config_v1",
+  "screen": "artifacts/gb1_rank_v1/screen",
+  "screen_report_sha256": "6c4d85a79dcaf6a53796a19f6911a5ebe0da115cca3716a45c0ac35380f2e5db",
+  "protocol": "configs/research/gb1_rank_protocol_v1.json",
+  "baseline_assessment": "artifacts/gb1_release_v1/assessment_agent_run/assessment",
+  "baseline_report_sha256": "87e415c7a3e4f5c0c5396c89fd9bafd566e5c7366981696c9c77f901e58d1cdf",
+  "bundles": {
+    "single": {
+      "path": "artifacts/gb1_rank_v1/single",
+      "sha256": "da0c9f99291b0e9f2feadd1d18f2e509c01e2fa42dd085d6641e6242037e8c89"
+    },
+    "ensemble": {
+      "path": "artifacts/gb1_rank_v1/ensemble",
+      "sha256": "15fc1e2ceffd17ee9dc480b90ed35fa52a71d005576fe0e2fd577daf7491b083"
+    }
+  },
+  "code_sha256": "557905560bb5aafc3fc1bf078ed142aa833af6a46a815ee11ce20edb54990293",
+  "primary": "fixedseed11 Spearman minus frozen HGBabsolute;lower95CI>0",
+  "test_previously_consumed": true,
+  "automatic_publication": false
+}

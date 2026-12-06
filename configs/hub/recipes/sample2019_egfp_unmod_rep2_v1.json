@@ -1,0 +1,43 @@
+{
+  "acquisition": "fetch exact source version, then verify payload SHA; fail if upstream changed",
+  "builder": "minimol.hub.rna:v1",
+  "identity": "a39939c9c85dad1c5093bf76400449560bd3ff9d021ac331b8667564ddc87e3b",
+  "include_test": false,
+  "preprocessing": {
+    "cds_suffix": "ATGGGCGAA",
+    "chemistry": "unmodified_U",
+    "minimum_total_reads": 100,
+    "replicate": "GSM3130436",
+    "rna_builder_sha256": "10bd9de47cd88775382227f036a44149107362c6179a58fe2eaca807b0522419",
+    "utr_length": 50
+  },
+  "schema": "minimol_recipe_v1",
+  "seed": 11,
+  "source_lock": {
+    "identity": "d37319c29df7a62b8833d1b3c9314334de49a89a4655673d012625e41157c244",
+    "payload": "data/raw/hub_rna_v1/GSM3130436_egfp_unmod_2.csv.gz",
+    "redistribution": "not granted by this tool; preserve upstream terms",
+    "schema": "minimol_source_lock_v1",
+    "sha256": "0a067d1a053bd39ccdd12515205138fcd2365e703a01292e8dc40cc78188d85f",
+    "source": {
+      "adapter": "geo_utr",
+      "assay_id": "GSM3130436|HEK293|eGFP|unmodified_U",
+      "citation": "Sample et al. Nat Biotechnol 2019; doi:10.1038/s41587-019-0164-5; GEO GSE114002 / GSM3130436",
+      "decision": "LOCAL_USE",
+      "domain": "sequence",
+      "endpoint": "mean_ribosome_load",
+      "id": "geo.sample2019_egfp_unmod_rep2",
+      "kind": "regression",
+      "license": "GEO public data terms; third-party rights caveat; local research only",
+      "license_evidence": "LICENSES/Sample2019_GEO_Attribution.md",
+      "local_path": "data/raw/hub_rna_v1/GSM3130436_egfp_unmod_2.csv.gz",
+      "metric": "mae",
+      "notes": "RNA in explicit ACGT spelling, directional50nt. total>=100, own exact-sequence hash split; not authors benchmark. No RC, replication/chemistry pooling or release approval. Use rna-baseline, not DNA-edit runtime.",
+      "reviewed_on": "2026-11-30",
+      "target_id": null,
+      "title": "Sample2019 directional RNA 5UTR, eGFP unmodified U replicate2",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3130nnn/GSM3130436/suppl/GSM3130436_egfp_unmod_2.csv.gz",
+      "version": "GSM3130436-2018-05-03-sha256-0a067d1a053b"
+    }
+  }
+}

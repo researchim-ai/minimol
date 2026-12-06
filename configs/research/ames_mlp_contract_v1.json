@@ -1,0 +1,10 @@
+{
+  "schema_version": "minimol_research_request_v1",
+  "operation": "data.contract",
+  "parameters": {
+    "assembly": "data/processed/minimol_hub_v2/ames",
+    "backend": "molecular_mlp",
+    "reference": "artifacts/hub_expansion_v2/ames_comparison/linear"
+  },
+  "wall_seconds": 30
+}

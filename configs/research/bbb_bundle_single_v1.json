@@ -1,0 +1,5 @@
+{
+  "schema": "minimol_bbb_export_config_v1",
+  "run": "artifacts/bbb_pilot_v1/seed11_agent_run/model",
+  "report_sha256": "367cacb464f16ae65d16547f36271a10620c4dc9aa29445188600b91d2ecbc44"
+}

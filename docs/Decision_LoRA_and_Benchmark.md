@@ -1,5 +1,9 @@
 # Minimol-Decision: отдельная LoRA-ветка и benchmark
 
+> Дополнения реализации: [baseline, raw-DNA benchmark, quality gates и runner v2](Decision_Engineering_Improvements.md).
+
+> Выполнение начато: [результаты и текущий запуск от 16 ноября 2026](Execution_2026_11_16.md).
+
 > Исполняемый план следующего этапа для агента: [AGENT_EXECUTION_PLAN](AGENT_EXECUTION_PLAN.md).
 
 31 октября 2026. Reg/ADMET/CDS и компактные специализированные encoder остаются

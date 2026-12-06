@@ -1,0 +1,31 @@
+{
+  "source_manifest": "configs/models/reg_lowrank_branch_research_v1.json",
+  "teacher_manifest": "configs/models/reg_ensemble_research_v1.json",
+  "malinois_checkpoint": "artifacts/specialist_sources_v1/malinois_checkpoint.pt",
+  "malinois_sha256": "3052b12e424843b88c43f1b4a55c57f73daf00dee1e57e2df94e9c0fe215df6b",
+  "cache": "data/processed/malinois_full_author_v1",
+  "malinois_validation": "artifacts/reg_encoder_mix20_benchmark_v1/validation_malinois.npz",
+  "own_validation": "artifacts/reg_own_ensemble_benchmark_v1/validation_ensemble.npz",
+  "block_index": 4,
+  "train_rows": 32768,
+  "probe_rows": 2048,
+  "epochs": 16,
+  "batch_candidates": [
+    256,
+    512,
+    1024
+  ],
+  "lr": 0.0001,
+  "seed": 11,
+  "stage_cap_seconds": 600,
+  "parameter_cap": 2053591,
+  "mae_min_relative_gain": 0.0025,
+  "rmse_min_relative_gain": 0.005,
+  "guard_max_relative_regression": 0.005,
+  "teacher_blend": [
+    0.5,
+    0.5
+  ],
+  "test_access": false,
+  "automatic_follow_on": false
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "minimol_rna_development_protocol_v1",
+  "parent": "artifacts/rna_author_benchmark_v1/prepare_agent_run/data",
+  "validation": "first20000 read-ranked rows of parent TRAIN only",
+  "firewall": "remove fit exact/Hamming1 neighbors of validation plus outer-test INPUTS;no outerlabels/scores",
+  "fresh_initialization": true,
+  "teacher": false,
+  "seed": 11,
+  "batch_size": 128,
+  "loss": "MSE,train-only standardization",
+  "optimizer": "Adam .001 betas .9/.999 eps1e-8",
+  "schedule": "first3epochs .001;epochs4..30 cosine to .00005",
+  "selection": "best validationMAE thenRMSE within eachcase;compact architecture selected from two longruns byvalidation",
+  "cases": [
+    {
+      "name": "short40k",
+      "architecture": "minimol40k",
+      "epochs": 3,
+      "parameters": 40065
+    },
+    {
+      "name": "long40k",
+      "architecture": "minimol40k",
+      "epochs": 30,
+      "parameters": 40065
+    },
+    {
+      "name": "gated37k",
+      "architecture": "gated37k",
+      "epochs": 30,
+      "parameters": 37153
+    },
+    {
+      "name": "reference30",
+      "architecture": "optimus_style",
+      "epochs": 30,
+      "parameters": 474681
+    }
+  ],
+  "new_architecture": "Conv32k7/GN/SiLU;two gated fullConv32k5 dilation2/4 residuals;positionhead16;convpathRF31 before globalnorm/readout",
+  "device": "cuda:0",
+  "gpu_memory_fraction": 0.08,
+  "seconds_per_chunk": 100,
+  "total_epochs_fixed": true,
+  "automatic_sweep": false,
+  "publication": false,
+  "outer_test_labels_parsed": false,
+  "primary": ">=2%relativeMAEgain and descriptivepairedCIupper<0 vscontrols;developmentselectionnotconfirmation"
+}

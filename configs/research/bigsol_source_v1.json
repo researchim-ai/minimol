@@ -1,0 +1,11 @@
+{
+  "schema": "minimol_bigsol_source_config_v1",
+  "record": 22648301,
+  "metadata": "artifacts/solubility_source_candidates_v1/22648301.json",
+  "metadata_sha256": "62257abe27ac15eb0c69759ca1ce898a4045bdb18774a29de003958044a81c54",
+  "files": [
+    "BigSolDBv2.2.csv",
+    "BigSolDBv2.2_methods.csv",
+    "BigSolDBv2.2_solid_forms.csv"
+  ]
+}

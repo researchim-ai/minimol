@@ -1,0 +1,8 @@
+{
+  "schema": "minimol_gb1_rank_export_v1",
+  "screen": "artifacts/gb1_rank_v1/screen",
+  "screen_report_sha256": "6c4d85a79dcaf6a53796a19f6911a5ebe0da115cca3716a45c0ac35380f2e5db",
+  "confirmation": "artifacts/gb1_rank_v1/confirmation",
+  "confirmation_report_sha256": "f81c951d247a23e724534160eb143d5e0c342f8209ae35f93a7e17d8c4dd1b32",
+  "mode": "single"
+}

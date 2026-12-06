@@ -1,0 +1,6 @@
+{
+  "schema_version": "minimol_research_request_v1",
+  "operation": "llm.train",
+  "parameters": {"config": "configs/research_sft/qwen05_ames_smoke_v1.json"},
+  "wall_seconds": 150
+}

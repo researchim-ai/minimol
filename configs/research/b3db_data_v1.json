@@ -1,0 +1,8 @@
+{
+  "schema": "minimol_b3db_data_config_v1",
+  "raw": "data/raw/b3db_release_v1",
+  "source_sha256": "0ca08f59ac1ecdc623638ac06196657d3d17e2403367480337a7151c268a8901",
+  "seed": 11,
+  "max_atoms": 256,
+  "old_neighbor_threshold": 0.8
+}

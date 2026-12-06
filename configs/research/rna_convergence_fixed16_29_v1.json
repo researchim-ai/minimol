@@ -1,0 +1,10 @@
+{
+  "epochs": 90,
+  "family": "fixed16",
+  "learning_rate": 5e-05,
+  "parent": "artifacts/rna_masked_v1/masked_gated_29_agent_run/model",
+  "parent_checkpoint_sha256": "e648bb1b5029a3726bbf6412d5f7b796301a458fe670d371747b540ee178df59",
+  "parent_report_sha256": "f8f5c80905dd6a36f792aaa04403c554ea59b952c3fee05e05b7e489dc50dc74",
+  "schema_version": "minimol_rna_convergence_experiment_v1",
+  "seed": 29
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "minimol_rna_encoder_stability_protocol_v1",
+  "base": "artifacts/rna_sequence_encoder_v1/train_agent_run/model",
+  "base_report_sha256": "baa507a06a30d0e97400b7fef8850e31d32d4cf1ebc9eacf5cd4bbe29fd92ebd",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "new_network_fits": 2,
+  "reuse_seed11": true,
+  "automatic_retry_or_sweep": false,
+  "test_access": false,
+  "gpu": false,
+  "publication": false
+}

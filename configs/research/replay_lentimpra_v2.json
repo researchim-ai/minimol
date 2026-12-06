@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "path": "data/processed/lentimpra_v1/data.parquet",
+    "sha256": "bd0067efd164b07c190329700e1859d36a44575144cc9c93a1a4e84356481c11"
+  },
+  "model_report_sha256": "495eefd9ff0e666ab6d8a6b3151ad2a3386e1c679835ef504c24b5b894309a66",
+  "predictions": {
+    "path": "artifacts/lentimpra_context_v1/run/test_predictions.npz",
+    "sha256": "a03f3fe7756389c5d391fc6063568149a91a26a5d76b21bbd60fdb3da1831e48"
+  },
+  "schema": "minimol_historical_prediction_replay_v1"
+}

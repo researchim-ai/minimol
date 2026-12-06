@@ -1,0 +1,17 @@
+{
+  "schema": "minimol_bbb_ensemble_config_v1",
+  "members": [
+    {
+      "run": "artifacts/bbb_pilot_v1/seed11_agent_run/model",
+      "report_sha256": "367cacb464f16ae65d16547f36271a10620c4dc9aa29445188600b91d2ecbc44"
+    },
+    {
+      "run": "artifacts/bbb_pilot_v1/seed29_agent_run/model",
+      "report_sha256": "c4a58fc2090cdf7b464771c9f6d1072f286cb8e62609d2b9420576ecd3220d15"
+    },
+    {
+      "run": "artifacts/bbb_pilot_v1/seed47_agent_run/model",
+      "report_sha256": "6c46a2dd95cb5dd7638d0f528206a97497479c6a925b6790fbb6a8d0c2e9e87d"
+    }
+  ]
+}

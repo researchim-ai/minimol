@@ -1,0 +1,27 @@
+{
+  "schema": "minimol_davis_protocol_v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "epochs": 120,
+  "batch": 2048,
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "patience": 20,
+  "min_epochs": 30,
+  "bound_weight": 0.25,
+  "precision_shrink": 0.01,
+  "selection": "exact_MAE_plus_quarter_mean_bound_violation",
+  "protein_scale_floor": 0.01,
+  "assessment_gate": "mean_neural_validation_risk_below_constant_or_zero",
+  "ensemble_weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "task": "bind",
+  "data": "artifacts/davis_pilot_v1/data/bind",
+  "data_report_sha256": "3b95e17d84d61efc853b06360d0729a51d1f0e437e638568eb6ba5ef09e8c6af"
+}

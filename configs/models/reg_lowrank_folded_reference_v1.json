@@ -1,0 +1,31 @@
+{
+  "schema": "minimol_folded_reference_v1",
+  "model_id": "Minimol-Reg-Folded-Rank64-2.043M-research-v1",
+  "runtime_loader": "folded",
+  "checkpoint": "artifacts/reg_lowrank_fold_v1/folded_only.pt",
+  "sha256": "a00f4c1a590407b590960b9a8b38a04e1648fa0782f1e5eb4ec0f07223a4d60b",
+  "parameters": 2043172,
+  "validation": {
+    "mae": 0.3774784084825636,
+    "per_cell_mae": [
+      0.38430169628152927,
+      0.349112873716687,
+      0.39902065544947457
+    ],
+    "strata_mae": {
+      "weak": 0.24189302457341397,
+      "moderate": 0.3630896738231446,
+      "strong": 0.762003928275974
+    },
+    "rmse": 0.576927938242788
+  },
+  "validation_predictions": "artifacts/reg_lowrank_fold_v1/folded_validation.npz",
+  "status": "EQUIVALENT_PARENT_RESEARCH_EXPORT",
+  "quality_promotion_gate_pass": false,
+  "source_reference": "configs/models/reg_lowrank_growth_research_v1.json",
+  "primary_reference": "configs/models/reg_lowrank_research_v2.json",
+  "verified_execution": "FP32_CUDNN_AND_MATMUL_TF32_DISABLED",
+  "test_opened": false,
+  "license_status": "LOCAL_USE",
+  "release": "NOT_READY"
+}

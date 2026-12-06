@@ -1,0 +1,19 @@
+{
+  "schema": "minimol_regression_stability_protocol_v1",
+  "date": "2026-12-02",
+  "seeds": [11, 29, 47],
+  "reuse_seed11": true,
+  "new_network_fits": 6,
+  "tasks": {
+    "solubility": "artifacts/research_regression_v1/solubility_run/model",
+    "lipophilicity": "artifacts/research_regression_v1/lipophilicity_run/model",
+    "rna": "artifacts/research_regression_v1/rna_run/model"
+  },
+  "recipe": "identical features,train-normalization,loss,architecture,optimizer,batch,budgets and checkpoint selection as frozen seed11 experiment; only initialization/shuffle seed changes",
+  "evaluation": "all seeds on same full development validation; report mean/sample std and all individual metrics,not independent data-set CI",
+  "default_model": "original seed11 retained; no best-seed selection,ensembling or automatic promotion",
+  "test_access": false,
+  "gpu": false,
+  "publication": false,
+  "automatic_retry_or_sweep": false
+}

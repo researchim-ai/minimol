@@ -1,0 +1,40 @@
+{
+  "automatic_publication": false,
+  "cv": "artifacts/solv_context_cv_v1/agent_run/cv",
+  "data": "artifacts/bigsol_context_v2/data",
+  "epochs": {
+    "11": 49,
+    "29": 22
+  },
+  "new_independent_assessment": false,
+  "old_holdout_allowed": false,
+  "outer_validation_allowed": false,
+  "pins": {
+    "artifacts/bigsol_context_v2/data/report.json": "85b099a59d3acd0eb18508956de1fbaa4aaebaaeb67795a5687d5e67d3765d8b",
+    "artifacts/solv_context_cv_v1/agent_run/cv/fold0/pair_curve_seed11.json": "a818577e1c89d5296c2a2c0d6a20d1d8a67b0a0a285b1eb25cfc42042a6b46a0",
+    "artifacts/solv_context_cv_v1/agent_run/cv/fold0/pair_curve_seed29.json": "b6dae0a0241addb345af736603254a2fc6f4fbb11e4f7c2268a1123dbca62ead",
+    "artifacts/solv_context_cv_v1/agent_run/cv/fold1/pair_curve_seed11.json": "118bfd64d22bf2f34afbd47d6d85a46d2a070171b5cb7ca901370e02bd858287",
+    "artifacts/solv_context_cv_v1/agent_run/cv/fold1/pair_curve_seed29.json": "0a9f46190a189f2b330eb0b3a24321cd1088f4198d61a1b1e82193ea7b01b89b",
+    "artifacts/solv_context_cv_v1/agent_run/cv/fold2/pair_curve_seed11.json": "b39b44191085b4808828da6598e7bec499c9bafc8da654b371219b061b31e6ac",
+    "artifacts/solv_context_cv_v1/agent_run/cv/fold2/pair_curve_seed29.json": "2e7be103297b03fd04cb6cee6e136ca5f6f0c80cfcbcd835b33570672fbe098d",
+    "artifacts/solv_context_cv_v1/agent_run/cv/report.json": "df7f568fe6515623d8f9aded627dda6b5f6a0b23616de000527cdba0a6cb31db",
+    "artifacts/solv_context_cv_v1/verify_agent_run/verification/report.json": "d9729edf03473076c134cee1b8a784e68cdc99e78c5edb40535393a7226f535d",
+    "artifacts/solv_context_models_v1/folds_agent_run/folds/folds.parquet": "556cc781893f8dc5ba59e73be52c634c50ce5da4e3b1e105c18e5cb5962104ec",
+    "artifacts/solv_context_models_v1/folds_agent_run/folds/report.json": "6b9164da9ded0fc5205f7b8c7dcbf71594cc45ab1914ff06ab0b4047ba185091",
+    "src/minimol/research_admet_continuous_checks.py": "b718aaddc8f0f7c951734d40ba0f3ccf5205c6502bbcfcbeea8f05454bcfcbad",
+    "src/minimol/research_bigsol_data.py": "029d0d9d1349b0ebf16c13815d73decd7a76dbb661119c2ba731ac17a5630a44",
+    "src/minimol/research_bigsol_source.py": "4e397460ddf85f6436f7d96e5028234e2f840dc6df783f6915461d64877e9064",
+    "src/minimol/research_lipo.py": "5c4ccf84f16da314dab0bb5804e5fcb96da785165ec5a6d6512a5879d2dbd382",
+    "src/minimol/research_solv_context.py": "bc4429557b11fa871fbd5ca4645d89d4a8b296a62badaae76554e31ee9d30025",
+    "src/minimol/research_solv_context_cv.py": "13910db4df1e1cb0f6bf5a1a86876a12aa0fa8c57657dfe5620da842b0569618",
+    "src/minimol/runtime.py": "2b03fb16841e214f7dbff88d7e5d08231b5f729e938e15c07661ac0ef430f80d",
+    "src/minimol/solv_context_cv_inference.py": "9b21318059e15e29480b4e8be48c77fa922805d48bb975a115710a5257f93632",
+    "src/minimol/solv_context_runtime.py": "ce11abdbdc509a08ec70255f85c596d2d2dc6c4e0884fa5368eb57d0760622f2"
+  },
+  "schema": "minimol_solv_context_cv_refit_protocol_v1",
+  "seeds": [
+    11,
+    29
+  ],
+  "verification": "artifacts/solv_context_cv_v1/verify_agent_run/verification/report.json"
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "minimol_bbb_calibration_config_v1",
+  "data": "artifacts/b3db_models_v1/data",
+  "data_report_sha256": "25d12c78686a9bcd8c189d9d414628c04c4e5f7ee5be3a5a5f2f39254abc89b6",
+  "validation_predictions": "artifacts/b3db_models_v1/screen/stereo_dmpnn_large_11_validation.npz",
+  "validation_predictions_sha256": "b985aa52bebd83d03858534400b7a237b29761334d72727a644f64ad19da16f6",
+  "base_bundle_sha256": "cf187ed132ea9db1385c91261f7947571d2e8f6bef07e2e696eaf391f4d40a16",
+  "code_sha256": "b860b52a423612a4866df3940218e05d7f7721491e2af83201cdc2fe46f3135f",
+  "method": "5familyfold positive-slope Platt L2=.0001 then fullVAL fit;no holdout or external read",
+  "deployment_changed": false
+}

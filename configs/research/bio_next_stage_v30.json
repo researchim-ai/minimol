@@ -1,0 +1,784 @@
+{
+  "actor_required": false,
+  "canonical_admet_endpoints_evaluated": [
+    "bbb_martins",
+    "lipophilicity_astrazeneca",
+    "solubility_aqsoldb",
+    "clearance_microsome_az"
+  ],
+  "canonical_admet_endpoints_remaining": 18,
+  "completed": [
+    {
+      "data": "artifacts/rna_variable_v1/prepare_agent_run/data",
+      "human_transfer": 3431,
+      "id": "rna-variable-length-review",
+      "model_trained": false,
+      "random_test": 5586,
+      "random_train": 45027,
+      "random_validation": 5558,
+      "report_sha256": "8cc028f16a44588304d5c889feaeaa71251bfb8338cdd7201706ffefc4d59c1c",
+      "source_gene_ids_available": false,
+      "status": "COMPLETED_WITH_COVERAGE_AND_GENE_LIMITATIONS"
+    },
+    {
+      "epochs": 30,
+      "evidence": "artifacts/rna_masked_v1/series_card.json",
+      "evidence_sha256": "ee6cee21652443bdbbf1f7be2c7b0bc38849a2a1cf40fe64268ac9ad57b0ae8b",
+      "id": "rna-variable-compact-trainer",
+      "models": 6,
+      "parameters": {
+        "masked_gated": 30081,
+        "masked_optimus": 714681
+      },
+      "primary_criterion_passed": false,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "status": "COMPLETE_NEGATIVE_QUALITY_RESULT",
+      "test_mean_mae": {
+        "masked_gated": 0.502400892447513,
+        "masked_optimus": 0.39985444023735733
+      }
+    },
+    {
+      "additional_parameters": 1600,
+      "all_pairs_lower_mae": true,
+      "control_mean_mae": 0.48802179634393833,
+      "evidence": "artifacts/rna_readout_v1/summarize_agent_run/summary/series_card.json",
+      "evidence_sha256": "9b727a8cf1e200da21a716e4ab0d265d28dcab43c2bc0e502cc964e230f48671",
+      "heldout_labels_parsed_this_stage": false,
+      "human_labels_parsed_this_stage": false,
+      "id": "rna-readout-controlled-development",
+      "parameters": 31681,
+      "reference_mean_mae": 0.3964617319872381,
+      "relative_mean_mae_gain": 0.146360954289376,
+      "status": "COMPLETED_DEVELOPMENT_GAIN",
+      "validation_mean_mae": 0.416594460517024
+    },
+    {
+      "id": "rna-readout-convergence-development",
+      "maskedgn90_mean_mae": 0.41998142975190683,
+      "matrix": "artifacts/rna_convergence_v1/summary_agent_run/summary/report.json",
+      "new_trajectories": 12,
+      "projected90_mean_mae": 0.4096624187528139,
+      "reference_mean_mae": 0.3964617319872381,
+      "status": "NEGATIVE_QUALITY_CONTROLS_PRESERVED"
+    },
+    {
+      "evidence": "artifacts/rna_pretrained_v1/benchmark_card.json",
+      "human_single_gain": 0.03898764425243195,
+      "id": "rna-pretrained-variable-recipe",
+      "prior_test_already_viewed": true,
+      "publication": false,
+      "randomtest_single_gain": 0.033609363994097086,
+      "reference_parameters": 714681,
+      "single_parameters": 62753,
+      "source_train_rows": 239887,
+      "status": "MAE_WIN_MATCHED_LOCAL_REFERENCE",
+      "target_train_rows": 45027
+    },
+    {
+      "evidence": "artifacts/rna_inference_v1/isolated_parity.json",
+      "id": "rna-local-inference-packages",
+      "new_training": false,
+      "publication": false,
+      "status": "COMPLETE_SINGLE_AND_FIXED_ENSEMBLE"
+    },
+    {
+      "evidence": "artifacts/model_recovery_v1/tox21_reuse.json",
+      "id": "tox21-native-reuse",
+      "status": "COMPLETE_NATIVE_CHECK_NOT_NEW_QUALITY_EVAL"
+    },
+    {
+      "actor_required": false,
+      "evidence": "artifacts/research_sessions_v1/acceptance.json",
+      "id": "research-session-layer",
+      "status": "COMPLETE_TWO_REAL_WORKFLOWS_AND_RESUME"
+    },
+    {
+      "evidence": "artifacts/model_recovery_v2/replay_summary.json",
+      "id": "historical-edit-lentimpra-recovery",
+      "new_training": false,
+      "previous_cpu_mismatches_preserved": true,
+      "status": "COMPLETE_3_WEIGHT_EXPORTS_AND_ORIGINAL_GPU_MODE_REPLAY"
+    },
+    {
+      "ensemble_parameters": 57219,
+      "evidence": "artifacts/protein_gb1_v1/assessment/report.json",
+      "heldout_protein": false,
+      "id": "protein-first-measured-model",
+      "official_cv": false,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 19073,
+      "status": "COMPLETE_SINGLE_PROTEIN_BLOCKED_CONTEXT_PILOT"
+    },
+    {
+      "ensemble_parameters": 117894,
+      "evidence": "artifacts/cds_reference_v1/assessment/report.json",
+      "full_gene_finder": false,
+      "id": "cds-real-genomes",
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 39298,
+      "source_genomes": 2,
+      "status": "COMPLETE_REAL_REFERENCE_ANNOTATION_PILOT",
+      "teacher_used": false
+    },
+    {
+      "ensemble_parameters": 1442307,
+      "evidence": "artifacts/davis_pilot_v1/bind/assessment/report.json",
+      "exact_test_MAE": 1.0242856025413964,
+      "id": "bind-measured-multitarget",
+      "publication": false,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 480769,
+      "status": "COMPLETE_NEGATIVE_EXACT_MAE"
+    },
+    {
+      "ensemble_parameters": 809184,
+      "evidence": "artifacts/davis_pilot_v1/precision/assessment/report.json",
+      "exact_test_MAE": 0.5033515114108807,
+      "id": "precision-wt-mutant",
+      "publication": false,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 269728,
+      "status": "COMPLETE_NARROW_ZERO_CONTROL_WIN"
+    },
+    {
+      "ensemble_parameters": 432387,
+      "evidence": "artifacts/assay_rank_v1/assessment/report.json",
+      "id": "assay-rank-three-assay-pilot",
+      "independent_test_pools": 23,
+      "linear_parameters": 3075,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 144129,
+      "status": "COMPLETE_NEURAL_AND_LINEAR_WITH_NO_CONFIRMED_NEURAL_WIN",
+      "test_queries": 920
+    },
+    {
+      "base_parameters": 494032768,
+      "development_examples": 128,
+      "evidence": "artifacts/research_sft_pilot_v2/binary_quality_v1.json",
+      "id": "real-llm-lora-and-gpu-agent-backend",
+      "lora_parameters": 540672,
+      "primary_generation_evidence": "artifacts/research_sft_pilot_v2/quality_summary_v3.json",
+      "publication": false,
+      "status": "COMPLETE_BINARY_DEVELOPMENT_GAIN_FREE_GENERATION_NO_GO",
+      "steps": 160,
+      "test_labels_read": false,
+      "total_parameters": 494573440,
+      "unique_train_examples": 192
+    },
+    {
+      "donor_independence_verified": false,
+      "ensemble_parameters": 298227,
+      "evidence": "artifacts/cell_vlm_v1/assessment_v2/report.json",
+      "id": "cell-image-text-first-measured-pilot",
+      "publication": false,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 99409,
+      "status": "COMPLETE_CLOSED_VOCABULARY_NO_CONFIRMED_CNN_WIN"
+    },
+    {
+      "evidence": "artifacts/retro_corpus_v1/acceptance/report.json",
+      "id": "retro-corpus-subset-verifier",
+      "private_evaluation_read": false,
+      "status": "COMPLETE_TRAIN_WITNESS_ACCEPTANCE_NOT_SEARCH_OR_TRAINING",
+      "training_ready": false,
+      "unsupported_stereo_skipped": 8,
+      "verified_train_witnesses": 32
+    },
+    {
+      "closed_ensemble": 35,
+      "closed_seed11": 36,
+      "closed_stock": 35,
+      "ensemble_parameters": 4210563,
+      "evidence": "artifacts/retro_rank_v1/search/report.json",
+      "id": "retro-rank-first-supervised-visible-template-pilot",
+      "linear_parameters": 2065,
+      "private_evaluation_references_read": false,
+      "publication": false,
+      "search_public_validation_tasks": 150,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 1403521,
+      "status": "COMPLETE_TRAINED_SEARCH_PIPELINE_BASELINE_COMPETITIVE_NOT_SUPERIOR",
+      "unsupported_in_denominator": true
+    },
+    {
+      "endpoints": 22,
+      "evidence": "artifacts/admet_canonical_v1/prepare_agent_run/data/report.json",
+      "evidence_sha256": "5f559b5672dc042878585536c1dde8a066facaf5e83c96e1c5c6357d2a59f5ea",
+      "id": "admet-canonical-22-endpoint-preparation",
+      "models_trained": false,
+      "status": "COMPLETE_ARCHIVED_TEST_RESTORE_AND_CONSERVATIVE_DEVELOPMENT_VARIANT",
+      "test_rows": 16379,
+      "test_scored": false
+    },
+    {
+      "ensemble_auroc": 0.8202001250781739,
+      "ensemble_parameters": 198339,
+      "evidence": "artifacts/bbb_pilot_v1/assessment_agent_run/assessment/report.json",
+      "evidence_sha256": "d68220f4b4cd7e99a7e067bddcf3c322ac7dd97e8cfab8c8bba331bba1586757",
+      "id": "bbb-bounded-training-and-portable-inference",
+      "logistic_auroc": 0.8672607879924954,
+      "logistic_coefficients": 2049,
+      "new_independent_cohort": false,
+      "publication": false,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 66113,
+      "status": "COMPLETE_NEURAL_QUALITY_NEGATIVE_LOGISTIC_STRONGER",
+      "test_rows": 406
+    },
+    {
+      "ensemble_mae": 0.5940712242915291,
+      "ensemble_parameters": 199107,
+      "evidence": "artifacts/lipo_pilot_v1/assessment_agent_run/assessment/report.json",
+      "evidence_sha256": "6ff4b6f0d8047b7102a6ea80c661a6bd4e2a4aeb0e1e41130f9f1e9f43d031d4",
+      "extra_trees_mae": 0.6014327789770096,
+      "id": "lipo-residual-compact-training-and-portable-inference",
+      "new_independent_cohort": false,
+      "publication": false,
+      "ridge_mae": 0.5868794198747487,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 66369,
+      "status": "COMPLETE_COMPACT_REGRESSION_NO_CONFIRMED_STRONG_CONTROL_WIN",
+      "test_rows": 840
+    },
+    {
+      "ensemble_mae": 1.0784313103875076,
+      "ensemble_parameters": 199107,
+      "evidence": "artifacts/solubility_pilot_v1/assessment_agent_run/assessment/report.json",
+      "evidence_sha256": "eaaf82fe21579092bb0faf342a575a4391fbea060d68c5f238f02df76e9d40a9",
+      "extra_trees_mae": 0.8966329465594178,
+      "fallback_rows": [
+        1159,
+        1160
+      ],
+      "id": "solubility-direct-mae-and-portable-inference",
+      "new_independent_cohort": false,
+      "publication": false,
+      "ridge_mae": 1.1989076452146323,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 66369,
+      "status": "COMPLETE_RIDGE_WIN_EXTRA_TREES_LOSS_FULL_INVALID_ROWS_RETAINED",
+      "test_rows": 1997
+    },
+    {
+      "ensemble_parameters": 199107,
+      "ensemble_spearman": 0.5242785701014149,
+      "evidence": "artifacts/microsome_rank_pilot_v1/assessment_agent_run/assessment/report.json",
+      "evidence_sha256": "3ad43dadf0c7e9943439f7e7d933a901643f09963e61f105e4f493fd2c665410",
+      "extra_trees_spearman": 0.49210301699132325,
+      "id": "microsome-spearman-contract-and-portable-ranking",
+      "new_independent_cohort": false,
+      "publication": false,
+      "ridge_spearman": 0.5068404727428405,
+      "score_is_physical_value_or_probability": false,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 66369,
+      "status": "COMPLETE_POINT_CORRELATION_GAIN_NOT_CONFIRMED",
+      "test_rows": 221
+    },
+    {
+      "evidence": "artifacts/tdc_rights_review_v1/audit_agent_run/rights.json",
+      "evidence_sha256": "42384af8734f988a13d88ea7ce8e48a89987e1b31157e365a38c074055aa21d3",
+      "id": "tdc-22-source-rights-and-standard-entrypoint-gate",
+      "licenses_not_granted_by_local_use": true,
+      "model_rights_overlay": "artifacts/tdc_rights_review_v1/model_rights_overlay.json",
+      "publication": false,
+      "status": "COMPLETE_7_EXPLICIT_DECLARATIONS_15_CLARIFICATION_REQUIRED"
+    },
+    {
+      "evidence": "artifacts/tdc_licensed_baselines_v1/summary.json",
+      "id": "six-cyp-publisher-licensed-development-baselines",
+      "models": 6,
+      "official_test_scored": false,
+      "parameters_each": 2060,
+      "publication": false,
+      "seed": 11,
+      "status": "COMPLETE_DEVELOPMENT_ONLY_NOT_CANONICAL_TEST_COMPLETION"
+    },
+    {
+      "classification_old_bbb_exact_overlap": 1665,
+      "classification_rows": 7807,
+      "evidence": "artifacts/release_candidates_v1/b3db_audit_agent_run/audit.json",
+      "evidence_sha256": "9e4d6c80cf324c7cf623b9202819b856db03cfad13237b4af21d1d788d01c31e",
+      "external_rows": 175,
+      "fresh_exact_and_scaffold_contexts": 2058,
+      "id": "release-series-source-and-b3db-audit",
+      "labels_decoded": false,
+      "model_trained": false,
+      "publication": false,
+      "regression_rows": 1058,
+      "source_bytes": 3090724,
+      "status": "COMPLETE_SOURCE_AUDIT_NOT_TRAINING_OR_NEW_QUALITY_RESULT"
+    },
+    {
+      "confirmation_fits": 1,
+      "evidence": "artifacts/b3db_models_v1/assessment/report.json",
+      "evidence_sha256": "733afe801986c5ef377875d99122bf7b27276082ab9df1d355f4bdb38686def5",
+      "external_scored": false,
+      "extra_trees_auroc": 0.8138174574429555,
+      "holdout_now_consumed": true,
+      "id": "b3db-shared-family-architecture-confirm-assess-inference",
+      "primary_ci95": [
+        -0.011522991656074474,
+        0.0462071062100213
+      ],
+      "primary_single_auroc": 0.829934806229627,
+      "publication": false,
+      "screen_fit_seconds": 74.54488107999987,
+      "screen_fits": 8,
+      "status": "COMPLETE_NO_CONFIRMED_PRIMARY_GAIN"
+    },
+    {
+      "confirmation_fits": 1,
+      "ensemble_parameters": 1144902,
+      "evidence": "artifacts/solv_models_v1/assessment_agent_run/assessment/report.json",
+      "evidence_sha256": "aa34991126839178ec4f125408d79c05cbaed4f8a4b10cfce6d1c329da7169c3",
+      "excluded_train_connectivity_rows": 21,
+      "fallback_rows": [
+        171,
+        1159,
+        1160
+      ],
+      "id": "solv-connectivity-screen-confirm-archive-assess-inference",
+      "primary_ci95": [
+        -0.15138260764379494,
+        -0.06684079386170262
+      ],
+      "primary_control": "extra_trees_count",
+      "primary_control_mae": 0.871197945371491,
+      "publication": false,
+      "screen_fits": 8,
+      "single_mae": 0.764329391071467,
+      "single_parameters": 381634,
+      "status": "COMPLETE_ARCHIVED_COHORT_PRIMARY_GAIN_NOT_INDEPENDENT",
+      "test_rows": 1997,
+      "train": 4876,
+      "validation": 3088
+    },
+    {
+      "control_spearman": 0.5960304415161832,
+      "evidence": "artifacts/gb1_release_v1/assessment_agent_run/assessment/report.json",
+      "evidence_sha256": "87e415c7a3e4f5c0c5396c89fd9bafd566e5c7366981696c9c77f901e58d1cdf",
+      "id": "gb1-strong-controls-and-inference-preview",
+      "new_cpu_control_fits": 3,
+      "new_neural_models": 0,
+      "preview": {
+        "path": "artifacts/release_preview_v1/build_agent_run/preview/manifest.json",
+        "sha256": "0d1d52799870c77389bfe2e63fdd9e2be78b7c1588dd2780ec106ed3ecbf2325"
+      },
+      "publication": false,
+      "rank_control": "hgb_absolute",
+      "single_spearman": 0.4690505858292456,
+      "status": "COMPLETE_PACKAGING_NEGATIVE_RANKING_RESULT"
+    },
+    {
+      "bbb_calibration": {
+        "path": "artifacts/bbb_calibration_v1/report.json",
+        "sha256": "85fc027ba76abf4ccba83e855fc7abb0b15e9b59a212c6d3acaa083ce6e619b2"
+      },
+      "bbb_external_structure_only": {
+        "path": "artifacts/b3db_external_eligibility_v1/report.json",
+        "sha256": "3cbe796ad787a96c39d5709f892a2483ffe6cd686393da7934d01dd45ece9e28"
+      },
+      "confirmation_fits": 1,
+      "ensemble_parameters": 57219,
+      "evidence": "artifacts/gb1_rank_v1/assessment/report.json",
+      "evidence_sha256": "980e8f559f49ff976c34e5412880f480df63ad9477a0966da7bc3ced714b4dca",
+      "id": "gb1-rank-recipe-and-remaining-development-audits",
+      "preview": {
+        "path": "artifacts/release_preview_v2/build_agent_run/preview/manifest.json",
+        "sha256": "60fc795ef86668f54ff9579d545918f5c897c78719233540e434b29bdb4d2640"
+      },
+      "primary_ci95": [
+        0.062187777104363844,
+        0.0946685503062733
+      ],
+      "publication": false,
+      "rank_reference_spearman": 0.5960304415161832,
+      "screen_fits": 8,
+      "single_parameters": 19073,
+      "single_spearman": 0.6748319375246298,
+      "solv_metadata": {
+        "path": "artifacts/solubility_source_candidates_v1/report.json",
+        "sha256": "d1230fc4d754c8374beeb40d64583237e9e83efae49f91035d5e0bf6f4fa0913"
+      },
+      "status": "COMPLETE_GB1_ARCHIVED_RANK_GAIN_NOT_INDEPENDENT"
+    },
+    {
+      "configurations": 5,
+      "id": "owner-selected-apache2-own-weight-license",
+      "policy": {
+        "path": "configs/rights/model_weights_v1.json",
+        "sha256": "5eebb54418c11d644b0b9ebdb96663ba248fd266f7c78793a378887278255ff1"
+      },
+      "preview": {
+        "path": "artifacts/release_preview_apache_v1/build_agent_run/preview/manifest.json",
+        "sha256": "b1323cb24957954c76b57bc98f26c8444397c3acae56e4ca828a5b7b05ca1044"
+      },
+      "publication": false,
+      "status": "COMPLETE_LOCAL_LICENSED_PREVIEW_NOT_UPLOAD",
+      "tensor_bytes_changed": false
+    },
+    {
+      "data": {
+        "path": "artifacts/bigsol_context_v2/data/report.json",
+        "sha256": "85b099a59d3acd0eb18508956de1fbaa4aaebaaeb67795a5687d5e67d3765d8b"
+      },
+      "holdout_scored": false,
+      "id": "bigsol-context-adapter-and-installed-research-kit",
+      "installed": {
+        "path": "artifacts/install_check_v3/report.json",
+        "sha256": "21b2ae33606863bf1213a6ec0836b2c9fd9bac65d91267ae4f329170aca012ea"
+      },
+      "kit": {
+        "path": "artifacts/research_kit_v1/build_agent_run/kit/report.json",
+        "sha256": "82d3873d66b21737f3d1d699ba48a73c86f4fc2bfd635d5198abcb4c90a57feb"
+      },
+      "overlap": {
+        "path": "artifacts/bigsol_context_v2/aqsoldb_overlap.json",
+        "sha256": "70146d55417a5a4720ff224ec2acec775c513958313207f658d9e4a21cccab4e"
+      },
+      "publication": false,
+      "release_tensor_bytes_changed": false,
+      "source": {
+        "path": "data/raw/bigsolv22_v1/report.json",
+        "sha256": "13ece736cef2ed965a72d8a10a3854764f8521807956a21b7a08d7f7fdcb0bb3"
+      },
+      "status": "COMPLETE_ENGINEERING_NEGATIVE_CONTEXT_BASELINE"
+    },
+    {
+      "automatic_publication": false,
+      "control_mae": 0.756939627869624,
+      "ensemble_mae": 0.8314262871672153,
+      "evidence": "artifacts/solv_context_models_v1/assessment/report.json",
+      "evidence_sha256": "8f1ae31f2332d98755fa9fef73cd592b6770a32f8f1123c7d6551963632cb20f",
+      "holdout_consumed": true,
+      "id": "solv-context-bounded-screen-and-holdout",
+      "parameters_ensemble": 645510,
+      "parameters_single": 215170,
+      "single_mae": 0.8344797170105462,
+      "status": "COMPLETE_NEGATIVE_HOLDOUT"
+    },
+    {
+      "automatic_publication": false,
+      "control_mean_fold_mae": 0.6870149845178126,
+      "evidence": "artifacts/solv_context_cv_v1/agent_run/cv/report.json",
+      "evidence_sha256": "df7f568fe6515623d8f9aded627dda6b5f6a0b23616de000527cdba0a6cb31db",
+      "id": "solv-context-nested-cv-and-fixed-refit",
+      "mean_fold_mae": 0.6549543254565219,
+      "neural_cv_fits": 18,
+      "new_independent_assessment": false,
+      "old_holdout_read": false,
+      "outer_validation_read": false,
+      "parameters_ensemble": 430340,
+      "parameters_single": 215170,
+      "refit": "artifacts/solv_context_cv_v1/refit_agent_run/refit/report.json",
+      "refit_fits": 2,
+      "selected": "pair_curve",
+      "status": "DEVELOPMENT_GATE_PASSED_RESEARCH_REFIT_READY",
+      "verification": "artifacts/solv_context_cv_v1/verify_agent_run/verification/report.json"
+    },
+    {
+      "audit": "artifacts/mixture_source_v1/overlap/report.json",
+      "audit_sha256": "0e528fa0ebbdeac2e9e995d27c1ec26c768d4c2fd9dbb996e2b3fbca04da2326",
+      "automatic_publication": false,
+      "binary_rows": 145115,
+      "data": "artifacts/mixture_data_v1/data/report.json",
+      "data_sha256": "871a182c575e914e3bfa0b7b249a9e73c8e7ac7cb18e83eb9d9a48afb27f1673",
+      "id": "mixture-source-and-task",
+      "independent_bigsol_confirmation_ready": false,
+      "source": "data/raw/mixturesol_v1/report.json",
+      "source_license": "CC-BY-4.0",
+      "status": "MEASURED_BINARY_TASK_READY_SINGLE_SOLVENT_CONFIRMATION_NO_GO"
+    },
+    {
+      "automatic_publication": false,
+      "bundle": "artifacts/mixture_neural_v1/export_agent_run/export/bundle",
+      "control_mae": 0.6572020484580937,
+      "development_gate": false,
+      "evidence": "artifacts/mixture_neural_v1/agent_run/screen/report.json",
+      "evidence_sha256": "a002ee48e57f71a4695968a8706781f3495cf3661cbed5af45f0f8b5e71179b2",
+      "holdout_model_scored": false,
+      "id": "mixture-symmetric-first-screen",
+      "parameters_ensemble": 381570,
+      "parameters_single": 190785,
+      "status": "NEGATIVE_DEVELOPMENT_GATE_WITH_ENSEMBLE_MICRO_MAE_POINT_GAIN",
+      "validation_ensemble_mae": 0.635343352385439
+    },
+    {
+      "automatic_publication": false,
+      "cv": "artifacts/mixture_cv_v1/agent_run/cv/report.json",
+      "cv_sha256": "3a3bebff66e39ccac1bf1f50a60f666bc320a912a072216ec9eb471b435e43c1",
+      "diagnostics": "artifacts/mixture_cv_v1/diagnose_agent_run/diagnostics/report.json",
+      "fullpass": "artifacts/mixture_fullpass_v1/agent_run/fullpass/report.json",
+      "fullpass_sha256": "d93c163f6866b8e50407bc0ab3999d1c54dd88aa535e1a69f6d6e1ebf1a1c370",
+      "holdout_model_scored": false,
+      "id": "mixture-nested-cv-diagnostics-and-fullpass",
+      "new_neural_fits": 24,
+      "status": "COMPLETE_NEGATIVE_DEVELOPMENT_STABILITY",
+      "verification": "artifacts/mixture_cv_v1/verify_agent_run/verification/report.json"
+    },
+    {
+      "automatic_publication": false,
+      "evidence": "artifacts/mixture_descriptor_v1/agent_run/cv/report.json",
+      "evidence_sha256": "0c7ba4fc065e3ff11e777d65b10466a7b1f5683af004f7b0ea05d214a4581d8c",
+      "holdout_model_scored": false,
+      "id": "mixture-tiny-descriptor-and-ridge-residual",
+      "installed_probe": "artifacts/mixture_descriptor_v1/installed_probe.json",
+      "mean_fold_mae": 0.7575342063780743,
+      "new_neural_fits": 14,
+      "parameters_ensemble": 13570,
+      "parameters_single": 6785,
+      "primary_control_mean_fold_mae": 0.7558795215688091,
+      "refit": "artifacts/mixture_descriptor_v1/refit_agent_run/refit/report.json",
+      "status": "COMPACT_RESEARCH_MODEL_READY_NEGATIVE_STABILITY_GATE",
+      "verification": "artifacts/mixture_descriptor_v1/verify_agent_run/verification/report.json"
+    }
+  ],
+  "coverage": "configs/hub/model_coverage_v23.json",
+  "publication": false,
+  "release_program": "configs/research/release_series_v7.json",
+  "rights_policy": "configs/rights/tdc_admet_v1.json",
+  "schema": "minimol_bio_followup_plan_v25",
+  "scored_benchmarks_may_be_retuned": false,
+  "status": "LOCAL_KIT_READY_BIGSOL_ADAPTER_AND_INSTALLED_FLOW_COMPLETE_CONTEXT_MODEL_QUALITY_PENDING",
+  "tasks": [
+    {
+      "actions": [
+        "Preserveinitial190kmodel,24sampler/fullpassfits and12descriptorCVfits+twofixedfullTRAINrefits. Allgatesfailed;holdout45119notmodelscored.",
+        "Use6785parameterresearchcandidatewithnegativegatecard;noadditionalmixtureHPObydefault.",
+        "Before anynewrecipe,predeclarewhat data/provenanceor independentcontrol changes justify it;existingfoldsaredevelopmentconsumed,notfreshconfirmation.",
+        "PrioritizeRNAindependentcohortreview andotherdomains;noholdoutopeninguntilafuturepasseddevelopmentgateandfrozenone-timeprotocol.",
+        "Pause automaticMixtureHPO;compact6785parameterresearchpackageworks,proceedotherdomainsfrompriorityqueue. Explicituserfocusmayoverride,butnonewindependentclaimfromoldcohorts."
+      ],
+      "automatic_publication": false,
+      "id": "mixture-train-only-stability",
+      "phase": "TINY_DESCRIPTOR_ABLATION_COMPLETE_RESEARCH_PACKAGE_READY_NO_STABILITY_WIN",
+      "priority": 6
+    },
+    {
+      "actions": [
+        "Preserve all18CVfits/twofixedepochfullTRAINrefits and earlier negativeholdout;noarchitecture/seed/blend selection from consumed cohorts.",
+        "Prospective reviewed measured source/cohort with compatible logmolefraction,temperature/solvent/phase provenance;do not merge molarlogS or invent labels.",
+        "Audit chemical/publication independence and freeze matched controls,primary metric,source hashes and stop rules before outcome decoding;CV selection is not confirmation.",
+        "Reuse research candidate/API for local work;independent quality/release claims remain open;original fiveprofilekit unchanged.",
+        "MixtureSolmetadata4381rows/38solutesnovelbyfamily+publication,427pureendpoints;phaseunverified,notclearedold-modelconfirmation. Revieworiginalpapersbeforeeligibleoutcomedecoding,do notpretendbinarymixturesfitoldinputAPI."
+      ],
+      "automatic_publication": false,
+      "folds_evidence": "artifacts/solv_context_models_v1/folds_agent_run/folds/report.json",
+      "folds_evidence_sha256": "6b9164da9ded0fc5205f7b8c7dcbf71594cc45ab1914ff06ab0b4047ba185091",
+      "id": "solv-context-prospective-confirmation",
+      "phase": "MIXTURE_SOURCE_REVIEWED_NOT_PRIMARY_CONFIRMATION_PHASE_EVIDENCE_REQUIRED",
+      "priority": 3
+    },
+    {
+      "actions": [
+        "Use release_series_v7.json/Release_Series_Execution_Plan_v7.md. Runtimewheel+5Apacheownweightconfigs packagedandverifiedlocally;no publicupload.",
+        "BigSolDB2.2measuredcontextadapter nowreadyviaexplicitcontract,notgenericpointtargetmerge. TRAIN57086/VAL9009/hold6465;holdoutnotmodel-scored.",
+        "Nextboundedcontextmodel/strongreferenceprotocol TRAIN/VALonly,MAElogmolefractionprimary;existingRidgeworsemedian,notnewexpertwin.",
+        "Installedwheelcheckblocksoriginalcheckout/data access andholdoutduringfit;dependenciesreused,notfreshresolver/OSmatrixcertification.",
+        "Solv/GB1/BBBarchiveclaimsunchanged,15TDCholdsremain;independentcohortquestionsandotherdomainsseparate."
+      ],
+      "automatic_publication": false,
+      "id": "first-release-three-experts",
+      "phase": "LOCAL_KIT_READY_CONTEXT_CV_RESEARCH_CANDIDATE_SEPARATE",
+      "priority": 0
+    },
+    {
+      "actions": [
+        "Use current sourcecatalogv22 and endpoint rights policy before new fitting;old LOCAL_USE is not permission.",
+        "Resolve exact-source rights for15ambiguous TDC tables via provenance/license evidence or choose another explicitly licensed source;do not mutate historical weights/metrics.",
+        "Continue7explicit publisher declarations with required attribution;model-weight/data release still separate.",
+        "HistoricaldirectnumericalCLIs and arbitraryPython are not contained by metadata gate;use current runner/Hub routes. Otherbio domains need their own rights review."
+      ],
+      "automatic_publication": false,
+      "id": "source-rights-clarification-before-fit",
+      "phase": "TDC15_AMBIGUOUS_NOTICES_AND_WEIGHT_RELEASE_SCOPE",
+      "priority": 0
+    },
+    {
+      "actions": [
+        "Keep existing weights fixed; no retuning on previously scored randomtest/human.",
+        "Find genuinely new measured compatible UTR/MRL endpoint and context; review source-specific terms and authentic family IDs.",
+        "Seal cohort and primary metric before one evaluation; no selection/calibration on its labels."
+      ],
+      "automatic_publication": false,
+      "id": "rna-fresh-independent-validation",
+      "phase": "REVIEWED_MATCHING_SOURCE_REQUIRED",
+      "priority": 1
+    },
+    {
+      "actions": [
+        "Respect new rights gate:BBB/Lipo/Microsome need sourceclarification before morefitting. Currenttest counts remain4/22,not10/22.",
+        "Preserve consumedBBB406/Lipo840/AqSolDB1997/Microsome221tests andallfixedseeds/ensembles;no testbasedretuning claimedindependent.",
+        "Reuse endpoint-specificMAE orSpearman contracts correctly. Rank scores are orderingonly,notphysicalclearance/probabilities;undefinedconstantcorrelation staysnull.",
+        "Nextreview binary AUROC/AUPRC endpoint protocols and source-specific paired/repeatedmeasurements before fitting;do not substitute ROC/AP metrics.",
+        "Review PPBR/clearance-hepatocyte repeats separately;18endpoints notclosedbyhistoricalweights.",
+        "Newindependentclaims requirefreshreviewedcohort;source-specific release rights remainseparate."
+      ],
+      "automatic_publication": false,
+      "id": "admet-canonical-evaluation-repair",
+      "phase": "FOUR_CANONICAL_ENDPOINTS_SIX_CYP_DEVELOPMENT_REFERENCES_RIGHTS_GATED",
+      "priority": 2
+    },
+    {
+      "actions": [
+        "Use recovered model routes; preserve the one-seed and assay/family limitations.",
+        "Check zero-effect/utility controls for Edit and matched context controls for lentiMPRA.",
+        "Predeclare bounded multiseed confirmation before fitting; do not repeat already-scored test-based selection."
+      ],
+      "automatic_publication": false,
+      "id": "edit-lentimpra-confirmation",
+      "phase": "FIXED_TRAINING_AND_INDEPENDENT_EVALUATION_PROTOCOL_REQUIRED",
+      "priority": 3
+    },
+    {
+      "actions": [
+        "Preserve failed fusion exactMAE and all fixedseeds;do not select/tune against scored test.",
+        "Use TRAIN/development to examine censor weighting/context encoder;include protein-only and strong matched controls.",
+        "Review independent measured source/version/assays and rights;freeze new assessment before next fits."
+      ],
+      "automatic_publication": false,
+      "id": "bind-quality-and-new-cohort",
+      "phase": "TRAIN_DEV_DIAGNOSTIC_THEN_NEW_FROZEN_HOLDOUT",
+      "priority": 5
+    },
+    {
+      "actions": [
+        "Preserveall6fits,internalholdoutandpublicvalidationsearch;no tuningagainstthese consumedcohorts or bestseed selection.",
+        "More reviewed originalTRAIN demonstration coverage with fresh inner-development;compare smaller interaction models andlinear2065reference before newindependentclaim.",
+        "Review stereochemical/template engine and nonstandard constraint extensions separately;current template-onlyno-retrieval protection is not a fullupstream precedent visibility implementation.",
+        "Freeze genuinely new assessment before modelchanges;privateevaluationanswers stayclosed and no automatic publication."
+      ],
+      "automatic_publication": false,
+      "id": "retro-rank-supervised",
+      "phase": "FIRST_STANDARD_ACHIRAL_TRAINED_SEARCH_COMPLETE_BROADER_QUALITY_PENDING",
+      "priority": 7
+    },
+    {
+      "actions": [
+        "Preserve zero-control improvement and inconclusive mutation-mean comparison;do not pick seed from test.",
+        "Acquire additional exactly matched assay/mutation context with reviewed rights;no synthetic biological labels.",
+        "Freeze leave-mutation/target evaluation and stronger controls before new fitting."
+      ],
+      "automatic_publication": false,
+      "id": "precision-broader-transfer",
+      "phase": "NEW_MEASURED_CONTEXTS_AND_PREDECLARED_TRANSFER",
+      "priority": 8
+    },
+    {
+      "actions": [
+        "Preserve allthree seeds,matchedlinearcontrol and current scored test;do not optimizeagainstthatheldout.",
+        "Review further measured objectives,missing-panel/querytransfer scopes and label/utility provenance.",
+        "Predeclare new cohorts and matched stronger controls;posterior safety/experimental preference claims require actual corresponding labels."
+      ],
+      "automatic_publication": false,
+      "id": "candidate-multiobjective-rank",
+      "phase": "FIRST_THREE_ASSAY_PILOT_COMPLETE_BROADER_SCOPE_PENDING",
+      "priority": 9
+    },
+    {
+      "actions": [
+        "Preserve160stepfit/native reload/allfailedfreegeneration receipts;do not call secondary response-set likelihood a repaired generator.",
+        "Use more reviewed TRAIN exposure/appropriate completion objective;freeze new assessment before changes.",
+        "Compare exacttaskquality with priors/matchedML and independent studies;QLoRA/DDP not implemented;public release separate."
+      ],
+      "automatic_publication": false,
+      "id": "bio-llm-adaptation",
+      "phase": "BINARY_PILOT_POINT_GAIN_FREE_GENERATION_AND_INDEPENDENT_QUALITY_PENDING",
+      "priority": 10
+    },
+    {
+      "actions": [
+        "Keep trained BloodMNIST cell models/control/test fixed;NLLcomparisonv2 is canonical,old wrong clipping comparison preserved.",
+        "Acquire additional reviewed image/text endpoints with true entity IDs;do not call class-name templates measured captions or claim patient independence.",
+        "Implement actual open-vocabulary/generative VLM backend only with matching reviewed paired task and controls;current CNN+charGRU classifier does not close that broader scope."
+      ],
+      "automatic_publication": false,
+      "id": "bio-vlm-backend-and-pilot",
+      "phase": "CLOSED_VOCAB_IMAGE_TEXT_COMPLETE_GENERAL_VLM_AND_TRANSFER_PENDING",
+      "priority": 11
+    },
+    {
+      "actions": [
+        "Keep all existing weights/data local under current terms.",
+        "After scientific checks, prepare attribution, cards, dependency/runtime measurements and reviewed release files.",
+        "Public upload is a separate explicit action, not an automatic job."
+      ],
+      "automatic_publication": false,
+      "id": "publication",
+      "phase": "LOCAL_LICENSED_KIT_READY_UPLOAD_SEPARATE",
+      "priority": 12
+    },
+    {
+      "actions": [
+        "Preserve all current GB1 seeds and fixed mean;do not retune on its scored test.",
+        "Select new measured nonclinical protein assays and family-aware transfer,not another split relabelled as heldout protein.",
+        "Compare stronger matched task-specific controls before any broader/SOTA claim."
+      ],
+      "automatic_publication": false,
+      "id": "protein-broader-transfer",
+      "phase": "ADDITIONAL_ASSAY_SOURCE_REVIEW_AND_NEW_PROTOCOL",
+      "priority": 13
+    },
+    {
+      "actions": [
+        "Preserve current Bacillus weights,validation choices and transfer labels;no test-based threshold/architecture search.",
+        "Review new genomes/clades and sequence-homology transfer protocol.",
+        "Add boundary/decoding metrics and matched established gene-finder controls before claiming full annotation or Carbon-A superiority."
+      ],
+      "automatic_publication": false,
+      "id": "cds-broader-genome-and-decoding",
+      "phase": "ADDITIONAL_REFERENCE_AND_HOMOLOGY_REVIEW_REQUIRED",
+      "priority": 14
+    }
+  ]
+}

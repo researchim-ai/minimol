@@ -1,0 +1,256 @@
+{
+  "actor_required": false,
+  "completed": [
+    {
+      "data": "artifacts/rna_variable_v1/prepare_agent_run/data",
+      "human_transfer": 3431,
+      "id": "rna-variable-length-review",
+      "model_trained": false,
+      "random_test": 5586,
+      "random_train": 45027,
+      "random_validation": 5558,
+      "report_sha256": "8cc028f16a44588304d5c889feaeaa71251bfb8338cdd7201706ffefc4d59c1c",
+      "source_gene_ids_available": false,
+      "status": "COMPLETED_WITH_COVERAGE_AND_GENE_LIMITATIONS"
+    }
+  ],
+  "publication": false,
+  "schema": "minimol_bio_followup_plan_v2",
+  "scored_benchmarks_may_be_retuned": false,
+  "status": "RNA_DATA_READY_MODEL_IMPLEMENTATION_NEXT",
+  "tasks": [
+    {
+      "candidate": {
+        "branch_kernel": 5,
+        "dilations": [
+          2,
+          4
+        ],
+        "head": 32,
+        "name": "masked_gated_cds_readout",
+        "normalization": "per-position LayerNorm across channels;mask after each block",
+        "parameters": "estimated about30k;verify actual instantiated count",
+        "readout": "masked mean/max plus CDS-proximal16position features plus normalized valid length",
+        "stem_kernel": 7,
+        "width": 32
+      },
+      "coverage": {
+        "excluded_control": {
+          "covered_lengths": 1,
+          "missing_lengths": [
+            100,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99
+          ],
+          "ranges": {
+            "25-44": 0,
+            "45-64": 1497,
+            "65-84": 0,
+            "85-100": 0
+          }
+        },
+        "human_transfer_inputs": {
+          "covered_lengths": 74,
+          "missing_lengths": [
+            100,
+            97
+          ],
+          "ranges": {
+            "25-44": 2108,
+            "45-64": 906,
+            "65-84": 368,
+            "85-100": 49
+          }
+        },
+        "test": {
+          "covered_lengths": 75,
+          "missing_lengths": [
+            98
+          ],
+          "ranges": {
+            "25-44": 2248,
+            "45-64": 2011,
+            "65-84": 1210,
+            "85-100": 117
+          }
+        },
+        "train": {
+          "covered_lengths": 76,
+          "missing_lengths": [],
+          "ranges": {
+            "25-44": 18178,
+            "45-64": 16383,
+            "65-84": 9503,
+            "85-100": 963
+          }
+        },
+        "validation": {
+          "covered_lengths": 74,
+          "missing_lengths": [
+            97,
+            98
+          ],
+          "ranges": {
+            "25-44": 2231,
+            "45-64": 2046,
+            "65-84": 1171,
+            "85-100": 110
+          }
+        }
+      },
+      "data": "artifacts/rna_variable_v1/prepare_agent_run/data",
+      "data_report_sha256": "8cc028f16a44588304d5c889feaeaa71251bfb8338cdd7201706ffefc4d59c1c",
+      "guaranteed_quality_gain": false,
+      "id": "rna-variable-compact-trainer",
+      "phase": "IMPLEMENTATION_REQUIRED_NOT_EXECUTED",
+      "priority": 1,
+      "recipe": {
+        "batch": "measure512vs1024throughput before fitting;lock one matched batch fitting memory budget",
+        "checkpoint_selection": "validation MAE then RMSE",
+        "device": "GPU0 explicitly opt-in;CPU default;GPU1 prohibited",
+        "epoch_schedule": "3flat then cosine to.00005",
+        "epochs": 30,
+        "execution": "bounded chunks<=120sec with durable model/optimizer/RNG resume",
+        "fresh_init": true,
+        "learning_rate": 0.001,
+        "loss": "MSE on TRAIN-standardized MRL",
+        "optimizer": "Adam",
+        "seeds": [
+          11,
+          29,
+          47
+        ],
+        "target_scaler": "TRAIN only"
+      },
+      "reference": {
+        "convolutions": 3,
+        "head": 40,
+        "kernel": 8,
+        "mask_after_each_activation": true,
+        "name": "masked_optimus_style_100",
+        "normalization": "none",
+        "parameters": "estimated714681;independent extension,not original authorweights/benchmark",
+        "readout": "channels-last flatten100 positions",
+        "width": 120
+      },
+      "required_before_fit": [
+        "encoder/mask and CPU loss/reload/resume tests",
+        "instantiate parameter counts and source-code SHA",
+        "freeze recipe and all input identities before model outputs",
+        "resolve sparse85-100nt coverage:reportcounts;any low-read fit-only augmentation must be separate predeclared taskversion with test/human unchanged",
+        "do not crop variable sequence into old50nt model"
+      ],
+      "required_before_test": [
+        "all predeclared models complete training and locked",
+        "do not fit scaler/calibration on heldout/human",
+        "primary random MAE and per-length coverage;undefined correlations remain null",
+        "secondary human transfer only,no gene-heldout claim"
+      ]
+    },
+    {
+      "go": "identity/QC/split and compute budget locked before fit",
+      "id": "tox21-compact-panel",
+      "metrics": [
+        "per-assay ROC-AUC",
+        "per-assay PR-AUC",
+        "defined-metric assay coverage"
+      ],
+      "official_final_or_test": false,
+      "outputs": [
+        "masked-label panel contract",
+        "grouped molecular split lock",
+        "matched per-assay controls",
+        "fixed three-seed compact multi-head experiment"
+      ],
+      "phase": "existing_reviewed_data_preflight",
+      "priority": 2,
+      "source": "nih.tox21_training2014",
+      "unknown_is_negative": false
+    },
+    {
+      "actor_required": false,
+      "arbitrary_shell_operation": false,
+      "id": "research-session-layer",
+      "outputs": [
+        "persisted typed job plan",
+        "input and runtime identities",
+        "budget and receipt-linked state transitions",
+        "resume only failed/missing jobs"
+      ],
+      "phase": "implementation",
+      "priority": 3
+    }
+  ]
+}

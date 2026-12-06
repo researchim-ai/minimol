@@ -1,0 +1,35 @@
+{
+  "schema": "minimol_b3db_source_v1",
+  "repository": "https://github.com/theochem/B3DB",
+  "revision": "75dab1cc607bb7a03f3de5c576cffd223e767844",
+  "license": "CC0-1.0",
+  "decision": "TRAIN_LOCAL_AFTER_DATA_AUDIT",
+  "files": [
+    {
+      "path": "B3DB/B3DB_classification.tsv",
+      "sha": "ae21ca402d571dd5373d21061acef789533bb54f",
+      "size": 2635683
+    },
+    {
+      "path": "B3DB/B3DB_classification_external.tsv",
+      "sha": "fdeea97691ee818387c1c3108acc7fab765e6a42",
+      "size": 63728
+    },
+    {
+      "path": "B3DB/B3DB_regression.tsv",
+      "sha": "5867a69a18a36cdccef7a3bfb03d13c70165889c",
+      "size": 378224
+    },
+    {
+      "path": "LICENSE",
+      "sha": "14b26dafec0eb0b6467bc6de9ec13cc174b45ea0",
+      "size": 7134
+    },
+    {
+      "path": "README.md",
+      "sha": "6eca9da23237ddfc08f304cb40595d9a8edf9525",
+      "size": 5955
+    }
+  ],
+  "raw_directory": "data/raw/b3db_release_v1"
+}

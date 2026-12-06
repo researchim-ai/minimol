@@ -1,0 +1,35 @@
+{
+  "schema": "minimol_bbb_protocol_v1",
+  "data": "artifacts/admet_canonical_v1/prepare_agent_run/data/bbb_martins",
+  "data_report_sha256": "532b7719986c77d16521645d140d33fc0f50b682ffa6a6a8731a8d9a464a3c49",
+  "code_sha256": "40942eab249f681eb4ec9d85acd99cfb4b552aa2dc4298c5b82812c24d27b36e",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "epochs": 160,
+  "batch": 256,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "min_epochs": 30,
+  "patience": 25,
+  "max_seconds_per_fit": 120,
+  "selection": "validation_auroc_earliest_tie",
+  "ensemble": "equal_probability_mean",
+  "invalid_smiles_fallback": "fixed_train_prior",
+  "controls": [
+    "logistic_C1_lbfgs",
+    "tanimoto_top5",
+    "train_prior"
+  ],
+  "primary": "auroc",
+  "secondary": [
+    "average_precision",
+    "brier",
+    "log_loss",
+    "accuracy_at_0_5"
+  ],
+  "test_role": "previously_public_archived_test_not_new_independent",
+  "rights": "LOCAL_USE"
+}

@@ -1,0 +1,17 @@
+{
+  "authorization": "User replied «ну делаем» to the 2026-11-26 plan proposing a separate hard cap of 24 GPU-hours on GPU0; execute profiles and admit complete training before long runs",
+  "cache": "data/processed/malinois_full_author_v1",
+  "device": "cuda:0",
+  "epochs": 60,
+  "minimum_epochs": 16,
+  "patience": 12,
+  "batch_size": 128,
+  "active_duplication": true,
+  "lr": 0.0003,
+  "ema_decay": 0.999,
+  "save_steps": 250,
+  "validation_target": 0.37800597217469284,
+  "test_target": 0.3419859037288504,
+  "validation_reference": "artifacts/reg_validation_gap_v1/predictions.npz",
+  "test_reference": "artifacts/reg_full_author_v1/test_comparison/malinois.npz"
+}

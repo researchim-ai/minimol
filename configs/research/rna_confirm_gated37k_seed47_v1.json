@@ -1,0 +1,10 @@
+{
+  "architecture": "gated37k",
+  "base": "artifacts/rna_development_v1/gated37k_agent_run/model",
+  "base_report_sha256": "f373435c782c5cf6f13c1524afa43faa7e497d641bfe5c4ee75d70d9c09e5b02",
+  "data": "/home/user/workspace/minimol/artifacts/rna_development_v1/prepare_agent_run/data",
+  "data_report_sha256": "040d3d3c1e2bd3db525b17029dafaff3641dd8964d2e204223283bc3a42af60f",
+  "epochs": 30,
+  "schema_version": "minimol_rna_confirmation_experiment_v1",
+  "seed": 47
+}

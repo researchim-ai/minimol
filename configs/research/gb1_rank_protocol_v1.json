@@ -1,0 +1,34 @@
+{
+  "schema": "minimol_gb1_rank_protocol_v1",
+  "recipes": [
+    "mlp_log_mse",
+    "mlp_log_rank",
+    "factor_log_mse",
+    "factor_log_rank"
+  ],
+  "seeds": [
+    11,
+    29
+  ],
+  "batch": 4096,
+  "epochs": 100,
+  "fit_seconds": 90,
+  "confirmation_seconds": 180,
+  "development_protocol": "configs/research/gb1_strong_controls_v1.json",
+  "development_protocol_sha256": "2ed20070033d45cb2366771507db4cbad6445c6fad04a84d313b70e4e80cf41e",
+  "controls": "artifacts/gb1_release_v1/controls",
+  "controls_report_sha256": "ca9885ad82649b3abfd42810ebd47e7fd09aa96423edfcab00ac36d7d25a12ac",
+  "code_pins": {
+    "src/minimol/research_gb1_rank.py": "15c68a05bd73282170ecc049ceb7e43cf9b7df47694cf67eba2b44e0258cf416",
+    "src/minimol/research_gb1.py": "bc8e4b338aebd0dccafb528b7fbdf1100cabff15c700a1fd5ff044dc3c848150",
+    "src/minimol/research_gb1_checks.py": "ffed7408de998cd41216ac9ab835ddb37c1ca17b2c8d58bd9d717b1ad2d28c8e"
+  },
+  "target": "log1p(native_DMS_score/0.01);prediction softplus(raw);inverse .01expm1;no source label mutation",
+  "loss": "MSE/std_train or Huber/std_train +0.2 softplus paired rank;ignore log-target gaps<0.1",
+  "optimizer": "AdamW lr0.001 weightdecay0.001 clip5",
+  "selection": "mean VAL Spearman across11/29,earliest recipe tie;seed11 fixedsingle;fixedmean11/29/47",
+  "early_stopping": "min20epochs patience15;time cap precedence;5epochs eligibility",
+  "primary": "seed11 Spearman minus frozen HGBabsolute reference",
+  "test_previously_consumed": true,
+  "automatic_publication": false
+}

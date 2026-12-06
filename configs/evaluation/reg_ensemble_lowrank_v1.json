@@ -1,0 +1,20 @@
+{
+  "manifest": "configs/models/reg_ensemble_research_v1.json",
+  "cache": "data/processed/malinois_full_author_v1",
+  "teacher_validation": "artifacts/reg_own_ensemble_benchmark_v1/validation_ensemble.npz",
+  "malinois_validation": "artifacts/reg_validation_gap_v1/predictions.npz",
+  "compact_validation": "artifacts/reg_construct_own_distill_v2/distilled/validation_predictions.npz",
+  "parameter_cap": 2053591,
+  "calibration_rows": 2048,
+  "repair_rows": 8192,
+  "probe_rows": 2048,
+  "ridge": 0.0001,
+  "repair_epochs": 16,
+  "batch_size": 128,
+  "repair_lr": 0.0001,
+  "seed": 11,
+  "stage_cap_seconds": 900,
+  "precision": "fp32",
+  "automatic_follow_on": false,
+  "test_access": false
+}

@@ -1,0 +1,23 @@
+{
+  "cache": "data/processed/malinois_full_author_v1",
+  "assay_context_checkpoint": "artifacts/reg_own_standard_export_v1/model.pt",
+  "assay_context_sha256": "6bc88d8c0fd0cd7799a02964337a406be8bafd9876f98db969249b5b12012ad0",
+  "compact_manifest": "configs/models/reg_lowrank_branch_research_v1.json",
+  "own_standard_validation": "artifacts/reg_dual_full_v1/validation_own.npz",
+  "seed": 29,
+  "epochs": 60,
+  "minimum_epochs": 16,
+  "patience": 12,
+  "active_duplication": true,
+  "lr": 0.0006,
+  "batch_candidates": [128, 256, 512, 768, 1024],
+  "save_steps": 100,
+  "memory_cap_gib": 22,
+  "stage_cap_seconds": 10800,
+  "pair_weights": [0.5, 0.5],
+  "mae_gain": 0.0025,
+  "rmse_gain": 0.005,
+  "guard_regression": 0.005,
+  "test_access": false,
+  "authorization": "User requests further improvements of own models. Train one fresh independent own encoder seed29 on full measured train; fixed own-only pair with compact model. No pretrained parameter import, foreign model/teacher targets or public-test tuning. Full max60ep or declared min16/patience12; profile admits whole horizon under3h from existing allocation."
+}

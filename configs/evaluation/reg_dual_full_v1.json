@@ -1,0 +1,23 @@
+{
+  "source_manifest": "configs/models/reg_lowrank_branch_research_v1.json",
+  "teacher_manifest": "configs/models/reg_dual_research_v1.json",
+  "cache": "data/processed/malinois_full_author_v1",
+  "published_validation": "artifacts/reg_encoder_mix20_benchmark_v1/validation_malinois.npz",
+  "epochs": 2,
+  "lr": 0.00001,
+  "warmup_steps": 50,
+  "seed": 11,
+  "precision": "bf16",
+  "save_steps": 100,
+  "train_batches": [128, 256, 512],
+  "inference_batches": [256, 512, 1024],
+  "memory_cap_gib": 22,
+  "stage_cap_seconds": 1800,
+  "parameter_cap": 2053591,
+  "mae_min_relative_gain": 0.0025,
+  "rmse_min_relative_gain": 0.005,
+  "guard_max_relative_regression": 0.005,
+  "test_access": false,
+  "automatic_follow_on": false,
+  "authorization": "User requests strong further improvements and retaining mixture; full-train both-encoder fixed dual-teacher recipe and a research post draft, no publication"
+}

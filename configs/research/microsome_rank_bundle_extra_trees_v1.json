@@ -1,0 +1,10 @@
+{
+  "schema": "minimol_admet_rank_export_v1",
+  "kind": "extra_trees",
+  "sources": [
+    {
+      "run": "artifacts/microsome_rank_pilot_v1/controls_agent_run/controls",
+      "report_sha256": "d8e205d3bc76295eb8da6b630a05234c3d542b03910042473267849d6ea3e4e0"
+    }
+  ]
+}

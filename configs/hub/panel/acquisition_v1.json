@@ -1,0 +1,16 @@
+{
+  "schema": "minimol_panel_acquisition_protocol_v1",
+  "date": "2026-12-01",
+  "predictor": "frozen uniform raw ensemble of seeds11/29/47; no predictor update",
+  "assays": ["SR-ARE", "SR-MMP", "SR-p53"],
+  "pools": "complete measured three-assay profiles, one label-blind representative per scaffold; size8, budget12, unit costs",
+  "training": {"seed": 11, "episodes": 600, "seconds": 60, "threads": 2, "optimizer": "Adam lr0.001", "actor": "12 public features ->32 tanh ->1 plus 4*assay entropy; zero final layer at initialization", "reward": "profile Brier decrease +0.25*accuracy increase +0.02*certificate coverage increase per query", "entropy_bonus": 0.01, "discount": 1.0, "gradient_clip": 1.0},
+  "checkpoints": [200, 400, 600],
+  "early_finish": "also retain final completed episode if walltime/explicit smaller unit-test budget ends before a fixed checkpoint; no retry",
+  "calibration_selection": "fixed calibration pools only: minimum final profile Brier, ties prefer higher accuracy, then coverage, then earliest checkpoint",
+  "validation": "only after actor sealed; same frozen raw-ensemble pools, six existing strategies and random20repeats; all budget curves and paired comparisons",
+  "train_predictor_probabilities": "in-sample predictor predictions, not OOF; possible train-to-calibration shift explicitly retained",
+  "test_access": false,
+  "publication": false,
+  "automatic_retry_or_sweep": false
+}

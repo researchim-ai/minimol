@@ -1,0 +1,29 @@
+{
+  "before_scoring": [
+    "Freeze all six candidate/reference models and target protocol",
+    "Review source/annotation rights and acquire bounded payload",
+    "Pin payloadbytes and audit exactcolumns/length/readdepth/labels before prediction",
+    "Map authentic human/SNV/engineered/reference and gene/transcript IDs",
+    "Exclude source exact/Hamming1 neighbors and define family-level grouping",
+    "Lock readQC and primarymetric before inspecting model outputs"
+  ],
+  "calibrate_on_target": false,
+  "context": {
+    "cds_context": "UNVERIFIED",
+    "cell": "HEK293T",
+    "chemistry": "UNVERIFIED",
+    "reporter": "eGFP"
+  },
+  "engineered_cohort": "diagnostic,separatefromprimary",
+  "fit_on_target": false,
+  "independent_laboratory": false,
+  "metadata_sha256": "b04c3c3a3eb1774f375f97fae27e1323d02b6c94c65e47536dce06009165965c",
+  "payload_sha256": null,
+  "proposed_primary": "zero-shot MRL on verified human-reference50nt cohort;do not assume all designedlibrary ishuman",
+  "proposed_secondary": "paired variant-effect task only after verifying labeldefinition/reference-alternate mapping",
+  "publication": false,
+  "schema": "minimol_rna_designed_evaluation_plan_v1",
+  "source_id": "geo.sample2019_designed_library",
+  "status": "METADATA_REVIEW_ONLY_NOT_EXECUTABLE",
+  "target_labels_read": false
+}

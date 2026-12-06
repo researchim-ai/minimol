@@ -1,0 +1,6 @@
+{
+  "schema_version": "minimol_research_request_v1",
+  "operation": "ml.regression.train",
+  "parameters": {"config": "artifacts/research_regression_v1/solubility_experiment.json"},
+  "wall_seconds": 180
+}

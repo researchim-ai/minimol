@@ -1,0 +1,24 @@
+{
+  "schema": "minimol_gb1_controls_config_v1",
+  "assay_id": "SPG1_STRSG_Wu_2016",
+  "data": "artifacts/protein_gb1_v1/data",
+  "data_report_sha256": "26cb0c907455aa1b4a51fd6d1517fc772f33ccab8bf43645fbe22f1065cbc866",
+  "code_pins": {
+    "src/minimol/research_gb1.py": "bc8e4b338aebd0dccafb528b7fbdf1100cabff15c700a1fd5ff044dc3c848150",
+    "src/minimol/research_gb1_checks.py": "ffed7408de998cd41216ac9ab835ddb37c1ca17b2c8d58bd9d717b1ad2d28c8e"
+  },
+  "rights_review": "LICENSES/ProteinGym_GB1_Release_Review_v1.md",
+  "rights_review_sha256": "db4654d114bb4b8ab8b058c8c04a49706e7c58ce1012d57e04c2ffbca9c5e2eb",
+  "rights_evidence": "artifacts/gb1_release_v1/rights_evidence_network",
+  "rights_evidence_report_sha256": "c93d9bd13b2787d01fc85e679faa72be322a4662e9084fe404be5a6b7fe952f7",
+  "legacy_controls": "artifacts/protein_gb1_v1/controls",
+  "legacy_controls_report_sha256": "b9ed916ad0bc98c2c330779d5addc5fd2d057ea7636bc554ca76820ce10c7ae0",
+  "new_fits": 3,
+  "recipe": "fixed HGB categorical4 squared/absolute loss maxiter160leaf31minleaf64lr.1l2=1;pairwiseRidgealpha10 log1p/expm1 nonnegative;TRAIN mean/median;reuse raw additive/pairwise controls",
+  "selection": "primary rank reference=max VAL Spearman;MAE reference=min VAL MAE;fixed candidate order ties",
+  "max_wall_seconds": 300,
+  "primary": "fixed seed11 single Spearman vsVAL rank reference;secondaryMAE and fixedensemble",
+  "test_previously_consumed": true,
+  "no_neural_fitting": true,
+  "automatic_publication": false
+}

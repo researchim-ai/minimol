@@ -1,0 +1,42 @@
+{
+  "automatic_publication": false,
+  "budget": {
+    "batch": 1024,
+    "epochs": 160,
+    "fit_seconds": 90
+  },
+  "checkpoint_selection": "family-hash20percent inside coretraining;reusefrozen genericfamily split;never evaluation",
+  "data": "artifacts/mixture_data_v1/data",
+  "folds": "artifacts/mixture_cv_v1/folds/folds.parquet",
+  "gate": "meanfoldgain>=2%;worstfoldgain>=-2%;pooledrowMAEstrictlyimproves;family/systemmacro no worse;eachseedmeanfoldMAEbettercontrol;all18fits>=5epochs",
+  "holdout_allowed": false,
+  "independent_quality_claim": false,
+  "outer_validation_allowed": false,
+  "pins": {
+    "artifacts/mixture_baseline_v1/controls/report.json": "520835afa43ab0c45c48101c4551e629197694bf86b96b4ea9be32cb1c25206a",
+    "artifacts/mixture_cv_v1/folds/folds.parquet": "13069899104c176920556fb3d204462d4d36655e73f94f8914783ad4558e922d",
+    "artifacts/mixture_cv_v1/folds/report.json": "49810c61645ac5e1ac0ac92f89166dd1e4ef6810e58fce22e46d5645338846e1",
+    "artifacts/mixture_data_v1/data/report.json": "871a182c575e914e3bfa0b7b249a9e73c8e7ac7cb18e83eb9d9a48afb27f1673",
+    "src/minimol/research_admet_continuous_checks.py": "b718aaddc8f0f7c951734d40ba0f3ccf5205c6502bbcfcbeea8f05454bcfcbad",
+    "src/minimol/research_bigsol_data.py": "029d0d9d1349b0ebf16c13815d73decd7a76dbb661119c2ba731ac17a5630a44",
+    "src/minimol/research_bigsol_source.py": "4e397460ddf85f6436f7d96e5028234e2f840dc6df783f6915461d64877e9064",
+    "src/minimol/research_lipo.py": "5c4ccf84f16da314dab0bb5804e5fcb96da785165ec5a6d6512a5879d2dbd382",
+    "src/minimol/research_mixture_baseline.py": "6bdd2ce058cff60258faa4d0e4989dd3379e547dd5e8a9f74fdc028d3247a1b2",
+    "src/minimol/research_mixture_cv.py": "45e41bfe6b8219533a1297c94b267aea8a39267639aa6c47571e2d3415af316c",
+    "src/minimol/research_mixture_data.py": "27f44cd0ec7a2e890d618cf385c0f181650c9aab2ec3cf11b9bae7fe1ab07cd7",
+    "src/minimol/research_mixture_neural.py": "024a6ea47320af3f73b0a90549df5393bab8b2de66b1b4bbe6b6e9065e5e04aa",
+    "src/minimol/research_solv_context.py": "bc4429557b11fa871fbd5ca4645d89d4a8b296a62badaae76554e31ee9d30025",
+    "src/minimol/research_solv_context_cv.py": "13910db4df1e1cb0f6bf5a1a86876a12aa0fa8c57657dfe5620da842b0569618"
+  },
+  "primary": "unweightedmeanfoldMAEof fixed11/29logmean vs matchedET35descriptor64trees",
+  "recipes": [
+    "curve_uniform",
+    "row_uniform",
+    "family_uniform"
+  ],
+  "schema": "minimol_mixture_cv_protocol_v1",
+  "seeds": [
+    11,
+    29
+  ]
+}

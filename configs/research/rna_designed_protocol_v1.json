@@ -1,0 +1,16 @@
+{
+  "acquisition_lock": "artifacts/rna_designed_v1/acquisition_lock.json",
+  "acquisition_lock_sha256": "37bff363ddc2e28e9d7aa6c055fc305817142ca24ba676252d7804189a7e182c",
+  "annotation_notebook": "artifacts/rna_designed_v1/source_review/human_utr_modeling.ipynb",
+  "annotation_sha256": "6cbb9d2eb2adbe272b3b475304371e507c8005a9663c1e617ea92517ca3e02f4",
+  "calibrate_on_target": false,
+  "ensemble": false,
+  "fit_on_target": false,
+  "minimum_reads": 100,
+  "payload_sha256": "b72ac298cb0f4d21f911d330c0def06f8d94f15d9f8cc22f3a50ae87a7ef7ee5",
+  "primary": "human_reference",
+  "publication": false,
+  "raw": "data/raw/rna_designed_v1/GSM3130443_designed_library.csv.gz",
+  "review": "LICENSES/Sample2019_Designed_Evaluation_Review.md",
+  "schema_version": "minimol_rna_designed_protocol_v1"
+}

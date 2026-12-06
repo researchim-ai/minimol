@@ -1,0 +1,132 @@
+{
+  "actor_required": false,
+  "completed": [
+    {
+      "data": "artifacts/rna_variable_v1/prepare_agent_run/data",
+      "human_transfer": 3431,
+      "id": "rna-variable-length-review",
+      "model_trained": false,
+      "random_test": 5586,
+      "random_train": 45027,
+      "random_validation": 5558,
+      "report_sha256": "8cc028f16a44588304d5c889feaeaa71251bfb8338cdd7201706ffefc4d59c1c",
+      "source_gene_ids_available": false,
+      "status": "COMPLETED_WITH_COVERAGE_AND_GENE_LIMITATIONS"
+    },
+    {
+      "epochs": 30,
+      "evidence": "artifacts/rna_masked_v1/series_card.json",
+      "evidence_sha256": "ee6cee21652443bdbbf1f7be2c7b0bc38849a2a1cf40fe64268ac9ad57b0ae8b",
+      "id": "rna-variable-compact-trainer",
+      "models": 6,
+      "parameters": {
+        "masked_gated": 30081,
+        "masked_optimus": 714681
+      },
+      "primary_criterion_passed": false,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "status": "COMPLETE_NEGATIVE_QUALITY_RESULT",
+      "test_mean_mae": {
+        "masked_gated": 0.502400892447513,
+        "masked_optimus": 0.39985444023735733
+      }
+    },
+    {
+      "additional_parameters": 1600,
+      "all_pairs_lower_mae": true,
+      "control_mean_mae": 0.48802179634393833,
+      "evidence": "artifacts/rna_readout_v1/summarize_agent_run/summary/series_card.json",
+      "evidence_sha256": "9b727a8cf1e200da21a716e4ab0d265d28dcab43c2bc0e502cc964e230f48671",
+      "heldout_labels_parsed_this_stage": false,
+      "human_labels_parsed_this_stage": false,
+      "id": "rna-readout-controlled-development",
+      "parameters": 31681,
+      "reference_mean_mae": 0.3964617319872381,
+      "relative_mean_mae_gain": 0.146360954289376,
+      "status": "COMPLETED_DEVELOPMENT_GAIN",
+      "validation_mean_mae": 0.416594460517024
+    }
+  ],
+  "publication": false,
+  "schema": "minimol_bio_followup_plan_v4",
+  "scored_benchmarks_may_be_retuned": false,
+  "status": "CONTROLLED_READOUT_DEVELOPMENT_IMPROVED_NOT_REFERENCE_WIN",
+  "tasks": [
+    {
+      "budget": "one predeclared continuation per model,not an epoch or LR sweep",
+      "caveats": [
+        "previous test/human alreadyviewed;new independent reviewed heldout needed for confirmation",
+        "projection alters both proximal mixing and distal access;not pure evidence of distal biological causality"
+      ],
+      "go": "candidate lowermeanMAE than matched reference;allseeds and sparse lengthcounts reported",
+      "guaranteed_quality_gain": false,
+      "hypothesis": "best checkpoints at30/30/28,convergence may contribute to remaining5.08percent devgap;not established",
+      "id": "rna-readout-convergence-development",
+      "phase": "PLANNED_NOT_EXECUTED",
+      "priority": 1,
+      "proposal": {
+        "batch": 1024,
+        "families": [
+          "fixed16",
+          "projected16",
+          "reference"
+        ],
+        "learning_rate_after_parent": 5e-05,
+        "parent_current_model_and_optimizer": true,
+        "parent_epochs": 30,
+        "retain_parent_best_weights_and_metric": true,
+        "seeds": [
+          11,
+          29,
+          47
+        ],
+        "target_epochs": 90
+      },
+      "required_before_fit": [
+        "new versioned continuation backend;do not mutate frozen specs or runtimes",
+        "pin parent checkpoints/spec/data/sourceSHA;verify CPU optimizer/RNG resume parity",
+        "freeze all family/seed jobs and stopping/selection rules before outputs",
+        "bounded<=120sec process with durable resume;GPU0 opt-in only"
+      ],
+      "selection": "validation only;same continuation recipe for all3families;no new test/human selection",
+      "stop": "if fixed continuation does not improve enough,preserve negative result;no automatic sweep"
+    },
+    {
+      "go": "identity/QC/split and compute budget locked before fit",
+      "id": "tox21-compact-panel",
+      "metrics": [
+        "per-assay ROC-AUC",
+        "per-assay PR-AUC",
+        "defined-metric assay coverage"
+      ],
+      "official_final_or_test": false,
+      "outputs": [
+        "masked-label panel contract",
+        "grouped molecular split lock",
+        "matched per-assay controls",
+        "fixed three-seed compact multi-head experiment"
+      ],
+      "phase": "existing_reviewed_data_preflight",
+      "priority": 2,
+      "source": "nih.tox21_training2014",
+      "unknown_is_negative": false
+    },
+    {
+      "actor_required": false,
+      "arbitrary_shell_operation": false,
+      "id": "research-session-layer",
+      "outputs": [
+        "persisted typed job plan",
+        "input and runtime identities",
+        "budget and receipt-linked state transitions",
+        "resume only failed/missing jobs"
+      ],
+      "phase": "implementation",
+      "priority": 3
+    }
+  ]
+}

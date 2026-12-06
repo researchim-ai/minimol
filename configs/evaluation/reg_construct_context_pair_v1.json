@@ -1,0 +1,15 @@
+{
+  "source": "artifacts/reg_construct_rc_pair_v1/rc_consistency/candidate.pt",
+  "cache": "data/processed/malinois_full_author_v1",
+  "validation_reference": "artifacts/reg_validation_gap_v1/predictions.npz",
+  "device": "cuda:0",
+  "seed": 11,
+  "epochs": 3,
+  "patience": 4,
+  "batch_size": 512,
+  "precision": "bf16",
+  "lr": 0.00003,
+  "save_steps": 100,
+  "validation_target": 0.37800597217469284,
+  "authorization": "User asks to design and build a better compact model to beat Malinois; one bounded architecture-extension pilot, matched base and context arms, total30min within original allocation, no auto follow-ons"
+}

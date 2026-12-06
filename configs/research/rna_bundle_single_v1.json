@@ -1,0 +1,10 @@
+{
+  "schema": "minimol_rna_bundle_export_v1",
+  "members": [
+    {
+      "path": "artifacts/rna_pretrained_v1/gated63k_11_agent_run/model",
+      "seed": 11,
+      "report_sha256": "94025cc0b8c6f1ed1837adb3c34b9190891de7de79e1551138cc36a72aaa6138"
+    }
+  ]
+}

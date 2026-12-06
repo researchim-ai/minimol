@@ -1,0 +1,16 @@
+{
+  "schema": "minimol_rna_encoder_protocol_v1",
+  "date": "2026-12-02",
+  "reference": "artifacts/research_regression_v1/rna_run/model",
+  "architecture": "50nt directional onehot4;Conv1d4to24/k7;GroupNorm4/SiLU;residual depthwise24/k5/dilation2 +pointwise24to24/GN4/SiLU;position-preserving flatten1200to32/LN/SiLU/dropout0.1/head1",
+  "expected_parameters": 40065,
+  "training": {"seed": 11, "max_epochs": 10, "training_seconds": 45, "batch_size": 256, "threads": 2},
+  "optimizer": "AdamW lr0.001/weight_decay0.01/clip1",
+  "target": "train-only standardization, SmoothL1 beta1; original MRL units at inference",
+  "selection": "validation MAE then RMSE; complete epochs only; same full train/validation as reference MLP/Ridge",
+  "scope": "one architecture/seed,matched data and external update settings;different architecture has different FLOPs; no independent test/SOTA claim",
+  "automatic_retry_or_sweep": false,
+  "test_access": false,
+  "gpu": false,
+  "publication": false
+}

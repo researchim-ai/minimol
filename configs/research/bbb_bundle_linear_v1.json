@@ -1,0 +1,5 @@
+{
+  "schema": "minimol_bbb_linear_export_v1",
+  "run": "artifacts/bbb_pilot_v1/controls_agent_run/controls",
+  "report_sha256": "e0688ed9048334e8e2a1b822d20dd01d4df585814a7f10d8e3f988719c8c8fbc"
+}

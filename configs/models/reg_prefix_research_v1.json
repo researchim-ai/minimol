@@ -1,0 +1,23 @@
+{
+  "schema": "minimol_reg_prefix_research_v1",
+  "model_id": "Minimol-Reg-Prefix-2.04M-research-v1",
+  "parameters": 2039033,
+  "assays": [
+    "K562",
+    "HepG2",
+    "SK-N-SH"
+  ],
+  "units": "log2 fold change",
+  "context": "Gosai public MPRA reporter setup",
+  "license_status": "LOCAL_USE",
+  "release_status": "RESEARCH_ONLY_NOT_PUBLIC_RELEASE",
+  "validation_mae": 0.38433579420101927,
+  "validation_scope": "adaptive development, not independent confirmation",
+  "strong_stratum_regression": true,
+  "components": {
+    "compact": {
+      "path": "../../artifacts/reg_construct_prefix_supervised_v1/candidate.pt",
+      "sha256": "bca1d78e503344ebeef55ef5bd6b74804b2eb7a93517ca2e85df00d1c993fc75"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "schema_version": "minimol_research_request_v1",
+  "operation": "data.list",
+  "parameters": {"domain": "molecule"},
+  "wall_seconds": 30
+}

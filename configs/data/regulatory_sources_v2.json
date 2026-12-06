@@ -1,0 +1,105 @@
+{
+  "version": "regulatory_source_review_v2",
+  "date": "2026-11-24",
+  "sources": [
+    {
+      "id": "siraj2026",
+      "publication": "https://doi.org/10.1038/s41586-026-10121-6",
+      "deposit": "https://zenodo.org/records/15297965",
+      "license_metadata": "cc-by-nc-4.0",
+      "status": "metadata_audited_novelty_not_verified",
+      "role": "matched_cell_MPRA_and_variant_effect",
+      "must_check": [
+        "overlap_with_Gosai_UKBB_GTEX",
+        "BBJ_new_unique_DNA",
+        "parent_locus_holdouts",
+        "data_terms"
+      ],
+      "training_ready_for_new_expansion": false
+    },
+    {
+      "id": "gosai2024_measured_synthetic",
+      "publication": "https://doi.org/10.1038/s41586-024-08070-z",
+      "deposit": "https://zenodo.org/records/10698014",
+      "license_metadata": "cc-by-nc-4.0",
+      "status": "metadata_audited_not_imported",
+      "role": "measured_active_CRE_and_design_benchmark",
+      "must_check": [
+        "measured_not_predicted_columns",
+        "independent_design_families",
+        "exact_near_RC_and_parent_leakage",
+        "actual_supplement_version"
+      ],
+      "training_ready_for_new_expansion": false
+    },
+    {
+      "id": "sahu2022",
+      "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8920891/",
+      "deposit": "https://zenodo.org/records/5101420",
+      "license_metadata": "cc-by-4.0",
+      "status": "metadata_audited_not_imported",
+      "role": "functional_pretraining_with_separate_classification_targets",
+      "must_check": [
+        "archive_member_manifest",
+        "classification_vs_quantitative_targets",
+        "RNA_selected_vs_input_background",
+        "cell_assay_labels",
+        "held_locus_purge"
+      ],
+      "training_ready_for_new_expansion": false
+    },
+    {
+      "id": "sure2019_parm2026",
+      "publication": "https://doi.org/10.1038/s41586-025-10093-z",
+      "accessions": [
+        "GSE128325",
+        "GSE301246"
+      ],
+      "license_metadata": "needs_data_specific_check",
+      "status": "processed_endpoints_identified_not_imported",
+      "role": "promoter_functional_pretraining",
+      "must_check": [
+        "shared_SuRE_origin_deduplication",
+        "allele_sequences",
+        "full_88_to_600bp_support",
+        "assembly_and_overlap_groups",
+        "source_counts_not_independent_loci"
+      ],
+      "training_ready_for_new_expansion": false
+    },
+    {
+      "id": "sharpr2016",
+      "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5125825/",
+      "accessions": [
+        "GSE71279"
+      ],
+      "license_metadata": "needs_data_specific_check",
+      "status": "processed_endpoint_identified_not_imported",
+      "role": "measured_tiled_reporter_training",
+      "must_check": [
+        "construct_activity_vs_inferred_nucleotide_scores",
+        "parent_tile_grouping",
+        "novelty_vs_existing_corpus",
+        "data_terms"
+      ],
+      "training_ready_for_new_expansion": false
+    },
+    {
+      "id": "agarwal2025_expansion",
+      "publication": "https://doi.org/10.1038/s41586-024-08430-9",
+      "deposit": "https://zenodo.org/records/8219231",
+      "license_metadata": "cc-by-4.0",
+      "status": "model_subset_imported_full_joint_library_novelty_pending",
+      "role": "quantitative_lentiMPRA",
+      "must_check": [
+        "additional_unique_DNA_after_existing_import",
+        "orientation_labels",
+        "library_version_targets",
+        "holdout_purge"
+      ],
+      "training_ready_for_new_expansion": false
+    }
+  ],
+  "bulk_downloads_this_review": false,
+  "GPU_training_started_this_review": false
+}

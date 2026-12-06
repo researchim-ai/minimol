@@ -1,0 +1,10 @@
+{
+  "schema": "minimol_lipo_export_v1",
+  "kind": "neural",
+  "sources": [
+    {
+      "run": "artifacts/lipo_pilot_v1/seed11_agent_run/model",
+      "report_sha256": "1e34f0b9858581c126ee99b44ca841f116e4445bcf7523877ffcd3f0556477b0"
+    }
+  ]
+}

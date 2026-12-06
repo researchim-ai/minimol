@@ -1,0 +1,39 @@
+{
+  "schema": "minimol_rna_author_style_protocol_v1",
+  "source_sha256": "23bbd468ff6c6905f11e7dfdd7509601730e0f99c8ad2a78f37f3dfe99c31719",
+  "author_commit": "d53df410c7fb3fcd4bc4541bd7e8c6dc52b66fbe",
+  "author_notebook_sha256": "c0910309874b849f773a37e90a672b52f63955d7581245369d65bff62ffd9452",
+  "certified_author_ids": false,
+  "split": {
+    "top": 280000,
+    "train": 260000,
+    "test": 20000,
+    "order": "total_reads desc,originalCSVrow asc;ties recorded,not certifiedPKL ordering"
+  },
+  "recipe": {
+    "seed": 11,
+    "epochs": 3,
+    "batch_size": 128,
+    "optimizer": "Adam .001 betas .9/.999 eps1e-8",
+    "loss": "MSE train-only target standardization",
+    "checkpoint": "fixed finalepoch;no val/test selection",
+    "initialization": "independent XavierUniform zeroBias for conv/linear,both architectures",
+    "device": "cuda:0",
+    "gpu_memory_fraction": 0.08,
+    "tf32": false
+  },
+  "candidate": {
+    "name": "minimol40k",
+    "parameters": 40065
+  },
+  "reference": {
+    "name": "optimus_style",
+    "parameters": 474681,
+    "scope": "independent architectural reimplementation,not original weights/identical Keras trajectory"
+  },
+  "weights_reused": false,
+  "teacher": false,
+  "primary": ">=2% lower MAE and pairedsequencebootstrap95upper<0;one seed,no SOTA claim",
+  "test_scale": "train scaler only;do not use author helper which fits scaler on test labels",
+  "publication": false
+}

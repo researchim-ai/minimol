@@ -1,0 +1,43 @@
+{
+  "schema": "minimol_panel_pilot_v1",
+  "date": "2026-12-01",
+  "source": "nih.tox21_training2014",
+  "archive_sha256": "024a3ae2690bcd4a593e6e0b10b455470b9bcb1d8f299dd36f220a250181517b",
+  "split": "own scaffold hash seed11,65train/15calibration/10validation/10heldout inside original training archive",
+  "training": {
+    "seed": 11,
+    "epochs": 30,
+    "seconds": 120,
+    "architecture": "fresh1024-256-128-12, LN SiLU dropout0.2",
+    "loss": "equal-assay masked BCE",
+    "optimizer": "AdamW lr0.001 weight_decay0.01 batch256",
+    "calibration": "Platt per assay on calibration only",
+    "controls": "LogReg C1 per assay on the same train",
+    "gpu": false
+  },
+  "benchmark": {
+    "assays": [
+      "SR-ARE",
+      "SR-MMP",
+      "SR-p53"
+    ],
+    "goal": "classify any-assay-active profile, no clinical claim",
+    "pool_size": 8,
+    "budget": 12,
+    "assay_costs": "one simulated unit each",
+    "cohort": "complete measured three-assay validation rows, one label-blind representative per scaffold, disjoint pools",
+    "strategies": [
+      "random20repeats",
+      "fixed_order",
+      "assay_uncertainty",
+      "frozen_information",
+      "profile_information",
+      "greedy_certification"
+    ],
+    "note": "analytic strategies, no new learned acquisition-policy advantage claimed"
+  },
+  "test_materialized_or_scored": false,
+  "external_pretrained_weights": false,
+  "sweep": false,
+  "rights": "LOCAL_USE, no publication"
+}

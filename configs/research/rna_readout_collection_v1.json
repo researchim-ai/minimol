@@ -1,0 +1,12 @@
+{
+  "models": {
+    "11": "artifacts/rna_readout_v1/projected16_11_agent_run/model",
+    "29": "artifacts/rna_readout_v1/projected16_29_agent_run/model",
+    "47": "artifacts/rna_readout_v1/projected16_47_agent_run/model"
+  },
+  "protocol": {
+    "path": "configs/research/rna_readout_protocol_v1.json",
+    "sha256": "4c97f9e0f67a555f9a7c539689edbb39b9bad8bd101ee31a08bafca0ce718f79"
+  },
+  "schema": "minimol_rna_readout_collection_v1"
+}

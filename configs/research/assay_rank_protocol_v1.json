@@ -1,0 +1,25 @@
+{
+  "assembly": "data/processed/tox21_panel_v1",
+  "assessment_gate": "mean neural validation regret below TRAIN prior",
+  "batch": 128,
+  "data": "artifacts/assay_rank_v1/data",
+  "data_report_sha256": "af1eab4d3eafaa14b263677cc82c0902f82a24bca12ac036b27ef8c17345bd1b",
+  "device": "cuda:0",
+  "epochs": 60,
+  "lr": 0.001,
+  "max_seconds_per_fit": 120,
+  "memory_fraction": 0.08,
+  "schema": "minimol_assay_rank_protocol_v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "temperature": 0.15,
+  "validation_selection": "mean feasible query regret",
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ]
+}

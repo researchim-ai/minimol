@@ -1,0 +1,18 @@
+{
+  "source": "artifacts/reg_construct_rc_pair_v1/rc_consistency/candidate.pt",
+  "other_teacher": "artifacts/reg_readout_probe_v1/summary/candidate.pt",
+  "saved_current_validation": "artifacts/reg_construct_rc_pair_v1/rc_consistency/validation_predictions.npz",
+  "saved_other_validation": "artifacts/reg_readout_probe_v1/validation_predictions.npz",
+  "cache": "data/processed/malinois_full_author_v1",
+  "validation_reference": "artifacts/reg_validation_gap_v1/predictions.npz",
+  "device": "cuda:0",
+  "seed": 11,
+  "epochs": 3,
+  "patience": 4,
+  "batch_size": 512,
+  "precision": "bf16",
+  "lr": 0.0001,
+  "save_steps": 100,
+  "validation_target": 0.37800597217469284,
+  "authorization": "User requests immediate further work toward beating Malinois; one bounded own-ensemble distillation pilot, total30min onGPU0 within original allocation; no automatic follow-on or test"
+}

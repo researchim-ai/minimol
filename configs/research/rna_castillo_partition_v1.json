@@ -1,0 +1,11 @@
+{
+  "inputs": "artifacts/rna_castillo_inputs_v1/data",
+  "outcome_access": false,
+  "pins": {
+    "artifacts/rna_castillo_inputs_v1/data/report.json": "db95349b1d97488474ed29311acacf0a3afe32f1950dd5dfe9eaf5be84f14b99",
+    "configs/research/rna_castillo_assessment_v1.json": "c91fb2aca14bb3f4fa01843339aecb3d2659ef700a639888afbefb74db814adc",
+    "src/minimol/research_rna_castillo_partition.py": "9eba863de44dc4163f52c1f3723519792e21993912f5b9c0e39baa9c988de6c6"
+  },
+  "reason": "reserve future CC-BY-only model development/test before first outcome decoding",
+  "schema": "minimol_rna_castillo_partition_protocol_v1"
+}

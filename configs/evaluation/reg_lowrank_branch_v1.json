@@ -1,0 +1,22 @@
+{
+  "source_manifest": "configs/models/reg_lowrank_folded_reference_v1.json",
+  "primary_manifest": "configs/models/reg_lowrank_research_v2.json",
+  "teacher_manifest": "configs/models/reg_ensemble_research_v1.json",
+  "cache": "data/processed/malinois_full_author_v1",
+  "malinois_validation": "artifacts/reg_validation_gap_v1/predictions.npz",
+  "compact_validation": "artifacts/reg_construct_own_distill_v2/distilled/validation_predictions.npz",
+  "block_index": 4,
+  "layer": "expanded.primary.encoder.blocks.4.mix",
+  "old_rank": 8,
+  "extra_rank": 12,
+  "parameter_cap": 2053591,
+  "train_rows": 32768,
+  "probe_rows": 2048,
+  "epochs": 16,
+  "batch_candidates": [128, 256, 512],
+  "lr": 0.0003,
+  "seed": 11,
+  "stage_cap_seconds": 360,
+  "automatic_follow_on": false,
+  "test_access": false
+}

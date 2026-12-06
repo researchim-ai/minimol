@@ -1,0 +1,101 @@
+{
+  "source": "lentimpra_agarwal2025",
+  "revision": "5fc18557bbc86d61b3ba30418131c10e4a664dc9",
+  "publication": "https://doi.org/10.1038/s41586-024-08430-9",
+  "author_deposit": "https://zenodo.org/records/8219231",
+  "license_evidence": [
+    "https://zenodo.org/api/records/8219231",
+    "https://www.encodeproject.org/about/data-use-policy/"
+  ],
+  "decision": "LOCAL_USE",
+  "max_bytes": 400000000,
+  "files": [
+    {
+      "path": "HepG2.tsv",
+      "cell": "HepG2",
+      "kind": "measured_labels",
+      "url": "https://raw.githubusercontent.com/autosome-ru/human_legnet/5fc18557bbc86d61b3ba30418131c10e4a664dc9/datasets/original/HepG2.tsv",
+      "size": 66485561,
+      "git_blob_sha1": "b9ea0d43fa5e8069a0d4b8cbdbcb8851b7414293",
+      "license": "CC-BY-4.0 (author Zenodo data deposit)"
+    },
+    {
+      "path": "HepG2_averaged.tsv",
+      "cell": "HepG2",
+      "kind": "evaluation_labels",
+      "url": "https://raw.githubusercontent.com/autosome-ru/human_legnet/5fc18557bbc86d61b3ba30418131c10e4a664dc9/datasets/original/HepG2_averaged.tsv",
+      "size": 67111987,
+      "git_blob_sha1": "6353e6a89545c059a96e6997a5755dfd8ddcb4d2",
+      "license": "CC-BY-4.0 (author Zenodo data deposit)"
+    },
+    {
+      "path": "K562.tsv",
+      "cell": "K562",
+      "kind": "measured_labels",
+      "url": "https://raw.githubusercontent.com/autosome-ru/human_legnet/5fc18557bbc86d61b3ba30418131c10e4a664dc9/datasets/original/K562.tsv",
+      "size": 101249217,
+      "git_blob_sha1": "72053eb4919c700c75935d149bf1d1d4a801ac23",
+      "license": "CC-BY-4.0 (author Zenodo data deposit)"
+    },
+    {
+      "path": "K562_averaged.tsv",
+      "cell": "K562",
+      "kind": "evaluation_labels",
+      "url": "https://raw.githubusercontent.com/autosome-ru/human_legnet/5fc18557bbc86d61b3ba30418131c10e4a664dc9/datasets/original/K562_averaged.tsv",
+      "size": 102259299,
+      "git_blob_sha1": "4fd0058494bb7709e93344a65270a8635377d577",
+      "license": "CC-BY-4.0 (author Zenodo data deposit)"
+    },
+    {
+      "path": "WTC11.tsv",
+      "cell": "WTC11",
+      "kind": "measured_labels",
+      "url": "https://raw.githubusercontent.com/autosome-ru/human_legnet/5fc18557bbc86d61b3ba30418131c10e4a664dc9/datasets/original/WTC11.tsv",
+      "size": 23460179,
+      "git_blob_sha1": "0ed6dc1d75a28fae1cf36ddf5ce4996dd56c8b5d",
+      "license": "CC-BY-4.0 (author Zenodo data deposit)"
+    },
+    {
+      "path": "WTC11_averaged.tsv",
+      "cell": "WTC11",
+      "kind": "evaluation_labels",
+      "url": "https://raw.githubusercontent.com/autosome-ru/human_legnet/5fc18557bbc86d61b3ba30418131c10e4a664dc9/datasets/original/WTC11_averaged.tsv",
+      "size": 23660761,
+      "git_blob_sha1": "883ce6575f62f45b3ae3b5fa56b471502d23ef47",
+      "license": "CC-BY-4.0 (author Zenodo data deposit)"
+    },
+    {
+      "path": "K562.bed.gz",
+      "cell": "K562",
+      "kind": "coordinates",
+      "accession": "ENCFF631LHA",
+      "assembly": "GRCh38",
+      "url": "https://www.encodeproject.org/files/ENCFF631LHA/@@download/ENCFF631LHA.bed.gz",
+      "size": 3459202,
+      "md5": "847512c673c75874e84200f84899f880",
+      "license": "ENCODE released-data unrestricted-use policy"
+    },
+    {
+      "path": "HepG2.bed.gz",
+      "cell": "HepG2",
+      "kind": "coordinates",
+      "accession": "ENCFF774DYO",
+      "assembly": "GRCh38",
+      "url": "https://www.encodeproject.org/files/ENCFF774DYO/@@download/ENCFF774DYO.bed.gz",
+      "size": 2545246,
+      "md5": "87b3fb363f64aeb2b5f893ff98b47db3",
+      "license": "ENCODE released-data unrestricted-use policy"
+    },
+    {
+      "path": "WTC11.bed.gz",
+      "cell": "WTC11",
+      "kind": "coordinates",
+      "accession": "ENCFF971UBA",
+      "assembly": "GRCh38",
+      "url": "https://www.encodeproject.org/files/ENCFF971UBA/@@download/ENCFF971UBA.bed.gz",
+      "size": 1173464,
+      "md5": "fc4ccde78287261de209efee9a40498e",
+      "license": "ENCODE released-data unrestricted-use policy"
+    }
+  ]
+}

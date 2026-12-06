@@ -1,0 +1,17 @@
+{
+  "assessment": "artifacts/rna_castillo_fresh_test_v1/assess_agent_run/assessment/report.json",
+  "automatic_publication": false,
+  "own_weights_license": "Apache-2.0",
+  "pins": {
+    "LICENSE-WEIGHTS": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "LICENSES/CastilloHair2024_New_Only_Training_Review_v1.md": "52e94c22b4fe8faa495bc5f781ba30c436e3911421754e720bdb3b44fd940697",
+    "artifacts/rna_castillo_fresh_test_v1/assess_agent_run/assessment/report.json": "c48a5a951d382f982465cc88cce97dcbd72f066cab73839915932f6538941bf0",
+    "artifacts/rna_castillo_fresh_test_v1/verify_agent_run/verification/report.json": "a8ac31909ef59460c0f64fcbc3a62b7199c0e9280c43390cf8b69d82532b07be",
+    "configs/research/rna_castillo_fresh_test_v1.json": "03655dc34e33c31dc7fc2c14311eb938750c14e6880d97678959665fa78644c4",
+    "src/minimol/research_rna_castillo_bundle.py": "d38ae300f8292c00eb9a81a86f9e59efe2051dc1d258f4fa7ce2c3b904eced33",
+    "src/minimol/rna_castillo_inference.py": "a74a8f8998bfeab6a678990b2b065b144327bd69e7a2e462837153ae91863998"
+  },
+  "schema": "minimol_rna_castillo_bundle_protocol_v1",
+  "test_protocol": "configs/research/rna_castillo_fresh_test_v1.json",
+  "test_verification": "artifacts/rna_castillo_fresh_test_v1/verify_agent_run/verification/report.json"
+}

@@ -1,0 +1,13 @@
+{
+  "teacher_manifest": "configs/models/reg_dual_research_v1.json",
+  "cache": "data/processed/malinois_full_author_v1",
+  "test_reference": "artifacts/reg_full_author_v1/test_comparison/malinois.npz",
+  "validation_mixture": "artifacts/reg_dual_full_v1/validation_mixture.npz",
+  "validation_malinois": "artifacts/reg_dual_full_v1/validation_malinois.npz",
+  "batch_size": 128,
+  "stage_cap_seconds": 180,
+  "authorization": "User accepts retaining mixture and requests strong improvement and a post; benchmark previously fixed50/50 mixture and its published Malinois component on reused public test. No alpha/model selection, training, publication or independent-holdout claim.",
+  "validation_student": "artifacts/reg_dual_full_v1/validation_student.npz",
+  "student_checkpoint": "artifacts/reg_dual_full_v1/candidate.pt",
+  "include_student_if_all_validation_gates_pass": true
+}

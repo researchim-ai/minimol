@@ -1,0 +1,50 @@
+{
+  "assessment_intent": {
+    "all_six_endpoints_required": true,
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 20261206,
+    "comparison": "fixed3seedensemble vs VAL-selectedLogistic/ExtraTrees",
+    "groups": "testscaffold_or_acycliccanonical",
+    "independent_study": false,
+    "metric": "AUROConly3A4substrate;APothers",
+    "official_leaderboard_protocol": false,
+    "pointwise_ci": 0.95,
+    "preserve_full_archived_test": true,
+    "simultaneous_approx_ci": 0.9916666666666667
+  },
+  "automatic_publication": false,
+  "batch": 1024,
+  "controls": "fixedC1liblinear+128ExtraTrees;primarycomparatorchosenbyVALprimary,tieLogistic",
+  "data": "artifacts/cyp_canonical_v1/data",
+  "endpoints": [
+    "cyp2c9_substrate_carbonmangels",
+    "cyp2c9_veith",
+    "cyp2d6_substrate_carbonmangels",
+    "cyp2d6_veith",
+    "cyp3a4_substrate_carbonmangels",
+    "cyp3a4_veith"
+  ],
+  "ensemble": "arithmetic_probability_mean_three_fixed_seeds",
+  "epochs": 60,
+  "initialization": "fresh_only",
+  "loss": "unweighted_binary_cross_entropy_logits",
+  "lr": 0.001,
+  "max_seconds_per_fit": 120,
+  "min_epochs": 20,
+  "patience": 12,
+  "pins": {
+    "artifacts/cyp_canonical_v1/data/report.json": "c56cdbe3c33cf86807f807f56194bdf45f0a47512e5f816f7d9e802e5930dc5b",
+    "configs/rights/tdc_admet_v1.json": "963a82a65dc0e7549c4dcbea17b3438c4aeb893390d5578b5cc51d7bef0a2ee7",
+    "src/minimol/cyp_inference.py": "771a2c854cf4590ff0f3f8e49afb18e089fefabe822332ef0cfd36a6e39c1f5a",
+    "src/minimol/research_cyp_data.py": "1a5780357c26f0fd4a4722025e4d808298daf8a8ca89d53af3b5821663632c15",
+    "src/minimol/research_cyp_train.py": "537f1423ffc88bd52ecab875518e5c1d439e9fa75fe0717cb9c41c1b60285bad"
+  },
+  "schema": "minimol_cyp_training_protocol_v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "selection": "max_complete_epoch_validation_primary_earliest_tie",
+  "weight_decay": 0.001
+}

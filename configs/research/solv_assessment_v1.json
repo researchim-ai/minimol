@@ -1,0 +1,21 @@
+{
+  "schema": "minimol_solv_assessment_config_v1",
+  "screen": "artifacts/solv_models_v1/screen",
+  "screen_report_sha256": "42067c97784b38504df8943970d06e6d76fcd0c4df30d2de48864c8ba19a710e",
+  "bundles": {
+    "single": {
+      "path": "artifacts/solv_models_v1/export_single_agent_run/bundle",
+      "sha256": "6a4fc55346fef318afaeb8abd1c2b27c50a26a425134d52c73f7bf33ee5fcc34"
+    },
+    "ensemble": {
+      "path": "artifacts/solv_models_v1/export_ensemble_agent_run/bundle",
+      "sha256": "8adb5412fd66d7abaea8665b35793c057e92808884d61412c9af23a0b0f3cc7f"
+    }
+  },
+  "code_sha256": "6cea24367e8e5d3a8b1409de43d16f50dab5114d5f03006e395daf3da3950574",
+  "primary": "seed11_single_MAE_minus_VAL_selected_control",
+  "bootstrap_repeats": 2000,
+  "acceptance": "paired family bootstrap CI upper<0;archived consumed cohort only,not independent confirmation",
+  "test_tuning_allowed": false,
+  "automatic_publication": false
+}

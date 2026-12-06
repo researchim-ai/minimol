@@ -1,0 +1,37 @@
+{
+  "schema": "minimol_studio_protocol_v1",
+  "sources": ["tdc.ames", "tdc.herg", "tdc.solubility_aqsoldb", "tdc.lipophilicity_astrazeneca"],
+  "assembly": "data/processed/studio_v1/molecular4",
+  "global_firewall": "quarantine train exact identities/scaffolds found in ANY source validation/test; preserve evaluation rows",
+  "multitask": {
+    "out": "artifacts/studio_v1/molecular4",
+    "seed": 11,
+    "epochs": 30,
+    "seconds_per_fit": 60,
+    "fits": "one shared multihead network + one matched single-task network per endpoint",
+    "linear_controls": "LogisticRegression C1 or Ridge alpha1, same filtered train and validation",
+    "optimizer": "AdamW lr0.001 weight_decay0.01, batch256, CPU2threads",
+    "masking": "missing labels excluded; train-only per-regression-head mean/std",
+    "selection": "equal-head validation BCE/train-standardized MSE, patience6 after min10epochs"
+  },
+  "acquisition": {
+    "out": "artifacts/studio_v1/acquisition_solubility",
+    "source_id": "tdc.solubility_aqsoldb",
+    "seed": 11,
+    "episodes": 600,
+    "seconds": 60,
+    "training": "REINFORCE, Adam lr0.001, EMA baseline0.95, gradient clip1; frozen predictor",
+    "pool_size": 16,
+    "query_budget": 4,
+    "query_cost_native_units": 0.01,
+    "eval_selection": "one hash-chosen entity per scaffold, disjoint validation pools, no label-based selection",
+    "controls": ["random20repeats", "frozen_predictor_greedy", "fixed_diversity"],
+    "direction": "maximize native solubility endpoint; no claim of overall drug quality",
+    "policy_selection": "fixed training horizon; no validation policy optimization"
+  },
+  "test_training": false,
+  "gpu_allocation": false,
+  "automatic_sweeps": false,
+  "publication": false,
+  "rights": "LOCAL_USE with original per-dataset attribution"
+}

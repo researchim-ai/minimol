@@ -1,0 +1,24 @@
+{
+  "kind": "vision_only",
+  "members": [
+    {
+      "path": "artifacts/cell_vlm_v1/vision_only_seed11",
+      "report_sha256": "5acebe86b661ffef0e88daa8443789f8dcbee5b505394a567a95f538e403c518"
+    },
+    {
+      "path": "artifacts/cell_vlm_v1/vision_only_seed29",
+      "report_sha256": "37bcc52c092f02c9bbba4d88b27fdc9bf4af21dbf4c28ec3a9a9ad308d3c60e8"
+    },
+    {
+      "path": "artifacts/cell_vlm_v1/vision_only_seed47",
+      "report_sha256": "f385f031c57dca00fcacb2dec4af44cf3825f31faee7876dba35cfc6299ac723"
+    }
+  ],
+  "protocol": "configs/research/cell_vlm_protocol_v1.json",
+  "schema": "minimol_cell_vlm_ensemble_plan_v1",
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ]
+}

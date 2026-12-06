@@ -1,0 +1,10 @@
+{
+  "schema": "minimol_solubility_source_candidates_v1",
+  "records": [
+    15094979,
+    22648301,
+    5970538
+  ],
+  "audit_cutoff_date": "2026-12-04",
+  "data_files_downloaded": false
+}

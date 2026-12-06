@@ -1,0 +1,16 @@
+{
+  "models": {
+    "gated37k": [
+      "artifacts/rna_development_v1/gated37k_agent_run/model",
+      "artifacts/rna_confirmation_v1/gated37k_29_agent_run/model",
+      "artifacts/rna_confirmation_v1/gated37k_47_agent_run/model"
+    ],
+    "optimus_style": [
+      "artifacts/rna_development_v1/reference30_resume_agent_run/model",
+      "artifacts/rna_confirmation_v1/optimus_style_29_resume_agent_run/model",
+      "artifacts/rna_confirmation_v1/optimus_style_47_resume_agent_run/model"
+    ]
+  },
+  "protocol": "configs/research/rna_confirmation_protocol_v1.json",
+  "schema": "minimol_rna_confirmation_collection_v1"
+}

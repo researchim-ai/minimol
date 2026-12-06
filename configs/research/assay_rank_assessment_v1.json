@@ -1,0 +1,20 @@
+{
+  "controls": "artifacts/assay_rank_v1/controls",
+  "controls_report_sha256": "d7c5aa87c2819b06720151aa63c5604a7f661e7092220d8a2b8810ed313c778e",
+  "members": [
+    {
+      "path": "artifacts/assay_rank_v1/seed11",
+      "report_sha256": "e5de8cbda43fd2d1cb386c6325f8e591c36f8ddc9e7591519339edf787ccdf46"
+    },
+    {
+      "path": "artifacts/assay_rank_v1/seed29",
+      "report_sha256": "46e3aa9faf6f065d5a1a6625a35c5e4f9c0bb3843a1c99b7d23789a2f4cde124"
+    },
+    {
+      "path": "artifacts/assay_rank_v1/seed47",
+      "report_sha256": "89745260c6661ea9ca437ae3bfde3bed265151ca913c20c1626ea798d018189c"
+    }
+  ],
+  "protocol": "configs/research/assay_rank_protocol_v1.json",
+  "schema": "minimol_assay_rank_assessment_plan_v1"
+}

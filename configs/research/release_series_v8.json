@@ -1,0 +1,281 @@
+{
+  "all_models_ready": false,
+  "automatic_training": false,
+  "b3db_architecture_cycle_completed": true,
+  "bigsol_data": {
+    "path": "artifacts/bigsol_context_v2/data/report.json",
+    "sha256": "85b099a59d3acd0eb18508956de1fbaa4aaebaaeb67795a5687d5e67d3765d8b"
+  },
+  "candidates": [
+    {
+      "archived_test_previously_consumed": true,
+      "assessment": {
+        "path": "artifacts/solv_models_v1/assessment_agent_run/assessment/report.json",
+        "sha256": "aa34991126839178ec4f125408d79c05cbaed4f8a4b10cfce6d1c329da7169c3"
+      },
+      "assessment_config": "configs/research/solv_assessment_v1.json",
+      "data_config": "configs/research/solv_data_v1.json",
+      "ensemble_parameters": 1144902,
+      "id": "minimol-solv-v1",
+      "independent_superiority_claim": false,
+      "maximum_single_parameters": 1500000,
+      "own_weight_license": "Apache-2.0",
+      "portable_inference": {
+        "path": "artifacts/solv_models_v1/isolated_parity_and_profile.json",
+        "sha256": "837ec84b5ed1fcb8713ce60679ae0540975b5fd5fc1f87dea93fc23235b5aa2d"
+      },
+      "primary": "mae",
+      "priority": 1,
+      "screen_config": "configs/research/solv_screen_v1.json",
+      "single_parameters": 381634,
+      "sources": [
+        "AqSolDB author CC0/TDC CC-BY-4.0"
+      ],
+      "status": "LOCAL_KIT_ARCHIVED_GAIN_INDEPENDENT_COHORT_PENDING",
+      "target_single_parameters": [
+        300000,
+        1000000
+      ],
+      "task": "aqueous_solubility_with_explicit_endpoint_scope"
+    },
+    {
+      "assessment": {
+        "path": "artifacts/b3db_models_v1/assessment/report.json",
+        "sha256": "733afe801986c5ef377875d99122bf7b27276082ab9df1d355f4bdb38686def5"
+      },
+      "assessment_config": "configs/research/b3db_assessment_v1.json",
+      "audit": "artifacts/release_candidates_v1/b3db_audit_agent_run/audit.json",
+      "audit_sha256": "9e4d6c80cf324c7cf623b9202819b856db03cfad13237b4af21d1d788d01c31e",
+      "confirmation_config": "configs/research/b3db_confirmation_v1.json",
+      "data_config": "configs/research/b3db_data_v1.json",
+      "ensemble_parameters": 3526473,
+      "external_structural_audit": {
+        "path": "artifacts/b3db_external_eligibility_v1/report.json",
+        "sha256": "3cbe796ad787a96c39d5709f892a2483ffe6cd686393da7934d01dd45ece9e28"
+      },
+      "id": "minimol-bbb-b3db-v1",
+      "maximum_single_parameters": 1500000,
+      "own_weight_license": "Apache-2.0",
+      "portable_inference": {
+        "path": "artifacts/b3db_models_v1/isolated_parity_and_profile.json",
+        "sha256": "8d1f0c87b5aa3cdd0ff19e29a951b301998189785b137b2c45884451f2a32afc"
+      },
+      "primary": "auroc",
+      "priority": 1,
+      "screen_config": "configs/research/b3db_screen_v1.json",
+      "secondary": [
+        "average_precision",
+        "brier"
+      ],
+      "single_parameters": 1175491,
+      "source_config": "configs/data/b3db_v1.json",
+      "source_config_sha256": "7e3a68450a8b4e3b02df0c8fe987e6164432210e6c3e288d7cd9c699cae30b37",
+      "sources": [
+        "B3DB author CC0-1.0"
+      ],
+      "status": "LOCAL_KIT_GAIN_UNCONFIRMED_NEW_COHORT_PENDING",
+      "target_single_parameters": [
+        300000,
+        1000000
+      ],
+      "task": "BBB_classification_and_optional_separate_logBB_head",
+      "validation_calibration": {
+        "path": "artifacts/bbb_calibration_v1/report.json",
+        "sha256": "85fc027ba76abf4ccba83e855fc7abb0b15e9b59a212c6d3acaa083ce6e619b2"
+      }
+    },
+    {
+      "assessment": {
+        "path": "artifacts/gb1_rank_v1/assessment/report.json",
+        "sha256": "980e8f559f49ff976c34e5412880f480df63ad9477a0966da7bc3ced714b4dca"
+      },
+      "ensemble_parameters": 57219,
+      "existing_single_parameters": 19073,
+      "id": "minimol-gb1-v1",
+      "independent_superiority_claim": false,
+      "own_weight_license": "Apache-2.0",
+      "portable_inference": {
+        "path": "artifacts/gb1_rank_v1/isolated_parity_and_profile.json",
+        "sha256": "2578b8f041fde6d83321e94be9c66a23ab95fd19c532ee4b8abb619c9f994dc7"
+      },
+      "priority": 2,
+      "rank_protocol": "configs/research/gb1_rank_protocol_v1.json",
+      "rights_review": {
+        "path": "LICENSES/ProteinGym_GB1_Release_Review_v1.md",
+        "sha256": "db4654d114bb4b8ab8b058c8c04a49706e7c58ce1012d57e04c2ffbca9c5e2eb"
+      },
+      "single_parameters": 19073,
+      "sources": [
+        "Wu2016 measured supplement/selected ProteinGym assay"
+      ],
+      "status": "LOCAL_KIT_ARCHIVED_RANK_GAIN_BROADER_PROTEIN_PENDING",
+      "task": "specific_measured_GB1_assay_fitness_not_general_protein"
+    },
+    {
+      "assessment": {
+        "path": "artifacts/rna_castillo_fresh_test_v1/assess_agent_run/assessment/report.json",
+        "sha256": "c48a5a951d382f982465cc88cce97dcbd72f066cab73839915932f6538941bf0"
+      },
+      "comparison": "gated90/reference30epochs,locallytrainedreference,notpublishedauthorweights",
+      "ensemble_parameters": 111459,
+      "fp16_test_metrics_remeasured": false,
+      "id": "minimol-rna-castillo37k-v1",
+      "independent_superiority_claim": false,
+      "own_weight_license": "Apache-2.0",
+      "portable_inference": {
+        "path": "artifacts/research_kit_v2/installed_agent_run/acceptance.json",
+        "sha256": "37efa1dcf9054bd99f2329518bea36b70e6213b1a345512c74fdd056246cfc54"
+      },
+      "primary": "N50ensembleMAE",
+      "priority": 1,
+      "single_parameters": 37153,
+      "sources": [
+        "Castillo-Hair2024authorCCBY4;noSample2019weights/data"
+      ],
+      "status": "LOCAL_KIT_RESERVED_N50_GAIN_N25_TIE_SCOPE_LIMITED",
+      "task": "HEK293T_eGFP_unmodifiedU_randomend25_50_MRL"
+    }
+  ],
+  "context_baseline": {
+    "path": "artifacts/bigsol_context_v2/baseline/report.json",
+    "sha256": "2d0b97bdf86ac74d89eebfd6d2ca6db13f022c6b201d1f8e57c5767ce5fc6398"
+  },
+  "context_baseline_quality": "NEGATIVE_VALIDATION_RESULT",
+  "current_engineering_cycle_completed": true,
+  "execution_plan": "docs/Release_Series_Execution_Plan_v8.md",
+  "experiment_budget": {
+    "confirmation_seeds": [
+      11,
+      29,
+      47
+    ],
+    "device": "cuda:0",
+    "labels_used_for_selection": "TRAIN_and_validation_only",
+    "maximum_screen_fits": 8,
+    "maximum_total_gpu_fit_seconds": 1800,
+    "screen_architectures": [
+      "count_fingerprint_descriptor_mlp",
+      "stereochemical_message_passing_descriptor_readout"
+    ],
+    "screen_seeds": [
+      11,
+      29
+    ],
+    "screen_sizes": [
+      300000,
+      1000000
+    ],
+    "test_retuning": false
+  },
+  "fresh_dependency_resolution_tested": false,
+  "gb1_packaging_and_strong_controls_completed": true,
+  "installed_runtime_check": {
+    "path": "artifacts/research_kit_v2/installed_agent_run/acceptance.json",
+    "sha256": "37efa1dcf9054bd99f2329518bea36b70e6213b1a345512c74fdd056246cfc54"
+  },
+  "kit_payload_directories": 7,
+  "kit_profiles": 9,
+  "kit_tasks": 4,
+  "objective": "Four scoped useful own experts plus agent-led biological/molecular research environment",
+  "publication": false,
+  "release_kit": {
+    "path": "artifacts/research_kit_v2/build_agent_run/release/report.json",
+    "sha256": "f45e4f6b2e073c29949ce8d5e52bf6abe14fadc4919e45146cd1dc1d0eb80c9f"
+  },
+  "release_preview": {
+    "path": "artifacts/release_preview_apache_v1/build_agent_run/preview/manifest.json",
+    "sha256": "b1323cb24957954c76b57bc98f26c8444397c3acae56e4ca828a5b7b05ca1044"
+  },
+  "reserve_sources": [
+    {
+      "data_license": "CC-BY-4.0 curator declaration",
+      "id": "polaris-biogen-adme-fang-v1",
+      "status": "DATA_ADAPTER_SOURCE_CHECKSUM_AND_ASSAY_COMPATIBILITY_PENDING",
+      "url": "https://polarishub.io/datasets/biogen/adme-fang-v1",
+      "warning": "pH6.8 solubility log ug/mL not silently pooled with AqSolDB;3521summary versus3516curated counts distinct"
+    },
+    {
+      "data_license": "CC-BY-SA-3.0",
+      "id": "chembl-selected-assays",
+      "status": "EXACT_ASSAY_SOURCE_BINDING_AND_SHAREALIKE_RELEASE_REVIEW_PENDING",
+      "url": "https://chembl.gitbook.io/chembl-interface-documentation/about"
+    }
+  ],
+  "revision": 8,
+  "schema": "minimol_release_program_v1",
+  "secondary_tracks": [
+    {
+      "condition": "classification scope;not general VLM;new transfer assessment needed",
+      "data": "BloodMNIST CC-BY-4.0",
+      "id": "cell"
+    },
+    {
+      "condition": "new TRAIN coverage and equal-budget closed-route advantage needed",
+      "data": "RetroEnv-Curated/PaRoutes CC-BY-4.0",
+      "id": "retro"
+    },
+    {
+      "condition": "binary AUROC/AP contract and canonical assessment pending",
+      "data": "six TDC publisher CC-BY-4.0 endpoints",
+      "id": "cyp"
+    }
+  ],
+  "solv_architecture_cycle_completed": true,
+  "source_audit_completed": true,
+  "source_audit_scope": "current kit payloads/source notices only;not all53+catalog tasks;15TDCclarifications remain",
+  "source_candidates": {
+    "path": "artifacts/solubility_source_candidates_v1/report.json",
+    "sha256": "d1230fc4d754c8374beeb40d64583237e9e83efae49f91035d5e0bf6f4fa0913"
+  },
+  "stages": [
+    {
+      "acceptance": [
+        "exactown tensor/source manifest/licensebindings",
+        "newdatasetrights/schema/entityidentity reviewed separately"
+      ],
+      "id": "source-review",
+      "status": "CURRENT_KIT_PAYLOADS_REVIEWED_OTHER_SOURCES_PENDING"
+    },
+    {
+      "acceptance": [
+        "all9profiles/fourtaskcontracts retained",
+        "originalcheckout/data access blocked",
+        "dependenciesreused,notfreshresolver"
+      ],
+      "id": "unified-portable-interface",
+      "status": "PASS_NINE_PROFILE_INSTALLED_API_CLI"
+    },
+    {
+      "acceptance": [
+        "onlyinferencefiles,wheel,cards,notices,examples",
+        "archivefilehashes and weightpolicyidentities match"
+      ],
+      "id": "local-release-package",
+      "status": "PASS_NINE_PROFILES_SEVEN_PAYLOADS_FOUR_TASKS"
+    },
+    {
+      "acceptance": [
+        "HepG2/TsourcecurrentlyNETWORK_TIMEOUT,nodata",
+        "freezeinputaudit/models/metrics before new outcomes",
+        "no HPO onconsumedtests,no blanketSOTA claim"
+      ],
+      "id": "independent-quality-transfer",
+      "status": "PENDING_NEW_REVIEWED_MEASURED_COHORT"
+    },
+    {
+      "acceptance": [
+        "source-specificscope and oldrights remain",
+        "historicalGit:memory:.ses needs separate resolution",
+        "no automaticpublicpush/historyrewrite"
+      ],
+      "id": "public-release",
+      "status": "SEPARATE_EXPLICIT_ACTION_NOT_UPLOADED"
+    }
+  ],
+  "weight_license": "Apache-2.0",
+  "weight_license_policy": {
+    "path": "configs/rights/model_weights_v8.json",
+    "sha256": "a0c8fca771d1a7d227c28e603a7a6459362d4235ed2f217a2d2c7a2d1851fedc"
+  },
+  "weight_license_selected": true
+}

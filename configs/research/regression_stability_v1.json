@@ -1,0 +1,6 @@
+{
+  "schema_version": "minimol_research_request_v1",
+  "operation": "ml.series.run",
+  "parameters": {"protocol": "configs/research/regression_stability_protocol_v1.json"},
+  "wall_seconds": 300
+}

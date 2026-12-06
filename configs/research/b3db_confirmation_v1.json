@@ -1,0 +1,11 @@
+{
+  "schema": "minimol_b3db_confirmation_config_v1",
+  "screen": "artifacts/b3db_models_v1/screen",
+  "screen_report_sha256": "124c4a756f47bbe5580e4ab7517a05fb5e6d4e46c8be7b2bdf6dedb71b18d4e7",
+  "code_sha256": "55819ed2cdbf8de2af2365bb40bb8778fddd327bf675b07fd9b95e426d01d8a1",
+  "seed": 47,
+  "fit_seconds": 180,
+  "epochs": 120,
+  "selection_changes_allowed": false,
+  "holdout_scored": false
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "minimol_lipo_protocol_v1",
+  "data": "artifacts/admet_canonical_v1/prepare_agent_run/data/lipophilicity_astrazeneca",
+  "data_report_sha256": "dbcb52572a09e68c1ad4c116e9591d68f8bc9a74fec1859bd31a8bda2af379af",
+  "code_sha256": "5c4ccf84f16da314dab0bb5804e5fcb96da785165ec5a6d6512a5879d2dbd382",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "epochs": 160,
+  "batch": 256,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "min_epochs": 30,
+  "patience": 25,
+  "max_seconds_per_fit": 120,
+  "selection": "validation_mae_earliest_tie",
+  "ensemble": "equal_value_mean",
+  "loss": "l1_standardized_residual_to_clogp",
+  "controls": [
+    "ridge_alpha10",
+    "extra_trees128_leaf2_maxfeatures0.5_seed11",
+    "tanimoto_top5",
+    "clogp",
+    "train_median"
+  ],
+  "primary": "mae",
+  "secondary": [
+    "rmse",
+    "spearman"
+  ],
+  "invalid_smiles_fallback": "fixed_train_median",
+  "test_role": "archived_public_test_not_new_independent",
+  "rights": "LOCAL_USE"
+}

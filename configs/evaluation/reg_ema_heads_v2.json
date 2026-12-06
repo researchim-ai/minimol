@@ -1,0 +1,15 @@
+{
+  "parent": "artifacts/reg_ema_heads_v1",
+  "remaining_at_creation": 4647.421610550998,
+  "job_cap_seconds": 1089.5280819689979,
+  "cache": "data/processed/malinois_full_author_v1",
+  "initialization": "artifacts/reg_multisource_recovery_v1/multisource/target/candidate.pt",
+  "initialization_sha256": "952a4230303963f6e3e872911cbdf8a6f40b6916eb4ef974e82bbeb647af9c2f",
+  "initial_validation_mae": 0.3991983183987444,
+  "corrected_control_predictions": "artifacts/reg_median_finish_v1/control/validation_predictions.npz",
+  "epochs": 16,
+  "ema_decay": 0.999,
+  "main_validation_target": 0.37800597217469284,
+  "failed_launch_seconds": 105.47191803100213,
+  "preflight_charged_seconds": 5.0
+}

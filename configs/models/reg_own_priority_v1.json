@@ -1,0 +1,46 @@
+{
+  "schema": "minimol_own_model_priority_v1",
+  "scope": "Own architectures and weights, no published Malinois inference component",
+  "models": {
+    "standard": {
+      "manifest": "configs/models/reg_own_standard_v1.json",
+      "manifest_sha256": "73df0c079c4b2805e3f19c772d33f5229e0c419783edcfdecd5df6af6c97a294",
+      "parameters": 3703733,
+      "foreign_inference_component": false,
+      "runtime_loader": "own_standard",
+      "source_ensemble_manifest": "configs/models/reg_ensemble_research_v1.json",
+      "equivalent_export": true
+    },
+    "compact": {
+      "manifest": "configs/models/reg_lowrank_branch_research_v1.json",
+      "manifest_sha256": "6e74dad118d962c1af56d576809eaa9cc7f41a63fb469e49af9bce271403c47c",
+      "parameters": 2053540,
+      "foreign_inference_component": false,
+      "runtime_loader": "folded"
+    }
+  },
+  "initialization_policy": "Use these preserved own sources; do not initialize new own runs from rejected dual/Malinois-distilled candidates",
+  "training_lineage": "Historical transfer retained and disclosed; not a clean scratch claim",
+  "next_training_targets": "Measured train labels or explicitly declared own-only teacher; no Malinois predictions",
+  "archived_comparison": {
+    "manifest": "configs/models/reg_dual_benchmarked_v1.json",
+    "parameters": 7810916,
+    "published_malinois_component": true,
+    "primary_product": false
+  },
+  "rejected_candidate": {
+    "model_family": "own_cross_fusion_v1",
+    "parameters": 3730712,
+    "report": "artifacts/reg_own_fusion_v1/report.json",
+    "status": "NO_GO_RESEARCH"
+  },
+  "current_post": "docs/posts/2026-11-29-minimol-own-models.ru.md",
+  "model_cards": "docs/OWN_MODELS.md",
+  "rejected_joint_candidate": {
+    "model_family": "own_joint_cross_v1",
+    "parameters": 3730712,
+    "report": "artifacts/reg_own_joint_v2/report.json",
+    "status": "NO_GO_RESEARCH"
+  },
+  "next_direction": "Independent own encoder trained from measured labels; stop failed fine-tuning branch, preserve own baselines"
+}

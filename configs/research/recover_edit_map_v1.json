@@ -1,0 +1,12 @@
+{
+  "schema": "minimol_own_model_recovery_v1",
+  "kind": "edit",
+  "result": {
+    "path": "artifacts/satmut_edits_v1/map/result.json",
+    "sha256": "ba43d52d9b2605b9320a3404cf0ee86a5f1da7a8f60d28c4a83ce26cf88b39f5"
+  },
+  "checkpoint": {
+    "path": "artifacts/satmut_edits_v1/map/checkpoint_best.pt",
+    "sha256": "82dce5b7506d4559491a38c4bc5a6df7b46a2d353a868e83cb7ecb8fe0fdbfb1"
+  }
+}

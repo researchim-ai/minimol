@@ -1,0 +1,217 @@
+{
+  "schema": "minimol_release_program_v1",
+  "objective": "Three scoped useful own experts plus reproducible agent-led bio/molecule research studio",
+  "publication": false,
+  "all_models_ready": false,
+  "automatic_training": false,
+  "source_audit_completed": true,
+  "candidates": [
+    {
+      "id": "minimol-solv-v1",
+      "priority": 1,
+      "task": "aqueous_solubility_with_explicit_endpoint_scope",
+      "sources": [
+        "AqSolDB author CC0/TDC CC-BY-4.0"
+      ],
+      "target_single_parameters": [
+        300000,
+        1000000
+      ],
+      "maximum_single_parameters": 1500000,
+      "primary": "mae",
+      "status": "ARCHIVED_COHORT_GAIN_VERIFIED_INFERENCE_RELEASE_REVIEW_PENDING",
+      "single_parameters": 381634,
+      "ensemble_parameters": 1144902,
+      "data_config": "configs/research/solv_data_v1.json",
+      "screen_config": "configs/research/solv_screen_v1.json",
+      "assessment_config": "configs/research/solv_assessment_v1.json",
+      "assessment": {
+        "path": "artifacts/solv_models_v1/assessment_agent_run/assessment/report.json",
+        "sha256": "aa34991126839178ec4f125408d79c05cbaed4f8a4b10cfce6d1c329da7169c3"
+      },
+      "portable_inference": {
+        "path": "artifacts/solv_models_v1/isolated_parity_and_profile.json",
+        "sha256": "837ec84b5ed1fcb8713ce60679ae0540975b5fd5fc1f87dea93fc23235b5aa2d"
+      },
+      "archived_test_previously_consumed": true,
+      "independent_superiority_claim": false
+    },
+    {
+      "id": "minimol-bbb-b3db-v1",
+      "priority": 1,
+      "task": "BBB_classification_and_optional_separate_logBB_head",
+      "sources": [
+        "B3DB author CC0-1.0"
+      ],
+      "source_config": "configs/data/b3db_v1.json",
+      "source_config_sha256": "7e3a68450a8b4e3b02df0c8fe987e6164432210e6c3e288d7cd9c699cae30b37",
+      "audit": "artifacts/release_candidates_v1/b3db_audit_agent_run/audit.json",
+      "audit_sha256": "9e4d6c80cf324c7cf623b9202819b856db03cfad13237b4af21d1d788d01c31e",
+      "target_single_parameters": [
+        300000,
+        1000000
+      ],
+      "maximum_single_parameters": 1500000,
+      "primary": "auroc",
+      "secondary": [
+        "average_precision",
+        "brier"
+      ],
+      "status": "TRAINED_PACKAGED_PRIMARY_GAIN_UNCONFIRMED_CHEMISTRY_HOLDOUT_CONSUMED",
+      "single_parameters": 1175491,
+      "ensemble_parameters": 3526473,
+      "assessment": {
+        "path": "artifacts/b3db_models_v1/assessment/report.json",
+        "sha256": "733afe801986c5ef377875d99122bf7b27276082ab9df1d355f4bdb38686def5"
+      },
+      "portable_inference": {
+        "path": "artifacts/b3db_models_v1/isolated_parity_and_profile.json",
+        "sha256": "8d1f0c87b5aa3cdd0ff19e29a951b301998189785b137b2c45884451f2a32afc"
+      },
+      "data_config": "configs/research/b3db_data_v1.json",
+      "screen_config": "configs/research/b3db_screen_v1.json",
+      "confirmation_config": "configs/research/b3db_confirmation_v1.json",
+      "assessment_config": "configs/research/b3db_assessment_v1.json"
+    },
+    {
+      "id": "minimol-gb1-v1",
+      "priority": 2,
+      "task": "specific_measured_GB1_assay_fitness_not_general_protein",
+      "sources": [
+        "Wu2016 measured supplement/selected ProteinGym assay"
+      ],
+      "existing_single_parameters": 19073,
+      "status": "PACKAGED_RANK_BELOW_STRONG_REFERENCE_DEVELOPMENT_REQUIRED",
+      "single_parameters": 19073,
+      "ensemble_parameters": 57219,
+      "assessment": {
+        "path": "artifacts/gb1_release_v1/assessment_agent_run/assessment/report.json",
+        "sha256": "87e415c7a3e4f5c0c5396c89fd9bafd566e5c7366981696c9c77f901e58d1cdf"
+      },
+      "portable_inference": {
+        "path": "artifacts/gb1_release_v1/isolated_parity_and_profile.json",
+        "sha256": "2433cdbfab7d7b762115e23fc9da92c67a7f2b036803d321544739305bb2b804"
+      },
+      "rights_review": {
+        "path": "LICENSES/ProteinGym_GB1_Release_Review_v1.md",
+        "sha256": "db4654d114bb4b8ab8b058c8c04a49706e7c58ce1012d57e04c2ffbca9c5e2eb"
+      },
+      "independent_superiority_claim": false
+    }
+  ],
+  "secondary_tracks": [
+    {
+      "id": "cell",
+      "data": "BloodMNIST CC-BY-4.0",
+      "condition": "classification scope;not general VLM;new transfer assessment needed"
+    },
+    {
+      "id": "retro",
+      "data": "RetroEnv-Curated/PaRoutes CC-BY-4.0",
+      "condition": "new TRAIN coverage and equal-budget closed-route advantage needed"
+    },
+    {
+      "id": "cyp",
+      "data": "six TDC publisher CC-BY-4.0 endpoints",
+      "condition": "binary AUROC/AP contract and canonical assessment pending"
+    }
+  ],
+  "reserve_sources": [
+    {
+      "id": "polaris-biogen-adme-fang-v1",
+      "url": "https://polarishub.io/datasets/biogen/adme-fang-v1",
+      "data_license": "CC-BY-4.0 curator declaration",
+      "status": "DATA_ADAPTER_SOURCE_CHECKSUM_AND_ASSAY_COMPATIBILITY_PENDING",
+      "warning": "pH6.8 solubility log ug/mL not silently pooled with AqSolDB;3521summary versus3516curated counts distinct"
+    },
+    {
+      "id": "chembl-selected-assays",
+      "url": "https://chembl.gitbook.io/chembl-interface-documentation/about",
+      "data_license": "CC-BY-SA-3.0",
+      "status": "EXACT_ASSAY_SOURCE_BINDING_AND_SHAREALIKE_RELEASE_REVIEW_PENDING"
+    }
+  ],
+  "experiment_budget": {
+    "device": "cuda:0",
+    "screen_architectures": [
+      "count_fingerprint_descriptor_mlp",
+      "stereochemical_message_passing_descriptor_readout"
+    ],
+    "screen_sizes": [
+      300000,
+      1000000
+    ],
+    "screen_seeds": [
+      11,
+      29
+    ],
+    "maximum_screen_fits": 8,
+    "maximum_total_gpu_fit_seconds": 1800,
+    "confirmation_seeds": [
+      11,
+      29,
+      47
+    ],
+    "labels_used_for_selection": "TRAIN_and_validation_only",
+    "test_retuning": false
+  },
+  "stages": [
+    {
+      "id": "source-review",
+      "status": "B3DB_COMPLETED_OTHER_SOURCE_REVIEWS_RETAINED",
+      "acceptance": [
+        "author data license and exact revision pins",
+        "no code-license substitution for data terms"
+      ]
+    },
+    {
+      "id": "bbb-split-contract",
+      "status": "NEXT",
+      "acceptance": [
+        "same compound/family role across classification/logBB heads",
+        "old consumed cohort exact/scaffold/similarity/source audit",
+        "confidence group not experimental-study ID",
+        "invalid policy and label/assay semantics frozen before fits",
+        "no assertion of independent cohort solely from B3DB external filename"
+      ]
+    },
+    {
+      "id": "bounded-development-screen",
+      "status": "PENDING_SPLIT",
+      "acceptance": [
+        "two architectures/two sizes/two seeds,fit budget bound",
+        "strong matched controls and fixed selection metric",
+        "measure actual CPU/storage cost;parameter count alone not speed"
+      ]
+    },
+    {
+      "id": "frozen-assessment",
+      "status": "PENDING_SELECTED_WEIGHTS",
+      "acceptance": [
+        "predictions before assessment labels",
+        "cluster uncertainty and primary metric",
+        "fresh cohort required for independent-superiority claim;consumed test stays exploratory"
+      ]
+    },
+    {
+      "id": "release-package",
+      "status": "PENDING_SCIENTIFIC_ACCEPTANCE",
+      "acceptance": [
+        "portable inference plus dependency pins",
+        "source attribution and model cards",
+        "single/ensemble total sizes explicit",
+        "release manifest excludes raw data and author weights/code",
+        "public upload separate authorized action"
+      ]
+    }
+  ],
+  "revision": 4,
+  "b3db_architecture_cycle_completed": true,
+  "execution_plan": "docs/Release_Series_Execution_Plan_v4.md",
+  "solv_architecture_cycle_completed": true,
+  "release_preview": {
+    "path": "artifacts/release_preview_v1/build_agent_run/preview/manifest.json",
+    "sha256": "0d1d52799870c77389bfe2e63fdd9e2be78b7c1588dd2780ec106ed3ecbf2325"
+  },
+  "gb1_packaging_and_strong_controls_completed": true
+}

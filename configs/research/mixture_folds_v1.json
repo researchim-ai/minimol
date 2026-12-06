@@ -1,0 +1,9 @@
+{
+  "data": "artifacts/mixture_data_v1/data",
+  "outcome_access": false,
+  "pins": {
+    "artifacts/mixture_data_v1/data/report.json": "871a182c575e914e3bfa0b7b249a9e73c8e7ac7cb18e83eb9d9a48afb27f1673",
+    "src/minimol/research_mixture_folds.py": "b58b266a94840c7b1071f581bd9369caa9b55d7227e67fb65dda95415b610422"
+  },
+  "schema": "minimol_mixture_folds_protocol_v1"
+}

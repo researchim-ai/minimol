@@ -1,0 +1,52 @@
+{
+  "schema": "minimol_reg_dual_teacher_v1",
+  "model_id": "Minimol-Reg-Dual-7.811M-public-benchmark-v1",
+  "parameters": 7810916,
+  "forward_views": 5,
+  "blend": [
+    0.5,
+    0.5
+  ],
+  "assays": [
+    "K562",
+    "HepG2",
+    "SK-N-SH"
+  ],
+  "units": "log2 fold change",
+  "context": "Gosai public MPRA reporter",
+  "components": {
+    "own": {
+      "manifest": "reg_ensemble_research_v1.json",
+      "sha256": "66465ae664f26d5018d63a69ab8159b59f96c799c571742cdead23e16801f3a1"
+    },
+    "published": {
+      "checkpoint": "../../artifacts/specialist_sources_v1/malinois_checkpoint.pt",
+      "sha256": "3052b12e424843b88c43f1b4a55c57f73daf00dee1e57e2df94e9c0fe215df6b"
+    }
+  },
+  "implementation_hashes": {
+    "artifacts/specialist_sources_v1/boda2/boda/model/basset.py": "a631f7e8a215c9b8763f6e0297c9ae6c42efd0a4d2776c2971b0ed00e785a090",
+    "artifacts/specialist_sources_v1/boda2/boda/model/custom_layers.py": "47733321e16c21a381f14b14c555940ea2e50bd48eb2fc362abe0a1610478a0b",
+    "artifacts/specialist_sources_v1/boda2/boda/model/loss_functions.py": "1fa62dad37ac9f95ae241d64367b24060a2b81563babc9ab98c285b302c955cd",
+    "artifacts/specialist_sources_v1/boda2/boda/common/constants.py": "b1e4c00c4fd7c67d9c48c3c0cc99978a7ba779b9b6f2d17d0aeb90367fb66409"
+  },
+  "license_status": "LOCAL_USE",
+  "release": "RESEARCH_ONLY_NOT_PUBLIC_RELEASE",
+  "validation_reference": "artifacts/reg_dual_full_v1/teacher_validation.json",
+  "scope": "Fixed mixture including Malinois itself; development reference, no independent test claim",
+  "status": "BENCHMARKED_RESEARCH",
+  "test_reference": "artifacts/reg_dual_public_benchmark_v1/report.json",
+  "evidence_sha256": {
+    "artifacts/reg_dual_full_v1/teacher_validation.json": "01b7ff8e44b2356d4f0a70ed734bbac318d682fbff86d7274502eb4e9e77c1c4",
+    "artifacts/reg_dual_public_benchmark_v1/report.json": "1c42d5fcc3c6357ac5cc499c22d75d435cca1fe47b2834d8a724c057d568fe18",
+    "artifacts/reg_dual_public_benchmark_v1/execution/status.json": "a2a101dfd0aedfddce48d434a94caebb8b5b4f2b425e9fe8d92ab32867ce1c84"
+  },
+  "public_test_previously_used": true,
+  "independent_holdout": false,
+  "test": {
+    "rows": 62582,
+    "mae": 0.3290762983049201,
+    "rmse": 0.500392482149922,
+    "mae_reduction_vs_published_percent": 4.73670896141053
+  }
+}

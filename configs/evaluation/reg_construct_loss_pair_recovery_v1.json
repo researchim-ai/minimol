@@ -1,0 +1,17 @@
+{
+  "source": "artifacts/reg_construct_rc_pair_v1/rc_consistency/candidate.pt",
+  "cache": "data/processed/malinois_full_author_v1",
+  "device": "cuda:0",
+  "seed": 11,
+  "epochs": 3,
+  "patience": 4,
+  "batch_size": 512,
+  "precision": "bf16",
+  "lr": 0.0001,
+  "save_steps": 100,
+  "validation_target": 0.37800597217469284,
+  "objectives": [
+    "author_l1kl"
+  ],
+  "authorization": "User requests a stronger compact model and verification of Malinois training loss; one bounded measured-label loss comparison, fixed architecture and train/validation, no test selection; recover original report-packing bug without repeating MSE or resetting original1200s cap"
+}

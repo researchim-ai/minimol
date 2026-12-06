@@ -1,0 +1,6 @@
+{
+  "schema": "minimol_bigsol_fetch_request_v1",
+  "source_config": "configs/research/bigsol_source_v1.json",
+  "source_config_sha256": "f6ab1717eacf3f27023966f2ad328098d18cdc777f43c9f8a1d9cd623063e04d",
+  "raw_destination": "data/raw/bigsolv22_v1"
+}

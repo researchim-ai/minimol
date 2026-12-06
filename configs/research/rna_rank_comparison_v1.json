@@ -1,0 +1,7 @@
+{
+  "schema": "minimol_rna_rank_comparison_v1",
+  "models": [
+    "artifacts/rna_author_benchmark_v1/small_agent_run/model",
+    "artifacts/rna_author_benchmark_v1/reference_agent_run/model"
+  ]
+}

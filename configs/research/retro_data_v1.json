@@ -1,0 +1,7 @@
+{
+  "max_tasks": 512,
+  "public_source": "data/raw/retroenv_curated_v1",
+  "schema": "minimol_retro_data_plan_v1",
+  "source": "data/raw/retroenv_runtime_v2",
+  "templates": "data/raw/retro_visible_templates_v1"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "minimol_gb1_strong_assessment_v1",
+  "controls": "artifacts/gb1_release_v1/controls",
+  "controls_report_sha256": "ca9885ad82649b3abfd42810ebd47e7fd09aa96423edfcab00ac36d7d25a12ac",
+  "bundles": {
+    "single": {
+      "path": "artifacts/gb1_release_v1/single",
+      "sha256": "cab9e913b025d831b6fe96fbabe4d91237be8fc9ac69fda8f3b9acc8c6a8fafd"
+    },
+    "ensemble": {
+      "path": "artifacts/gb1_release_v1/ensemble",
+      "sha256": "84c3f985795d68f2704c7fa6c14c0c18f6c87a676e91316f8ebb73ba1056fab4"
+    }
+  },
+  "code_sha256": "ffed7408de998cd41216ac9ab835ddb37c1ca17b2c8d58bd9d717b1ad2d28c8e",
+  "primary": "seed11 Spearman minus VAL-selected rank control",
+  "secondary": "MAE and fixedensemble;allknowncontrols",
+  "test_previously_consumed": true,
+  "no_neural_fitting": true,
+  "automatic_publication": false
+}

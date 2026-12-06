@@ -1,0 +1,6 @@
+{
+  "architecture": "gated37k",
+  "data": "artifacts/rna_development_v1/prepare_agent_run/data",
+  "data_report_sha256": "040d3d3c1e2bd3db525b17029dafaff3641dd8964d2e204223283bc3a42af60f",
+  "epochs": 30
+}

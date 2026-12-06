@@ -102,11 +102,15 @@ def create_app(
     max_reg_length: int = 2000,
     max_cds_length: int = 8192,
     decider=None,
+    decision_model=None,
 ) -> FastAPI:
     app = FastAPI(title="minimol", version=__version__)
     from minimol.serving.reg_decide import register_reg_decide
 
     register_reg_decide(app, decider)
+    from minimol.serving.decision import register_decision
+
+    register_decision(app, decision_model)
     limiter = RateLimiter(rate_limit_per_minute)
 
     @app.middleware("http")

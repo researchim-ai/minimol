@@ -1,0 +1,17 @@
+{
+  "study": "expanded_hpo_v1",
+  "max_wall_seconds": 14400,
+  "gpu": "0",
+  "initialization": "artifacts/reg_mae_refine_v1/run/candidate.pt",
+  "reference_stage": "artifacts/reg_expanded_v1",
+  "reference_validation_mae": 0.4091935960524908,
+  "base": {"learning_rate": 0.0003, "inherited_lr_multiplier": 0.1, "weight_decay": 0.01, "ema_decay": 0.999, "epochs": 16, "patience": 5, "batch_size": 128, "seed": 11},
+  "trials": [
+    {"name": "backbone_lr", "changes": {"inherited_lr_multiplier": 0.3}},
+    {"name": "weight_decay", "changes": {"weight_decay": 0.001}},
+    {"name": "ema", "changes": {"ema_decay": 0.99}}
+  ],
+  "confirmation_seed": 23,
+  "minimum_validation_gain": 0.005,
+  "test_policy": "one selected seed11 checkpoint, only after validation gain and seed23 corroboration; no test sweep"
+}

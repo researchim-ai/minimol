@@ -1,0 +1,11 @@
+{
+  "batch": 1024,
+  "data": "artifacts/rna_variable_v1/prepare_agent_run/data",
+  "data_report_sha256": "8cc028f16a44588304d5c889feaeaa71251bfb8338cdd7201706ffefc4d59c1c",
+  "epochs": 90,
+  "family": "gated63k",
+  "schema_version": "minimol_rna_pretrained_experiment_v1",
+  "seed": 47,
+  "source": "artifacts/rna_confirmation_v1/gated37k_47_agent_run/model",
+  "source_report_sha256": "209031372b7229ce15834eeb54a1dd4e29d9784580979c7e15255ac925aaaf3d"
+}

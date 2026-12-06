@@ -1,0 +1,6 @@
+{
+  "schema_version": "minimol_research_request_v1",
+  "operation": "data.export-chat",
+  "parameters": {"bundle": "artifacts/research_contracts_v1_verified/ames_mlp/bundle.json"},
+  "wall_seconds": 60
+}

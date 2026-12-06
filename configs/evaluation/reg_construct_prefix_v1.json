@@ -1,0 +1,11 @@
+{
+  "cache": "data/processed/malinois_full_author_v1",
+  "source": "artifacts/reg_construct_own_distill_v2/distilled/candidate.pt",
+  "source_sha256": "c7abdf6c033242dc48a040b617dcef85e3bea0a48df042d398e35d7d71b80bb9",
+  "source_validation": "artifacts/reg_construct_own_distill_v2/distilled/validation_predictions.npz",
+  "seed": 11,
+  "head_lr": 0.0003,
+  "head_batch_size": 8192,
+  "head_epochs": 20,
+  "authorization": "User requests substantial compact-model improvement; after reviewing negative neighbourhood admission verdict, one frozen-pretrained-prefix structural correction within residual shared1200s budget; no new allocation or test"
+}

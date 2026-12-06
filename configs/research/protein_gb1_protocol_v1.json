@@ -1,0 +1,26 @@
+{
+  "additive_alpha": 1.0,
+  "assay_id": "SPG1_STRSG_Wu_2016",
+  "batch": 8192,
+  "data": "artifacts/protein_gb1_v1/data",
+  "data_report_sha256": "26cb0c907455aa1b4a51fd6d1517fc772f33ccab8bf43645fbe22f1065cbc866",
+  "ensemble_weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "epochs": 60,
+  "loss": "MSE_train_standardized",
+  "lr": 0.001,
+  "min_epochs": 15,
+  "pairwise_alpha": 10.0,
+  "patience": 12,
+  "schema": "minimol_gb1_protocol_v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "selection": "validation_spearman_then_mae",
+  "weight_decay": 0.001
+}

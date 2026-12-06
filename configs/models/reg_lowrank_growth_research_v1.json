@@ -1,0 +1,39 @@
+{
+  "schema": "minimol_reg_growth_research_v1",
+  "model_id": "Minimol-Reg-Rank64-2.052M-exploratory-v1",
+  "runtime_loader": "growth",
+  "checkpoint": "artifacts/reg_lowrank_growth_v1/candidate.pt",
+  "sha256": "49eee84e12562f0c00045322d20a032ea3b63144a130387c8e5e2e75ecf684bd",
+  "parameters": 2051556,
+  "validation_rows": 58811,
+  "validation": {
+    "mae": 0.3774782844911937,
+    "per_cell_mae": [
+      0.3843017487046288,
+      0.349112730751609,
+      0.39902037401734325
+    ],
+    "strata_mae": {
+      "weak": 0.24189125076725146,
+      "moderate": 0.3630933476454265,
+      "strong": 0.7620003822303977
+    },
+    "rmse": 0.5769274057046025
+  },
+  "status": "EXPLORATORY_NO_GO_MINIMUM_GAIN",
+  "promotion_gate_pass": false,
+  "reference_preserved": "configs/models/reg_lowrank_research_v2.json",
+  "source_report": "artifacts/reg_lowrank_growth_v1/report.json",
+  "source_report_sha256": "69c202b8460e69cd5eccb235273855f1ce781678a7b9368dd7c6c073dd522e79",
+  "source_MAE_CI95": [
+    -0.0009457194035710285,
+    -0.0001943245500303388
+  ],
+  "malinois_MAE_CI95": [
+    -0.00796697160467646,
+    -0.0010387455218901342
+  ],
+  "license_status": "LOCAL_USE",
+  "test_opened": false,
+  "release": "NOT_READY"
+}

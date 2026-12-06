@@ -1,0 +1,15 @@
+{
+  "archive": "Source Data.zip",
+  "automatic_training": false,
+  "members": [
+    "Source Data/Fig S13.csv",
+    "Source Data/Fig S14.csv"
+  ],
+  "metadata": "artifacts/rna_new_source_review_v1/11398662.json",
+  "metadata_sha256": "bec0a159dcb696d02b5ccf921d040b2fca24ebdaaffc955c027c7e92dff1eed9",
+  "raw": "data/raw/rna_castillo2024_v1",
+  "record": 11398662,
+  "review_scope": "authorCCBY4sourcefiguredata;randomend25/50MRL,crossleader library transfer,notindependentlab",
+  "schema": "minimol_rna_castillo_source_config_v1",
+  "transfer_budget": 38000000
+}

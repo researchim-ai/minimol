@@ -1,0 +1,58 @@
+# Фиксированныйансамбль: выигрышMAE напубличномtest, неполноепревосходство
+
+По прямомузапросупользователяпересчитаныточныепинованныевесаансамбля50/50
+иpublishedMalinois. Protocol Own_Ensemble_Fixed_Benchmark.md; report
+artifacts/reg_own_ensemble_benchmark_v1/report.json. Stagecompleted59.270873603s,
+receiptsпроверены. ПрогнозыMalinoisnaval/testполностьюсовпалисcachedreference:
+meanabsdelta0.0. Данных/testsplitнеизменяли, весаансамблянеподбиралипоtest.
+
+## Основнойрезультат
+
+62582QCpublictestrowschr7/13. MacroMAEансамбль0.3405725421, Malinois0.3454403068,
+относительноеуменьшениеошибки1.40915%. Все3cellMAEулучшены:
+K5620.34853390vs0.35383306; HepG20.31894503vs0.32273068;
+SK-N-SH0.35423869vs0.35975718. Pairedlocusbootstrap95%CIcandidate−Malinois
+[-0.00802875,-0.00180603],20944loci/2000draws. Интервалописательный,
+не корректируетпредыдущуюадаптивнуюисториюразработкинаизвестномpublictest.
+
+Spearmanвыше: macro0.82720667vs0.82486624, улучшениевкаждойcell.
+SecondarycalibratedBrier0.07360198vs0.07389105; разницамала,
+CI[-0.00102711,+0.00042930]включает0. НельзяназыватьэтодоказаннымBrierwin.
+
+## Гдеансамбльхуже
+
+MacroRMSE0.52375219vs0.51872785; Pearson0.87933373vs0.88389720.
+TestweakMAE0.22736420vs0.24485214лучше, ноmoderate0.35106427vs0.34119700
+иstrong0.78276116vs0.77651569хуже. Вvalidationstrongбылслегкаbetter:
+этонагляднонеуниверсальныйперенос. Cell-choiceaccuracy0.63810680vs0.64055160,
+regret0.11011270vs0.10435987; NLL/ECEтакжехуже. Поэтому«лучшеMalinoisвовсём»
+НЕподтверждается. Прежниеstratum/releaseguardsнепройдены.
+
+## Размер иruntime
+
+Ансамбль3703733параметра vsMalinois4107183: примерно9.82%меньшепараметров,
+НЕ2xsmaller. Двесети,Construct2RC+Expandednative=3forwardviews.
+GPUFP32batch128median41.616msvs7.059ms:ансамбль~5.90xмедленнее.
+CPU2threads/batch1median9.627msvs3.076ms:~3.13xмедленнее.
+IncrementalGPUallocatedactivationpeak242238976vs188993024bytes.
+Короткийлокальныйresidentforwardbenchmark, неall-systemlatency/RSS;
+loading/CPUencoding/transferисключены. Меньшепараметровнеравноускорению.
+
+## Что можно утверждать
+
+ЗафиксированныйансамбльдвухнашихмоделейлучшеопубликованногоcheckpointMalinois
+поMAEкаждойиз3cellиmacroMAE наэтомизвестномпубличномtest; Spearmanтакжелучше.
+Нельзяизэтоговывестипревосходствовсехметрик,скорости,вдвое-меньшегоstudent,
+независимогопрепринт/releaseSOTAилиобобщениянадругиеassays.
+
+Testужеизучалсяраньше; историческийtrainingсоставMalinoisнеполностьюизвестен,
+нашExpandedтакжеимеетBassetprior. Нужнаотдельнаязаранеезафиксированнаяоценка
+намеждуstudy/cell/parentнепересекающейсяпанелипередпубличнымиclaims.
+ПраваостаютсяLOCAL_USE; публикацияданных/весовнеавторизована.
+
+ЛучшийsingleConstructstudent1.884Mпокаимееттолькодругойdevelopmentрезультат
+0.38618071. Егоtestвэтомзапросенепроверялся: ensemblebenchmarkнеявляется
+studentbenchmark. Длядальнейшегосжатияимеетсяpretestдиагнозobjective:
+слабыйKDterm(.5boundedHuber) не можетизменитьpointwiseоптимумhardMAE;
+проверкаteacher-dominantregressionobjectiveдолжнаобосновыватьсяэтимtrain/val
+диагнозом, а не дополнительнымподборомансамблянаоткрытомtest. Новыхtrainingнет.

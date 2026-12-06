@@ -1,0 +1,39 @@
+{
+  "schema": "minimol_davis_source_config_v1",
+  "revision": "a546a8433a6822e958f36171c4356ad6f414d623",
+  "rights": "LOCAL_USE",
+  "files": [
+    {
+      "name": "ligands_iso.txt",
+      "bytes": 5452,
+      "sha256": "58b3cd168ed12962eb856e4e4e5dab1abbd42d6c0912eed2b9987bf578c7fafd"
+    },
+    {
+      "name": "proteins.txt",
+      "bytes": 355211,
+      "sha256": "187cedeee10cd3b58af915a2861a5ed0c4ff42a2d728f4dea5e0b47e3d75b291"
+    },
+    {
+      "name": "drug-target_interaction_affinities_Kd__Davis_et_al.2011v1.txt",
+      "bytes": 164306,
+      "sha256": "e2c3d003d49aff61f70be24feafd8d084b0df9404d919338088855828e252d88"
+    }
+  ],
+  "uniprot": {
+    "url": "https://rest.uniprot.org/uniprotkb/search?query=%28reviewed%3Atrue%29+AND+%28organism_id%3A9606%29+AND+%28%28gene_exact%3ABRAF%29+OR+%28gene_exact%3AEGFR%29+OR+%28gene_exact%3AFLT3%29+OR+%28gene_exact%3AKIT%29+OR+%28gene_exact%3ALRRK2%29+OR+%28gene_exact%3AMET%29%29&format=tsv&fields=accession%2Cgene_primary%2Clength%2Csequence&size=100",
+    "sha256": "8e4c16666c5517d9304df8a74a0920624b5bab12e914ebbed06d59e3a1259188",
+    "bytes": 9061,
+    "headers": {
+      "X-UniProt-Release": "2026_04",
+      "X-UniProt-Release-Date": "04-November-2026"
+    }
+  },
+  "canonical_genes": [
+    "BRAF",
+    "EGFR",
+    "FLT3",
+    "KIT",
+    "LRRK2",
+    "MET"
+  ]
+}

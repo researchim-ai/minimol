@@ -1,0 +1,27 @@
+# Численнаяпроверкаcheckpoint: сохранённаяпопытка иверсия2
+
+Попыткаartifacts/reg_construct_own_distill_v1 остановиласьДОteachertraincache
+иДОfit: max-absoluteexporttolerance1e-4 оказалсястрожефактическогоповтора.
+Cost24.086110621s сохранён, старыеscript/config/inputhashes неизменны.
+Ничегоуспешнымзаднимчисломнепомечается.
+
+ОтдельныйFP32GPUдиагностическийпересчёт:
+artifacts/reg_construct_distill_parity_diagnostic_v1/report.json,
+21.687095449s. Уодноготогожеpinnedcheckpointнаоднихarrays maxdelta0.00273609,
+meanabsdelta0.000147696, MAE0.38690874vsсохранённой0.38690836.
+ОтключениеcuDNNbenchmarkвтомжепроцессеэтогорасхождениянеустранило.
+Это несовпадениечисленногоинференса, точныйkernel-levelисточникнеустановлен;
+нельзяприписыватьегоодномуbenchmarkфлагубездоказательства.
+
+V2неизменяетteacherblend, labels, LR, loss, epochs, gates илинаборvalidation.
+Новыйcheck_parity: finite/equalshapes, maxpredictiondelta<=.005,
+meanabs<=.0005, КАЖДАЯcellMAEdelta<=1e-5. Sequencehash/y/locusorder иcheckpoint
+SHA остаютсястрогими. Это техническийдопускэкспорта, независимыйотпринятия
+качествастудента/teacher. Сохраняютсявсемерыповтора вteacher.json.
+Порог .005 не разрешаеттакоймассовыйсдвигиз-задополнительныхmean/metriclimits.
+
+Новыйlauncher scripts/run_construct_own_distill_v2.py/root_v2 наследуетfailedv1
+receipts исписываетОБЕпопытки: shortcap=1800−24.086110621−21.687095449
+=1754.22679393s. Не новый30minallocation, общийлимитпопытокнеобнулялся.
+Предварительно2новыхparityтеста плюс4distillation/replayтеста пройдены.
+СамиGPUисточник/teacherпроверяютсяповторно доfit илюбогорезультатакачества.

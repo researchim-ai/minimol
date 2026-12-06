@@ -1,0 +1,46 @@
+{
+  "schema": "minimol_solv_screen_config_v1",
+  "endpoint": "solubility_aqsoldb",
+  "data": "artifacts/solv_models_v1/data",
+  "data_report_sha256": "32ef1d2f33f45cd4d83e69f1029107a80375d85dd042c1730b43ea22e6944d26",
+  "code_pins": {
+    "src/minimol/research_solv.py": "0ae97642133de590d990efa8d4e4e404ca6489a717ef69923e9aad963207bda1",
+    "src/minimol/research_solv_data.py": "d40fcd9ff47535c5f43b2e521fc4742d9069ddb1543dee0fabd2093b7cf62600",
+    "src/minimol/research_b3db_screen.py": "b40be69b33fc96127c435710dff57f65c7571059111340e9a9fb73d78626df2c",
+    "src/minimol/research_lipo.py": "5c4ccf84f16da314dab0bb5804e5fcb96da785165ec5a6d6512a5879d2dbd382",
+    "src/minimol/research_admet_continuous_checks.py": "b718aaddc8f0f7c951734d40ba0f3ccf5205c6502bbcfcbeea8f05454bcfcbad",
+    "src/minimol/data/featurize.py": "bbd7da9ef016fb64cc88717a70b5db3fb2b8208703dcf4dfda5c087a0034ac62",
+    "src/minimol/models/gnn.py": "8c0c4ce28f164c4ab767e09e95a4f69a31b77549cdbb7d242cd423781ac0d03d",
+    "src/minimol/models/blocks.py": "6e00dde6d8bf1e2870cb9c9825a15e56c6bddd2d58f7277a051148b237f62826"
+  },
+  "seeds": [
+    11,
+    29
+  ],
+  "families": [
+    "count_mlp",
+    "stereo_dmpnn"
+  ],
+  "sizes": [
+    "small",
+    "large"
+  ],
+  "fit_seconds": 90,
+  "confirmation_seconds": 180,
+  "batch": 64,
+  "epochs": 160,
+  "loss": "l1_train_standardized_target",
+  "selection": "mean validation MAE two seeds;earliest candidate tie;seed11 fixed single;thirdseed47 confirmation",
+  "early_stop": "min15epochs patience15;time limit takes precedence;min5epochs eligibility",
+  "primary_control": "lowest VAL MAE among Ridge alpha10 and ExtraTrees128leaf2maxfeatures.5 on bit/count fingerprints;fixed order ties",
+  "units": "log10(mol/L)",
+  "units_source": "https://doi.org/10.1038/s41597-019-0151-1",
+  "primary": "mae",
+  "secondary": [
+    "rmse",
+    "spearman"
+  ],
+  "invalid_policy": "fixed TRAIN median for invalid or >256atoms,flagged,no row dropped",
+  "archived_test_already_consumed": true,
+  "automatic_publication": false
+}

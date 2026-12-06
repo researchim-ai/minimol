@@ -1,0 +1,52 @@
+{
+  "assessment_intent": {
+    "all_seed_metrics_required": true,
+    "future_test_open_now": false,
+    "no_selection_against_future_test": true,
+    "primary_cohort": "n50",
+    "primary_comparison": "fixed arithmetic mean of three seed predictions per family,paired group bootstrap MAE delta",
+    "secondary_cohort": "n25"
+  },
+  "automatic_publication": false,
+  "batch": 1024,
+  "data": "artifacts/rna_castillo_training_v1/prepare_agent_run/data",
+  "epochs": 30,
+  "families": [
+    "gated37k",
+    "reference475k"
+  ],
+  "implementations": {
+    "gated37k": "expanded_dense",
+    "reference475k": "native_dense"
+  },
+  "initialization": "fresh_xavier_no_state_import",
+  "max_chunk_fit_seconds": 180,
+  "max_total_fit_seconds_per_model": 900,
+  "normalization": "mean/std fit TRAIN only",
+  "optimizer": {
+    "gradient_clip_norm": 5.0,
+    "loss": "MSE_TRAIN_standardized_target",
+    "lr": 0.001,
+    "name": "Adam"
+  },
+  "pins": {
+    "LICENSES/CastilloHair2024_New_Only_Training_Review_v1.md": "52e94c22b4fe8faa495bc5f781ba30c436e3911421754e720bdb3b44fd940697",
+    "artifacts/rna_castillo_train_v1/bucket_profile/report.json": "0a50c6de3f7bd658ad56cb8b3c37c432e7e381f2ad5edefe5235027b5c8cf48c",
+    "artifacts/rna_castillo_training_v1/prepare_agent_run/data/report.json": "7735f5e595de1bbdff25c530a7c79089e6209727c7848b675fd1db356a4cea4a",
+    "src/minimol/research_admet_continuous_checks.py": "b718aaddc8f0f7c951734d40ba0f3ccf5205c6502bbcfcbeea8f05454bcfcbad",
+    "src/minimol/research_rna_castillo_data.py": "0eb80433d30f0d9052517c360e5ca4479cdca6e8741d86b399f7bd142e4a8cc3",
+    "src/minimol/research_rna_castillo_fast.py": "2b1d3665692fb281fbb6beb57716a9091ec7bcaa98ece23f516671a2c453941d",
+    "src/minimol/research_rna_castillo_models.py": "74c321bb3466a823b7dccb03f2b63692889da817f252ac9a5e8a992033631de6",
+    "src/minimol/research_rna_castillo_train.py": "a55caf9b97d8183fdd5962f23d4405f715d936ea5d1018071088eb133bb6c071",
+    "src/minimol/research_rna_grouped.py": "47ede85c3be5a6b69ae7db49c6e950068d2358aff3389ff4067706c762ac4718"
+  },
+  "profile": "artifacts/rna_castillo_train_v1/bucket_profile/report.json",
+  "schema": "minimol_rna_castillo_fresh_training_protocol_v1",
+  "scope": "fresh CC-BY-only random-end HEK293T eGFP unmodified U;not independent lab,not original-author model benchmark",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "selection": "lowest complete-epoch validation MAE;ties earlier;report all six fixed fits"
+}

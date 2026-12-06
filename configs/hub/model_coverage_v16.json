@@ -1,0 +1,711 @@
+{
+  "domains": [
+    {
+      "evidence": [],
+      "id": "regulatory_dna",
+      "level": "trained_local",
+      "model_ids": [
+        "minimol-reg-ownpair-3.938m",
+        "minimol-reg-standard-3.704m",
+        "minimol-reg-compact-2.054m"
+      ],
+      "open_requirements": [
+        "Inference-only package, reproducible independent evaluation and release review."
+      ],
+      "title": "Reg: regulatory DNA activity",
+      "validated_scope": "Local research weights; historical comparisons have their own assay/split limits."
+    },
+    {
+      "evidence": [
+        {
+          "path": "artifacts/rna_pretrained_v1/benchmark_card.json",
+          "sha256": "ae06c192e82fee5d374df02b82e9287897dddf2024dbe779cda1b37d92f28f44"
+        },
+        {
+          "path": "artifacts/rna_inference_v1/single/manifest.json",
+          "sha256": "b46d783c2de7ae6c0fdb7279b30839a65cfc3f0c27697aa6a77bcc3ef0ce35af"
+        },
+        {
+          "path": "artifacts/rna_inference_v1/ensemble/manifest.json",
+          "sha256": "bb7e6d79ed8f9ad66966b7311afd1834a8bc7639abe75070589278357b04dcc8"
+        },
+        {
+          "path": "artifacts/rna_inference_v1/isolated_parity.json",
+          "sha256": "8839a793f2453f2c154846b31a6f135e95009506424a39eb0e638cd1212a7d5a"
+        }
+      ],
+      "id": "rna_translation",
+      "level": "trained_local",
+      "model_ids": [
+        "minimol-rna-variable-pretrained63k-v1",
+        "minimol-rna-variable-ownensemble188k-v1"
+      ],
+      "open_requirements": [
+        "Fresh reviewed independent cohort and context/chemistry transfer;rights review before any publication."
+      ],
+      "title": "RNA: 5UTR translation / MRL",
+      "validated_scope": "Own 62753-parameter single model and 188259-parameter fixed ensemble; exploratory MAE win against locally trained matched reference, not all metrics or independent-lab SOTA."
+    },
+    {
+      "evidence": [
+        {
+          "path": "artifacts/bbb_pilot_v1/assessment_agent_run/assessment/report.json",
+          "sha256": "d68220f4b4cd7e99a7e067bddcf3c322ac7dd97e8cfab8c8bba331bba1586757"
+        },
+        {
+          "path": "artifacts/bbb_pilot_v1/native_parity.json",
+          "sha256": "2c19a857edd43b3b6c013e34a25d8ad3b00d325268b4540aa9baa65029512084"
+        },
+        {
+          "path": "artifacts/bbb_pilot_v1/linear_native_parity.json",
+          "sha256": "6b89f8da3e39ecf2b4bf410ca5c6285d7a16af84ef0eae090e64b05c71d2934c"
+        },
+        {
+          "path": "docs/BBB_Compact_Pilot_v1.md",
+          "sha256": "e825f90fe22e72fa9a95ee5ce6592770c96dd3d0c58263c9bfe1d3af7fe572e9"
+        },
+        {
+          "path": "artifacts/lipo_pilot_v1/assessment_agent_run/assessment/report.json",
+          "sha256": "6ff4b6f0d8047b7102a6ea80c661a6bd4e2a4aeb0e1e41130f9f1e9f43d031d4"
+        },
+        {
+          "path": "artifacts/lipo_pilot_v1/native_parity.json",
+          "sha256": "a110ec129f26a233f2d9049af5c693b83ad9e5c05e0b6e1e45a597bed8fc969b"
+        },
+        {
+          "path": "docs/Lipophilicity_Compact_Pilot_v1.md",
+          "sha256": "567f31bc9811fd9e6e7c06f96ec83e95a167865985f14c9544e77772c3a16223"
+        },
+        {
+          "path": "artifacts/solubility_pilot_v1/assessment_agent_run/assessment/report.json",
+          "sha256": "eaaf82fe21579092bb0faf342a575a4391fbea060d68c5f238f02df76e9d40a9"
+        },
+        {
+          "path": "artifacts/solubility_pilot_v1/native_parity.json",
+          "sha256": "3997a42d1827ddd47942143a65b50e4eccef34ea2d451c7622791edb7859ea9b"
+        },
+        {
+          "path": "docs/Solubility_Continuous_Pilot_v1.md",
+          "sha256": "d191c7a2de8c8c92d083e8ac5e8694099c774b552a3cae60e1a595daa478a926"
+        },
+        {
+          "path": "artifacts/microsome_rank_pilot_v1/assessment_agent_run/assessment/report.json",
+          "sha256": "3ad43dadf0c7e9943439f7e7d933a901643f09963e61f105e4f493fd2c665410"
+        },
+        {
+          "path": "artifacts/microsome_rank_pilot_v1/native_parity.json",
+          "sha256": "20011e95ee5411a618ea4a1cec778b51f3920eb6e2e7d8f00a535d752402d556"
+        },
+        {
+          "path": "docs/Microsome_Spearman_Pilot_v1.md",
+          "sha256": "429af43952c5833f16eba4cd26b57e854e7f5be53d978600a3c8b5ec65e1b67c"
+        },
+        {
+          "path": "configs/rights/tdc_admet_v1.json",
+          "sha256": "963a82a65dc0e7549c4dcbea17b3438c4aeb893390d5578b5cc51d7bef0a2ee7"
+        },
+        {
+          "path": "artifacts/tdc_rights_review_v1/audit_agent_run/rights.json",
+          "sha256": "42384af8734f988a13d88ea7ce8e48a89987e1b31157e365a38c074055aa21d3"
+        },
+        {
+          "path": "artifacts/tdc_rights_review_v1/model_rights_overlay.json",
+          "sha256": "5bb5fda96dd63a32f047f1ec422d3f62cecaedcb1f2713f3271891df6b5f6470"
+        },
+        {
+          "path": "artifacts/tdc_licensed_baselines_v1/summary.json",
+          "sha256": "b9ffbd134e88469018bbaadac1785a18da0642ead808ec646159d3b80fae77fa"
+        },
+        {
+          "path": "LICENSES/TDC_ADMET_Endpoint_Review_v1.md",
+          "sha256": "b7eb344cb488c5bc7da93c1a7e2c2d95204320a25d3872d5142fa989c6dcbf1e"
+        },
+        {
+          "path": "docs/TDC_Rights_and_Licensed_Development_v1.md",
+          "sha256": "d8de4777337409d7a1d0adee5b9a221bc70dda8fa4955a8b000df60481853a0f"
+        },
+        {
+          "path": "configs/research/release_series_v1.json",
+          "sha256": "e0370b452e9d71084197061970cdf7a8c703f4338758be4538189213c4f2a5a0"
+        },
+        {
+          "path": "artifacts/release_candidates_v1/b3db_audit_agent_run/audit.json",
+          "sha256": "9e4d6c80cf324c7cf623b9202819b856db03cfad13237b4af21d1d788d01c31e"
+        },
+        {
+          "path": "LICENSES/B3DB_Release_Source_Review_v1.md",
+          "sha256": "d5a38062e9e071b2409109065824ce5123ea616bbb28b4475c46fb34c263d915"
+        },
+        {
+          "path": "docs/Release_Series_Execution_Plan_v1.md",
+          "sha256": "9640b80caa3bdc306f1ad3ca991b8a57a782d972ea57c4bc6f962c366057ffed"
+        },
+        {
+          "path": "artifacts/b3db_models_v1/data/report.json",
+          "sha256": "25d12c78686a9bcd8c189d9d414628c04c4e5f7ee5be3a5a5f2f39254abc89b6"
+        },
+        {
+          "path": "artifacts/b3db_models_v1/assessment/report.json",
+          "sha256": "733afe801986c5ef377875d99122bf7b27276082ab9df1d355f4bdb38686def5"
+        },
+        {
+          "path": "artifacts/b3db_models_v1/isolated_parity_and_profile.json",
+          "sha256": "8d1f0c87b5aa3cdd0ff19e29a951b301998189785b137b2c45884451f2a32afc"
+        },
+        {
+          "path": "docs/B3DB_Compact_Candidates_v1.md",
+          "sha256": "3c0cbc88e104db6b479959215dc2fe69acd88fcfad69eb44eac1a86fc5d350ea"
+        },
+        {
+          "path": "artifacts/solv_models_v1/data/report.json",
+          "sha256": "32ef1d2f33f45cd4d83e69f1029107a80375d85dd042c1730b43ea22e6944d26"
+        },
+        {
+          "path": "artifacts/solv_models_v1/assessment_agent_run/assessment/report.json",
+          "sha256": "aa34991126839178ec4f125408d79c05cbaed4f8a4b10cfce6d1c329da7169c3"
+        },
+        {
+          "path": "artifacts/solv_models_v1/isolated_parity_and_profile.json",
+          "sha256": "837ec84b5ed1fcb8713ce60679ae0540975b5fd5fc1f87dea93fc23235b5aa2d"
+        },
+        {
+          "path": "docs/Solv_Compact_Candidates_v1.md",
+          "sha256": "4e031aa8fc8763f183fcabbd6c5b306efab1dc2206ab9707bf431b76ae3ca6d8"
+        }
+      ],
+      "id": "molecular_properties",
+      "level": "trained_local",
+      "model_ids": [
+        "minimol-mol-solubility-141k-v1",
+        "minimol-mol-lipophilicity-141k-v1",
+        "minimol-mol-ames-mlp-561k",
+        "minimol-mol-multitask-297k",
+        "minimol-bbb-66113-seed11-v1",
+        "minimol-bbb-66113-seed29-v1",
+        "minimol-bbb-66113-seed47-v1",
+        "minimol-bbb-fixed-ensemble198339-v1",
+        "minimol-bbb-single-bundle-v1",
+        "minimol-bbb-ensemble-bundle-v1",
+        "minimol-bbb-logistic-bundle-v1",
+        "minimol-lipo-residual66369-seed11-v1",
+        "minimol-lipo-residual66369-seed29-v1",
+        "minimol-lipo-residual66369-seed47-v1",
+        "minimol-lipo-single-bundle-v1",
+        "minimol-lipo-ensemble-bundle-v1",
+        "minimol-lipo-ridge-bundle-v1",
+        "minimol-lipo-extra_trees-bundle-v1",
+        "minimol-solubility-direct66369-seed11-v1",
+        "minimol-solubility-direct66369-seed29-v1",
+        "minimol-solubility-direct66369-seed47-v1",
+        "minimol-solubility-single-bundle-v1",
+        "minimol-solubility-ensemble-bundle-v1",
+        "minimol-solubility-ridge-bundle-v1",
+        "minimol-solubility-extra_trees-bundle-v1",
+        "minimol-microsome-rank66369-seed11-v1",
+        "minimol-microsome-rank66369-seed29-v1",
+        "minimol-microsome-rank66369-seed47-v1",
+        "minimol-microsome-single-rank-bundle-v1",
+        "minimol-microsome-ensemble-rank-bundle-v1",
+        "minimol-microsome-ridge-rank-bundle-v1",
+        "minimol-microsome-extra_trees-rank-bundle-v1",
+        "minimol-licensed-cyp-baseline-cyp2c9_substrate_carbonmangels-v1",
+        "minimol-licensed-cyp-baseline-cyp2c9_veith-v1",
+        "minimol-licensed-cyp-baseline-cyp2d6_substrate_carbonmangels-v1",
+        "minimol-licensed-cyp-baseline-cyp2d6_veith-v1",
+        "minimol-licensed-cyp-baseline-cyp3a4_substrate_carbonmangels-v1",
+        "minimol-licensed-cyp-baseline-cyp3a4_veith-v1",
+        "minimol-b3db-stereo1175k-v1",
+        "minimol-solv-stereo382k-single-v1",
+        "minimol-solv-stereo382k-ensemble-v1"
+      ],
+      "open_requirements": [
+        "Solv scoped release review and fresh cohort for independent claim;GB1 source-specific acceptance/package. B3DB primary gain unconfirmed,Brier worse,chemistryholdout consumed/external reserved. No broad SOTA claim.",
+        "Clarify15ambiguousTDCdatasetnotices before new fits;LOCAL_USE is not a license grant. Seven explicit publisher declarations reviewed,not universal model-weight release permission.",
+        "Fresh independently frozen endpoint assessment;review repeated measurements and remaining endpoints before broadADMET claims;source-specific release rights. Current BBB test is consumed and neural win is negative."
+      ],
+      "title": "Mol: solubility, lipophilicity and Ames",
+      "validated_scope": "Local development models for specific measured endpoints, not a complete generic ADMET release. BBB archive full406test pilot completed:66kMLP3seeds/198kfixedmean hasAUROC.820200 below matched2049coefficient logistic.867261. Portable single/ensemble/linear packages verified;not independent or broadADMETrelease. Lipo66369residualNN×3/199107mean,full840archiveTESTMAE.594071 vsRidge.586879/ExtraTrees.601433;no confirmed strongcontrolwin. Four portable numeric-only bundles verified,not new independent assessment. AqSolDB66369directNN×3/199107mean,full1997archiveTESTincluding2invalidSMILESfallbacks:MAE1.078431 vsExtraTrees.896633/Ridge1.198908;not an overall neuralwin. Four portable bundles and generic MAE backend verified;no new independent cohort. Microsome66369rankNN×3/199107mean,Spearman-primary archive221test:.524279 vsRidge.506840/ExtraTrees.492103;all CIs cross0. Scores notphysicalvalues/probabilities. Four portable ranking bundles verified;no new independent cohort. Rights gate22endpoints:7explicitdata declarations/15reviewrequired. SixnewCYPlogisticCPUdevelopment references,not sixindependenttests. Scientific historicmetrics preserved;rights overlay is separate. AuthorB3DBCC0 new1.175MstereoDMPNN,3seeds,471labelchemistryholdout:singleAUROC.82993 vsET.81382,CIcrosses0;fixedensemble.84022. No confirmed primary gain;Brier worse;source studies overlap. Single inference relocated/data-blocked with CPU parity. NewSolv381634single/1144902ensemble,connectivity-cleanedTRAIN4876,VAL3088. Fullconsumed1997test incl3predeclaredfallbacks:singleMAE.764329 vsbestVALcontrolExtraTrees.871198,95%CI[-.151383,-.066841];ens.735909. Archived-cohort gain only;portable single/ensemble verified with dataset-blocked isolatedCPU parity."
+    },
+    {
+      "evidence": [
+        {
+          "path": "docs/Tox21_Measured_Panel_v1.md",
+          "sha256": "36e75e6591246223968279323d78122f0bb67bf7c0e7b489fa4eda5be6a49068"
+        },
+        {
+          "path": "docs/Tox21_Calibration_Seeds_v2.md",
+          "sha256": "628845eb15fe46bb5be8ef18691c1d9a8a7250767cda04d8fc94fed6cc507195"
+        },
+        {
+          "path": "docs/Tox21_Group_Calibration_v3.md",
+          "sha256": "753cc71f4270e0d156dd328104ab17a029b8c077135b59f8291897e5c11317b2"
+        },
+        {
+          "path": "artifacts/model_recovery_v1/tox21_reuse.json",
+          "sha256": "8b49608dba420f047c9d0beff8431775735eddd151a306a4853f012340f62d9b"
+        }
+      ],
+      "id": "toxicity_panel",
+      "level": "trained_local",
+      "model_ids": [
+        "minimol-tox21-panel-298k",
+        "minimol-tox21-raw-ensemble-893k",
+        "minimol-tox21-calibration-cv-seed11"
+      ],
+      "open_requirements": [
+        "Independent source/official challenge evaluation with protocol/rights locked before any fit."
+      ],
+      "title": "Tox: measured 12-assay Tox21 panel",
+      "validated_scope": "Training-archive internal scaffold split; masked labels and fixed seed ensemble exist; not official challenge test or clinical toxicity."
+    },
+    {
+      "evidence": [
+        {
+          "path": "data/processed/tdc_admet/index.json",
+          "sha256": "b28099c2f49ad8a2f3aa1febaf70a08ff1d636f1b7a3dc75b7632d90a3e1a327"
+        },
+        {
+          "path": "artifacts/reports/project_audit_2026-10-30.json",
+          "sha256": "88a26ad3c8774e7c91224af83faa6c521c9ded41122c98c757f67496662bd815"
+        },
+        {
+          "path": "artifacts/reports/admet_identity_audit.json",
+          "sha256": "29aa83166661e05fb97da482cec32a6c01c55165300f8cc31b208782401714f1"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/ames/metrics.json",
+          "sha256": "cb1fbe4ec177b54033ae81623804be1a8574fe91ff2a508f8bd72e949945de12"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/bbb_martins/metrics.json",
+          "sha256": "4467ca0e460807e06ab6d840d4a8741d0cf2a7e073066413197d057549e6364f"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/bioavailability_ma/metrics.json",
+          "sha256": "11058b668cd5cd79b6a6d38bc76f84192d5a62e8aba9d738da9923d233328bed"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/caco2_wang/metrics.json",
+          "sha256": "35475da7d9101d6dd5777e02df3ca84d876b7906a22daac45c58aa4c086a793b"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/clearance_hepatocyte_az/metrics.json",
+          "sha256": "d93eb0ed4f0d10cd8e8c7cb002d7719c0657fffb6198d56ba043b1589aeb4992"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/clearance_microsome_az/metrics.json",
+          "sha256": "256cb6acc4d392a77f295da342b8fe8461a35a74efb568931c6408bd35ed48d5"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/cyp2c9_substrate_carbonmangels/metrics.json",
+          "sha256": "6928e0c6cabf8d7062e44bdc206d01a7f4db600e5ec4b6c435e900980775831d"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/cyp2c9_veith/metrics.json",
+          "sha256": "b35e3a698000ec1eaaaeb52062b4850fd7f20f2baa8933bcac8f0322b27e11c0"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/cyp2d6_substrate_carbonmangels/metrics.json",
+          "sha256": "6dd4682076a71c76c4e153c70f85714bb8b031bf13428b04efb2239777389736"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/cyp2d6_veith/metrics.json",
+          "sha256": "5e6ab83c6c12e16fcb94d513e8ac776d06e4a2d2a5dfee540e5f224b88eba2f5"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/cyp3a4_substrate_carbonmangels/metrics.json",
+          "sha256": "4ea646565b549ccd0d59869ca02201eb20b4f59b464612ff2dba353afa257042"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/cyp3a4_veith/metrics.json",
+          "sha256": "9ced3e98d300d71159bc7b2531cd90090da6e152d3633242be38f38f2dfbd706"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/dili/metrics.json",
+          "sha256": "2505ab90aa5d0cbcda98cdcb77dc075e2818c7a0d32fc4c2e274b462cd7b96c7"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/half_life_obach/metrics.json",
+          "sha256": "64b85db70adb6bd91befea29163ac3f9d907b4148405660279b6a01226540818"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/herg/metrics.json",
+          "sha256": "6a67117d9204f10614ca1aff6719fb307660d557fad21c70e9efb8277e8c8ff7"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/hia_hou/metrics.json",
+          "sha256": "23b892a496fc4e4a16b4ec730b62d579868814cd5014bcf3b99b4d0acdd522fe"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/ld50_zhu/metrics.json",
+          "sha256": "9e3fdb44e7187cd721691b3e2488717eb02f1124bc61b05c907b0749cb0463d8"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/lipophilicity_astrazeneca/metrics.json",
+          "sha256": "630de0d87beb7d6039f49f6aa8cd8ec55d4fbf7c124e3d45a96049a22b281497"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/pgp_broccatelli/metrics.json",
+          "sha256": "8749ff2726310895c2df36c7ac6c0ee125b1e46c844a282249c62fa030032cb4"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/ppbr_az/metrics.json",
+          "sha256": "ccea160fe1db60b6de5da8f2be5fce3d55973312f2381433e1411a17d10bbfe4"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/solubility_aqsoldb/metrics.json",
+          "sha256": "f86eee50016ba60a13fc2439a62f1d10d6e97ebca8799504601fbc248cf80058"
+        },
+        {
+          "path": "artifacts/tdc_admet_5m/vdss_lombardo/metrics.json",
+          "sha256": "1e5aa5f7679d8269f160d2f5145af691ccb3ab9b2a10a0138698dd9d4811f58a"
+        }
+      ],
+      "id": "admet_broad",
+      "level": "historical_pilot",
+      "model_ids": [],
+      "open_requirements": [
+        "Recover original pinned official test; quarantine conflicting TRAIN rows; restore correct per-endpoint primary metrics; re-evaluate one endpoint before broad retraining."
+      ],
+      "title": "ADMET: historical 22-endpoint GNN experiments",
+      "validated_scope": "22 saved 5.305M GNN runs exist outside current registry; metric/split audit issues prevent a release/leaderboard claim."
+    },
+    {
+      "evidence": [
+        {
+          "path": "artifacts/satmut_edits_v1/map/result.json",
+          "sha256": "ba43d52d9b2605b9320a3404cf0ee86a5f1da7a8f60d28c4a83ce26cf88b39f5"
+        },
+        {
+          "path": "artifacts/satmut_edits_v1/paired/result.json",
+          "sha256": "f34357d3584aa8d17ca65fa43f256a1dc8f7e0b825420b8f1a9ed891887aa5cd"
+        },
+        {
+          "path": "docs/Reg_Measured_Edit_Model.md",
+          "sha256": "b05446402f6dce59dd170ddaca7de492044b1fe3f7fa101d95c1a9b06e3ec2cd"
+        }
+      ],
+      "id": "variant_edit",
+      "level": "trained_local",
+      "model_ids": [
+        "minimol-edit-map-910k-v1",
+        "minimol-edit-paired-905k-v1"
+      ],
+      "open_requirements": [
+        "Matched zero-effect/utility evaluation and multiseed confirmation;historical one-seed/three-test-family limits remain."
+      ],
+      "title": "Edit: regulatory variant effects",
+      "validated_scope": "Actual 909792/904544-parameter neural experiments exist outside registry; 21 parent families, one seed, not drug WT/mutant response."
+    },
+    {
+      "evidence": [
+        {
+          "path": "artifacts/lentimpra_context_v1/run/result.json",
+          "sha256": "58b3f27829a2312c17279fd2f2f5085b5e40dfdffd14462246289a57c22c0930"
+        },
+        {
+          "path": "docs/Data_Portfolio_2026_11_27.md",
+          "sha256": "61b9ed6c446ac386e0b9680b888d89a131edf02c07c95e694509f70a2520819e"
+        }
+      ],
+      "id": "lentimpra",
+      "level": "trained_local",
+      "model_ids": [
+        "minimol-lentimpra-context-894k-v1"
+      ],
+      "open_requirements": [
+        "Matched external context-specific evaluation and multiseed confirmation;no paper-score replication claim."
+      ],
+      "title": "Integrated regulatory activity / lentiMPRA",
+      "validated_scope": "Own 893918-parameter context model pilot; distinct assay from Gosai/Malinois."
+    },
+    {
+      "evidence": [
+        {
+          "path": "LICENSES/Davis_Bind_Precision_Review.md",
+          "sha256": "c12d941fb70dc38720f793d6aad1a2de17cdee493a369bbf9954cc86442f0cd2"
+        },
+        {
+          "path": "artifacts/davis_pilot_v1/bind/assessment/report.json",
+          "sha256": "e05c449432be6caff12cc0167e164ba5aa1a2ccd4c6605e3139a97e2cfe18592"
+        },
+        {
+          "path": "artifacts/davis_pilot_v1/native_parity.json",
+          "sha256": "bb4d68567eda7448839f705395d6de49581f8f1893c77eff4f52b0c5cc581665"
+        }
+      ],
+      "id": "binding",
+      "level": "trained_local",
+      "model_ids": [
+        "minimol-bind-davis-seed11-v1",
+        "minimol-bind-davis-seed29-v1",
+        "minimol-bind-davis-seed47-v1",
+        "minimol-bind-davis-ensemble-v1"
+      ],
+      "open_requirements": [
+        "New TRAIN/development study of censor-aware objective/interaction encoder and stronger controls;fresh predeclared assessment before quality claim;rights review before release."
+      ],
+      "title": "Bind: molecule plus target affinity",
+      "validated_scope": "Own480769parameter fusion+fixed1442307mean;doublecold scaffold/5mercomponent,not validated family identity;exactMAEnegative vsconstant/ligandonly;not a strong bindingrelease."
+    },
+    {
+      "evidence": [
+        {
+          "path": "LICENSES/Davis_Bind_Precision_Review.md",
+          "sha256": "c12d941fb70dc38720f793d6aad1a2de17cdee493a369bbf9954cc86442f0cd2"
+        },
+        {
+          "path": "artifacts/davis_pilot_v1/precision/assessment/report.json",
+          "sha256": "eb4b6cb72bc79182775c51dbf645fc98bb3a3d062f0296fa946dd98dd8edd15b"
+        },
+        {
+          "path": "artifacts/davis_pilot_v1/native_parity.json",
+          "sha256": "bb4d68567eda7448839f705395d6de49581f8f1893c77eff4f52b0c5cc581665"
+        }
+      ],
+      "id": "precision",
+      "level": "trained_local",
+      "model_ids": [
+        "minimol-precision-davis-seed11-v1",
+        "minimol-precision-davis-seed29-v1",
+        "minimol-precision-davis-seed47-v1",
+        "minimol-precision-davis-ensemble-v1"
+      ],
+      "open_requirements": [
+        "New measured mutations/targets and transfer protocol;confirm against mutation-mean with adequate independent cohorts;rights review before release."
+      ],
+      "title": "Precision: molecule plus WT/mutant response",
+      "validated_scope": "Own269728parameter antisymmetric potential+fixed809184mean;19canonicalpointmutants/sixgenes,compoundscaffoldcold;MAEbeatszero,notconfirmedvsmutationmean;notclinicalresponse."
+    },
+    {
+      "evidence": [
+        {
+          "path": "LICENSES/RefSeq_CDS_Pilot_Review.md",
+          "sha256": "f9c5a7827b2d1339243bb780410295e79db4d5a79ad89388f8a9d63a0c226412"
+        },
+        {
+          "path": "artifacts/cds_reference_v1/assessment/report.json",
+          "sha256": "e4a7e5ee639ed96b355da7ea090c8808130be050b8ca2fc16d678e04ed5f4a7d"
+        },
+        {
+          "path": "artifacts/cds_reference_v1/native_validation_replay.json",
+          "sha256": "b370693cebe3afb234373c98fb53a00729bb96ec63cf3f1013cd7e85d0dc850f"
+        },
+        {
+          "path": "artifacts/cds_reference_v1/native_ensemble_replay.json",
+          "sha256": "6491c782c7193bd5f56290b0337aa73de0473c936e70f46c68491b854d77481b"
+        }
+      ],
+      "id": "cds",
+      "level": "trained_local",
+      "model_ids": [
+        "minimol-cds-reference-39k-seed11-v1",
+        "minimol-cds-reference-39k-seed29-v1",
+        "minimol-cds-reference-39k-seed47-v1",
+        "minimol-cds-reference-ensemble118k-v1"
+      ],
+      "open_requirements": [
+        "Additional reviewed genomes/clades and homology-controlled transfer;matched established gene-finder comparison and boundary/decoding evaluation before broader annotation claims."
+      ],
+      "title": "CDS: strand-specific coding annotation",
+      "validated_scope": "Real reference-annotation supervision on two Bacillus species;39298parameter CNNs and117894parameter fixedensemble. Sampled second-species transfer,not experimental perbase truth/completegene finder/Carbon-A benchmark."
+    },
+    {
+      "evidence": [
+        {
+          "path": "artifacts/retroenv_track_v1/status.json",
+          "sha256": "9f778db095663fac2eabfe9e3646bd42f8c662d106ea241f94cd1c0fd5b95432"
+        },
+        {
+          "path": "src/minimol/models/retro_rank.py",
+          "sha256": "beabd35d00e42812e42efd8f5e0226bd8f921643f47b903e974f999f54bbc444"
+        },
+        {
+          "path": "LICENSES/Retro_Corpus_Verifier_Review.md",
+          "sha256": "44c18b8d9f5f21f4f2594d7a9a1f6e0f7684381228dfc5426cc6094bf6087ed2"
+        },
+        {
+          "path": "artifacts/retro_corpus_v1/acceptance/report.json",
+          "sha256": "c04200556b81443e3a6b028e21fa63a96e4cc7b782f073dba7d39632f6b4b968"
+        },
+        {
+          "path": "artifacts/retro_corpus_v1/agent_smoke/report.json",
+          "sha256": "15ea6666b34560a79f7138595dbbdccaa9e17a359b5423ee12f2091bc9994556"
+        },
+        {
+          "path": "LICENSES/Retro_Visible_Template_Pilot_Review.md",
+          "sha256": "c653e3d482b909bb012755e4032c28ba8a3d929e441b4c1fd947bfd2c1df2bdc"
+        },
+        {
+          "path": "artifacts/retro_rank_v1/internal_assessment/report.json",
+          "sha256": "212f068b9be6009ed3d1e64b167431b873061303455b45af6b18a8ebc4c40ecf"
+        },
+        {
+          "path": "artifacts/retro_rank_v1/search/report.json",
+          "sha256": "0bf15c81f7fcb2da0e004d8e24c59d4593192855303ab7e7c7432f7bc1f8062c"
+        },
+        {
+          "path": "artifacts/retro_rank_v1/native_parity.json",
+          "sha256": "cf6eb0984d5ee1b0d3ae16b6fce1f3593e16c8370556da87497e4b5f44703607"
+        },
+        {
+          "path": "artifacts/retro_rank_v1/agent_smoke/report.json",
+          "sha256": "6250d73cdef68395ffca44efaf519a8709c0c8f237fc25290ea0ded987ea32ee"
+        }
+      ],
+      "id": "retro_rank",
+      "level": "trained_local",
+      "model_ids": [
+        "minimol-retro-retro_rank-seed11-v1",
+        "minimol-retro-retro_rank-seed29-v1",
+        "minimol-retro-retro_rank-seed47-v1",
+        "minimol-retro-linear-seed11-v1",
+        "minimol-retro-linear-seed29-v1",
+        "minimol-retro-linear-seed47-v1",
+        "minimol-retro-fixed-logit-ensemble4211k-v1"
+      ],
+      "open_requirements": [
+        "Preserve consumed internalholdout/publicvalidation;increase onlyreviewedTRAINdemonstrations/proposalcoverage using fresh inner development;test compact interaction objectives against linear baseline.",
+        "New frozen independent assessment,stereochemistry and nonstandard constraints/tool parity review before broad RetroRank/release claims."
+      ],
+      "title": "RetroRank: retrosynthetic option ranking",
+      "validated_scope": "Own1403521parameter ranker×3seeds,fixed4210563rawlogitmean,linear2065×3.647/124/109family-blocked originalTRAINstates;visible-template-only achiralstandardsearch,all150publicvalidation.Closed36seed11/35ensemble/35stock/34frequency/35linear11;no confirmed superiority,not officialupstreamscore/labfeasibility. No corpus retrieval or privateevaluation references."
+    },
+    {
+      "evidence": [
+        {
+          "path": "LICENSES/ProteinGym_GB1_Review.md",
+          "sha256": "045e0fc492e352e3fbdf1f337e06a11b123622aad0ce5eea6668416b8cee0565"
+        },
+        {
+          "path": "artifacts/protein_gb1_v1/assessment/report.json",
+          "sha256": "7300ad0b98113b08613cee84d9b3f4223cda93954cc71a1f0ce280ee2e6f5877"
+        },
+        {
+          "path": "artifacts/protein_gb1_v1/native_validation_replay.json",
+          "sha256": "f15fff86bf72be07b88ff6eb8e4e9291b6f1de71b950caa08bd518f118aea98e"
+        },
+        {
+          "path": "artifacts/protein_gb1_v1/native_ensemble_replay.json",
+          "sha256": "c12b8a375793103b7fb31cb33ae3a10598360032f569335d626241a1d9b8c387"
+        }
+      ],
+      "id": "protein",
+      "level": "trained_local",
+      "model_ids": [
+        "minimol-protein-gb1-19k-seed11-v1",
+        "minimol-protein-gb1-19k-seed29-v1",
+        "minimol-protein-gb1-19k-seed47-v1",
+        "minimol-protein-gb1-ensemble57k-v1"
+      ],
+      "open_requirements": [
+        "Additional reviewed assays and heldout-protein/family transfer before broad Protein claims;frozen current test must not be used for further tuning."
+      ],
+      "title": "Protein: fitness and other protein tasks",
+      "validated_scope": "Own 19073parameter GB1 models and fixed57219parameter ensemble;120249train,13399validation,15712test mutants,disjoint40/41contexts. Oneprotein only,not protein-family generalization/officialCV/SOTA. Primary single-seed ranking not uniformly better than additive control."
+    },
+    {
+      "evidence": [
+        {
+          "path": "artifacts/assay_rank_v1/assessment/report.json",
+          "sha256": "90cb89d02c7213e13f28a857d60e3b53529b709e1d066e2984fb217c6ed96aa4"
+        },
+        {
+          "path": "artifacts/assay_rank_v1/native_replay.json",
+          "sha256": "549355a9b685699ce798384c85604887c4e311f11ed3c55d5ab5e5fb7622886d"
+        },
+        {
+          "path": "artifacts/assay_rank_v1/agent_smoke/report.json",
+          "sha256": "e1c48cdd467e8abc323b2d891fccdcac3f2542a2a2458d79ed6a3bf596f1f26e"
+        }
+      ],
+      "id": "candidate_rank",
+      "level": "trained_local",
+      "model_ids": [
+        "minimol-rank-tox21-seed11-v1",
+        "minimol-rank-tox21-seed29-v1",
+        "minimol-rank-tox21-seed47-v1",
+        "minimol-rank-tox21-ensemble-v1",
+        "minimol-rank-tox21-linear_inference-v1"
+      ],
+      "open_requirements": [
+        "Preserve scored test;review additional measured objectives/incomplete-panel scenarios and independent studies,query-transfer evaluation,stronger matched controls and inference deployment before broader Rank or release claim."
+      ],
+      "title": "Rank: multiobjective molecular candidate ranking",
+      "validated_scope": "Own144129parameter Rank models and432387fixedmean;threeco-measuredTox21assays,40fixedquerytypes,scaffold-disjoint pools;920queries/23pools,testregret.220109vslinear.197464;notconfirmedqualitygain.3075parameter matched linear scorer packaged too;not genericallbio ranking."
+    },
+    {
+      "evidence": [
+        {
+          "path": "LICENSES/Qwen25_Local_SFT_Pilot_Review.md",
+          "sha256": "0513bdd16f17dd7802c40c7c8911fc6d7308f2a5912e4ee4345a61c84125b23a"
+        },
+        {
+          "path": "artifacts/research_sft_pilot_v2/quality_summary_v3.json",
+          "sha256": "2a08c0c13a110e66a8f5f3fc7c1018997703b3523231225f8b81399adab99619"
+        },
+        {
+          "path": "artifacts/research_sft_pilot_v2/binary_quality_v1.json",
+          "sha256": "becbed8890be43ed61536b50307f8a8e177e49d79a9a94b91d88806040111aa6"
+        },
+        {
+          "path": "artifacts/research_sft_pilot_v2/exposure.json",
+          "sha256": "9386fe39ef62d77278458e07e9ba7cfec860f74bf3d07050883c09ce917632d2"
+        }
+      ],
+      "id": "bio_llm",
+      "level": "trained_local",
+      "model_ids": [
+        "minimol-qwen05-ames-lora-pilot-v2"
+      ],
+      "open_requirements": [
+        "Independent frozen task-quality benchmark against matched ML/priors;more TRAIN exposure/appropriate completion training before claiming biological utility;reliable free-generation output remains NO_GO;rights review before release.",
+        "Ames TDC source rights require clarification before new adaptation/release;old LOCAL_USE marker is not a grant."
+      ],
+      "title": "Biological LLM adaptation",
+      "validated_scope": "Actual160-step LoRA fit oflocal494Mbase+540672adapter,not ownpretraining.192uniqueTRAINexamples;128developmentpointAUROCgaininsecondaryresponse-setlikelihood;strictfreegeneration0/128validstillfails.ExplicitGPU0backend/native reload verified,not usefulgeneralbioLLMrelease."
+    },
+    {
+      "evidence": [
+        {
+          "path": "LICENSES/BloodMNIST_Local_Review.md",
+          "sha256": "ffe30b056d843f058b47cc7e45a84b231ed003192196022023aec1c847f3ef06"
+        },
+        {
+          "path": "artifacts/cell_vlm_v1/assessment_v2/report.json",
+          "sha256": "0180cf4d359b68db754dde05b6051e4301755fb79f5834efd014fad1321395db"
+        },
+        {
+          "path": "artifacts/cell_vlm_v1/native_parity.json",
+          "sha256": "c8dfb71cd106f5ac09d9fa8bdb61f47ddb674399d8915d718884e23b63e326fe"
+        },
+        {
+          "path": "artifacts/cell_vlm_v1/agent_smoke/report.json",
+          "sha256": "8b93b1b6b76157bdadd6f27c38ad519dab0bdbceaacb200d6d5f4bddef72eddd"
+        }
+      ],
+      "id": "bio_vlm",
+      "level": "trained_local",
+      "model_ids": [
+        "minimol-cell-blood28-image_text-seed11-v1",
+        "minimol-cell-blood28-image_text-seed29-v1",
+        "minimol-cell-blood28-image_text-seed47-v1",
+        "minimol-cell-blood28-image_text-ensemble-v1"
+      ],
+      "open_requirements": [
+        "Additional reviewed image/text endpoints and entity-aware transfer;open-vocabulary/generative backend still not implemented;preserve scored test and compare strong controls before broader claim."
+      ],
+      "title": "Biological VLM adaptation",
+      "validated_scope": "Own99409parameter image+character-GRU text model,three fixedseeds/298227mean,eight closed-vocabulary BloodMNISTcell prompts;CNN controls81896. Testaccuracy.942122vs.936276;no confirmed primaryNLL gain;donorIDs absent. Not general/generativeVLM,freeVQA or diagnosis."
+    }
+  ],
+  "interpretation": "Evidence levels are manually reviewed scope; pin verification is integrity, not scientific validation. Historical runs are intentionally not erased by a smaller current registry.",
+  "original_plans": [
+    "docs/Minimol_Drug_Discovery_Master_Plan.md",
+    "docs/Minimol_Tiny_Models_Implementation_Plan.md"
+  ],
+  "registry": "configs/hub/model_series_v33.json",
+  "registry_sha256": "e6632eadf2d6f86be9af815c1ddd7c713d1167d49e705ce3df73192c2cb1d0fa",
+  "review_date": "2026-12-04",
+  "schema": "minimol_model_coverage_v1"
+}

@@ -1,0 +1,36 @@
+{
+  "documentation": [
+    "docs/RNA_Castillo_Fresh_Models_v1.md",
+    "docs/RNA_Storage_and_Cell_Transfer_v1.md",
+    "LICENSES/CastilloHair2024_RNA_Source_Review_v1.md",
+    "LICENSES/CastilloHair2024_Cell_Transfer_Review_v1.md"
+  ],
+  "parent_run": "artifacts/research_kit_v1/build_agent_run/kit",
+  "pins": {
+    "LICENSES/CastilloHair2024_Cell_Transfer_Review_v1.md": "9b2ec2f11a1b33c849074801b1790ca7f1aa67f563e5a258a9a15885a2e49326",
+    "LICENSES/CastilloHair2024_New_Only_Training_Review_v1.md": "52e94c22b4fe8faa495bc5f781ba30c436e3911421754e720bdb3b44fd940697",
+    "LICENSES/CastilloHair2024_RNA_Source_Review_v1.md": "4367b7ade38c815ed2c3da4a5035b1278677413a83d3b489f4544bccb3dc19ea",
+    "artifacts/research_kit_v1/build_agent_run/kit/kit/kit_manifest.json": "d336e42670bab513703fd026e38defd96db9c939366bdb411262d7eb8cabc020",
+    "artifacts/research_kit_v1/build_agent_run/kit/report.json": "82d3873d66b21737f3d1d699ba48a73c86f4fc2bfd635d5198abcb4c90a57feb",
+    "artifacts/research_kit_v2/wheel_verified/minimol-0.1.0-py3-none-any.whl": "a82d17bd8924f6d4086b5b459aaf8f73c3996503e5b2461e490c90736207a5c4",
+    "artifacts/rna_castillo_bundle_v1/build_agent_run/package/bundle/manifest.json": "af40833e824a9e1d7d6f6e5fd0f91ef71188194382ce717f428d8fdfc03513e5",
+    "artifacts/rna_castillo_storage_v1/build_agent_run/study/fp16/bundle/manifest.json": "83b8ad4f624ee862f1d57924cd315f0608fe0c7474f037e1f300539ed7500cc4",
+    "configs/rights/model_weights_v8.json": "a0c8fca771d1a7d227c28e603a7a6459362d4235ed2f217a2d2c7a2d1851fedc",
+    "docs/RNA_Castillo_Fresh_Models_v1.md": "96205f66c4f06976b73a967352b19851016453cfa9cec1b6b6981c04fef97e1a",
+    "docs/RNA_Storage_and_Cell_Transfer_v1.md": "d8104d466eaf63a33345d493a91ed3200f006a9db9082b68b6309292a6fce1db",
+    "src/minimol/research_kit_installed.py": "9a52eb0da8bcba3f6a4507bb4cb12bf2de0221381c8b9f13830d189e4764f81d",
+    "src/minimol/research_release_kit_v2.py": "d7a4f096c394690944de676a36e0b048bbffb17b6082a185dbd4b846e53c89b0",
+    "src/minimol/runtime_v2.py": "a35cf09e55d0ebc0705494bf9d900272891c57935394694e1cacdca1d425fb79"
+  },
+  "profiles": 9,
+  "public_upload": false,
+  "rna_bundles": {
+    "rna-fp16": "artifacts/rna_castillo_storage_v1/build_agent_run/study/fp16/bundle",
+    "rna-fp32": "artifacts/rna_castillo_bundle_v1/build_agent_run/package/bundle"
+  },
+  "rna_notice": "LICENSES/CastilloHair2024_New_Only_Training_Review_v1.md",
+  "schema": "minimol_research_kit_config_v2",
+  "tasks": 4,
+  "weight_policy": "configs/rights/model_weights_v8.json",
+  "wheel": "artifacts/research_kit_v2/wheel_verified/minimol-0.1.0-py3-none-any.whl"
+}

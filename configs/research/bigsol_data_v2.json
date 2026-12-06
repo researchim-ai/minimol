@@ -1,0 +1,8 @@
+{
+  "schema": "minimol_bigsol_data_config_v2",
+  "source": "data/raw/bigsolv22_v1",
+  "source_report_sha256": "13ece736cef2ed965a72d8a10a3854764f8521807956a21b7a08d7f7fdcb0bb3",
+  "split": "compound_scaffold_hash_v1",
+  "scope": "equilibrium,xrd/dsc_before_after,no phasechange,200..500K,0<x<=1;log10x;no averaging",
+  "input_policy": "no outcome-derived duplicate flags;source-row provenance only"
+}

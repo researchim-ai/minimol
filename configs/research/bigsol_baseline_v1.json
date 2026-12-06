@@ -1,0 +1,11 @@
+{
+  "schema": "minimol_bigsol_baseline_config_v1",
+  "data": "artifacts/bigsol_context_v2/data",
+  "data_report_sha256": "85b099a59d3acd0eb18508956de1fbaa4aaebaaeb67795a5687d5e67d3765d8b",
+  "code_pins": {
+    "src/minimol/research_bigsol_source.py": "4e397460ddf85f6436f7d96e5028234e2f840dc6df783f6915461d64877e9064",
+    "src/minimol/research_bigsol_data.py": "029d0d9d1349b0ebf16c13815d73decd7a76dbb661119c2ba731ac17a5630a44",
+    "src/minimol/research_bigsol_baseline.py": "8d001b72a3490c05bfa472496a892d93c5e53fdbaacfaea1fab57810935b3212"
+  },
+  "selection": "one fixed Ridgealpha10,TRAINonly,VALreport;no test selection"
+}

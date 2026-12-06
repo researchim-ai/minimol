@@ -1,0 +1,20 @@
+# Prepared next experiment; do not launch while the recovery workflow is active.
+# New synthetic policy branch starts from base, without a LOCAL_USE warm-start.
+# New task names use the runner's documented completion-loss selection fallback.
+model: artifacts/hf_cache/models--Qwen--Qwen3-0.6B/snapshots/c1899de289a04d12100db370d81485cdf75e47ca
+revision: c1899de289a04d12100db370d81485cdf75e47ca
+initial_adapter: null
+rank: 16
+alpha: 32
+dropout: 0.05
+max_length: 640
+batch_size: 1
+accumulation: 16
+lr: 0.0001
+warmup_ratio: 0.05
+epochs: 1
+seed: 11
+max_steps: -1
+eval_steps: 250
+qlora: false
+rslora: false

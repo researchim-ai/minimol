@@ -1,0 +1,8 @@
+{
+  "construct_checkpoint": "artifacts/reg_construct_rc_pair_v1/rc_consistency/candidate.pt",
+  "expanded_checkpoint": "artifacts/reg_readout_probe_v1/summary/candidate.pt",
+  "cache": "data/processed/malinois_full_author_v1",
+  "validation_reference": "artifacts/reg_validation_gap_v1/predictions.npz",
+  "test_reference": "artifacts/reg_full_author_v1/test_comparison/malinois.npz",
+  "authorization": "User explicitly asks to test whether our fixed ensemble beats original Malinois across metrics; evaluate fixed50/50 on previously inspected public test and validation, no weight fitting on test, no training, no release claim"
+}

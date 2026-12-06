@@ -1,0 +1,17 @@
+{
+  "source": "artifacts/reg_construct_rc_pair_v1/rc_consistency/candidate.pt",
+  "cache": "data/processed/malinois_full_author_v1",
+  "device": "cuda:0",
+  "seed": 11,
+  "epochs": 3,
+  "patience": 4,
+  "batch_size": 512,
+  "precision": "bf16",
+  "lr": 0.0001,
+  "save_steps": 100,
+  "validation_target": 0.37800597217469284,
+  "authorization": "User requests a substantive improvement; one bounded train-neighbourhood ensemble distillation pilot, GPU0, unchanged1.884M architecture,20min total including pseudo-target generation, no held-label training or automatic follow-on",
+  "augmentation_probability": 0.5,
+  "mutation_fraction": 0.01,
+  "mutation_seed": 711
+}

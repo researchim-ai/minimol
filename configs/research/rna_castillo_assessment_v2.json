@@ -1,0 +1,25 @@
+{
+  "amendment_reason": "target-blind split before any MRL decode;reserve 70%futuredev and10%closedtest",
+  "automatic_publication": false,
+  "labels_previously_decoded": false,
+  "model_protocol": "configs/research/rna_castillo_assessment_v1.json",
+  "models_metric_QC_unchanged": true,
+  "partition": "artifacts/rna_castillo_partition_v1/data",
+  "pins": {
+    "artifacts/rna_castillo_eval_v1/predict_agent_run/predictions/report.json": "849d8891994192ce29a38cb5c72c039af945e0351ae38ffe1f906ba0c207a64e",
+    "artifacts/rna_castillo_partition_v1/data/n25_development_inputs.parquet": "3826a1d559dd5b372a65c8f0cd58a3a809608a60ecfb2b507d18036d810dae4f",
+    "artifacts/rna_castillo_partition_v1/data/n25_future_test_inputs.parquet": "797a1b592390616a112ec567d82dfc05338a323b1612aaebd0d77d9d3d77a2b3",
+    "artifacts/rna_castillo_partition_v1/data/n25_transfer_inputs.parquet": "db75de237372cd5e091474c35f4f727ced1b783e96e46c6ecd1c5fc79c66780c",
+    "artifacts/rna_castillo_partition_v1/data/n50_development_inputs.parquet": "06d2235013aadf7fea54159e5a0c1bf27259032cb8b596fab062f2e63a6988ed",
+    "artifacts/rna_castillo_partition_v1/data/n50_future_test_inputs.parquet": "363f8ab6c202c094af60c8d18540bef9b42e79059b3a3609d55e30659bda6a86",
+    "artifacts/rna_castillo_partition_v1/data/n50_transfer_inputs.parquet": "7a14ff17f6f93b993b9c0017dbdf5a9fca0102d2cec47ffe76811db2c7030471",
+    "artifacts/rna_castillo_partition_v1/data/report.json": "d4a6256082887767c83c17f3ab00dd0b2bfc7fc48947d65ba433f1491a054420",
+    "configs/research/rna_castillo_assessment_v1.json": "c91fb2aca14bb3f4fa01843339aecb3d2659ef700a639888afbefb74db814adc",
+    "src/minimol/research_rna_castillo_assess.py": "3905c735123d23aa2fde1a7ebd081c53bacdf2d362abe009ad16d82eec1fd8bc",
+    "src/minimol/research_rna_castillo_eval.py": "3e9656811890153f5572adcc7e46c214bdf533fcba3e5dcaba45c64b8a0e3a9a",
+    "src/minimol/research_rna_castillo_partition.py": "9eba863de44dc4163f52c1f3723519792e21993912f5b9c0e39baa9c988de6c6"
+  },
+  "predictions": "artifacts/rna_castillo_eval_v1/predict_agent_run/predictions",
+  "schema": "minimol_rna_castillo_transfer_assessment_protocol_v2",
+  "target_role": "transfer"
+}

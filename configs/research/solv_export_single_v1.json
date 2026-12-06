@@ -1,0 +1,8 @@
+{
+  "schema": "minimol_solv_export_config_v1",
+  "screen": "artifacts/solv_models_v1/screen",
+  "screen_report_sha256": "42067c97784b38504df8943970d06e6d76fcd0c4df30d2de48864c8ba19a710e",
+  "confirmation": "artifacts/solv_models_v1/confirmation",
+  "confirmation_report_sha256": "b19c7cee4cb833260e31f90b9a7696530ad94b099d37d394edeea7492d13533a",
+  "mode": "single"
+}

@@ -1,0 +1,18 @@
+{
+  "original_verification": "artifacts/rna_castillo_train_v1/verify_agent_run/verification/report.json",
+  "pins": {
+    "artifacts/rna_castillo_continue_v1/seed11_agent_run/model/report.json": "92a19d14392122d7a3bb98b8cccc46a372a16aa40ddf512aaff41522842db1f2",
+    "artifacts/rna_castillo_continue_v1/seed29_agent_run/model/report.json": "b9c1a4ec02572f46e35098e937f531e47b5d29af5f7b628cf549608fec50ac51",
+    "artifacts/rna_castillo_continue_v1/seed47_agent_run/model/report.json": "15f2a40ce99ccc48176802ef89e427499f9df8152e7d09508da030dfdbb3e1d6",
+    "artifacts/rna_castillo_train_v1/verify_agent_run/verification/report.json": "69ded0bbbf578288de6e3e716ca0e1320c9511e5c5890e18a591643c3161050a",
+    "configs/research/rna_castillo_continuation_v1.json": "d65ff157bd4758a1e06b5dac744c5043d7d652ca4d653b158abf1a3197f8478a",
+    "src/minimol/research_rna_castillo_continue_verify.py": "c837896a9ae98da24a51149d300960dfe487ae15b7889411e8865d936fbd5ff2"
+  },
+  "protocol": "configs/research/rna_castillo_continuation_v1.json",
+  "runs": [
+    "artifacts/rna_castillo_continue_v1/seed11_agent_run/model",
+    "artifacts/rna_castillo_continue_v1/seed29_agent_run/model",
+    "artifacts/rna_castillo_continue_v1/seed47_agent_run/model"
+  ],
+  "schema": "minimol_rna_castillo_continuation_verification_v1"
+}

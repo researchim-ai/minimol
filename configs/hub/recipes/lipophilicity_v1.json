@@ -1,0 +1,39 @@
+{
+  "acquisition": "fetch exact source version, then verify payload SHA; fail if upstream changed",
+  "builder": "minimol.hub.assembly:v1",
+  "identity": "0e4ff27fcf5069d008e522e7c4dda67f976808b1b49287a3f216b692867e8a30",
+  "include_test": false,
+  "preprocessing": {
+    "assembly_sha256": "bf13da076e575cbac9e27a3cdd7fa9b92697469d5726ab751a434a37244262a0",
+    "standardizer_sha256": "a13e7c47443961942ce9ef635666caa0bc0961c6ee5c13e9aec75912478ef4bd"
+  },
+  "schema": "minimol_recipe_v1",
+  "seed": 11,
+  "source_lock": {
+    "identity": "080e39a806661c94f5718996637d1bf0ab068d926f1072119aad9b7821009017",
+    "payload": "data/processed/tdc_admet/lipophilicity_astrazeneca/data.parquet",
+    "redistribution": "not granted by this tool; preserve upstream terms",
+    "schema": "minimol_source_lock_v1",
+    "sha256": "ce347b305436739585fb8cb941d215412154283603d265f0532eaa62c7ea1c2d",
+    "source": {
+      "adapter": "tdc",
+      "assay_id": null,
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "decision": "LOCAL_USE",
+      "domain": "molecule",
+      "endpoint": "lipophilicity_astrazeneca",
+      "id": "tdc.lipophilicity_astrazeneca",
+      "kind": "regression",
+      "license": "per-dataset source terms, inherited LOCAL_USE",
+      "license_evidence": "LICENSES/data_registry.csv#tdc_admet",
+      "local_path": "data/processed/tdc_admet/lipophilicity_astrazeneca/data.parquet",
+      "metric": "mae",
+      "notes": "Existing local table; prior source import may have quarantined official test rows for some endpoints. Hub results are development only, not official leaderboard. Source availability not live-verified by listing.",
+      "reviewed_on": null,
+      "target_id": null,
+      "title": "TDC lipophilicity_astrazeneca",
+      "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "version": "dataverse-4426004"
+    }
+  }
+}

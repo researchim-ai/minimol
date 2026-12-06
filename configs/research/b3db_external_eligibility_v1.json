@@ -1,0 +1,7 @@
+{
+  "schema": "minimol_b3db_external_audit_config_v1",
+  "data": "artifacts/b3db_models_v1/data",
+  "data_report_sha256": "25d12c78686a9bcd8c189d9d414628c04c4e5f7ee5be3a5a5f2f39254abc89b6",
+  "similarity_threshold": 0.8,
+  "external_labels_read": false
+}

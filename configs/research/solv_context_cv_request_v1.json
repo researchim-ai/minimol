@@ -1,0 +1,9 @@
+{
+  "operation": "solv.context.cv",
+  "parameters": {
+    "config": "configs/research/solv_context_cv_v1.json",
+    "device": "cuda:0"
+  },
+  "schema_version": "minimol_research_request_v1",
+  "wall_seconds": 1800
+}

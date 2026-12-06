@@ -1,0 +1,39 @@
+{
+  "schema": "minimol_lipo_assessment_config_v1",
+  "models": [
+    {
+      "run": "artifacts/lipo_pilot_v1/seed11_agent_run/model",
+      "report_sha256": "1e34f0b9858581c126ee99b44ca841f116e4445bcf7523877ffcd3f0556477b0"
+    },
+    {
+      "run": "artifacts/lipo_pilot_v1/seed29_agent_run/model",
+      "report_sha256": "0b2ba4aa68e55dba04d1eecf639e70c47634193a576a1a59fa135c798704fb20"
+    },
+    {
+      "run": "artifacts/lipo_pilot_v1/seed47_agent_run/model",
+      "report_sha256": "acce62396b7f347396a06445f5c2221d706412dc09060367b13237e6119b6276"
+    }
+  ],
+  "controls": {
+    "run": "artifacts/lipo_pilot_v1/controls_agent_run/controls",
+    "report_sha256": "5a0ed3603fe3791f21c6a4e9c5e3186ab28fd828d1b11d99224099344836a3db"
+  },
+  "bundles": {
+    "single": {
+      "run": "artifacts/lipo_pilot_v1/bundle_single_agent_run/bundle",
+      "report_sha256": "72172d533432bf1d4d0fd55964d82e89a4fd1245ee99c203f0700f900a4b06e0"
+    },
+    "ensemble": {
+      "run": "artifacts/lipo_pilot_v1/bundle_ensemble_agent_run/bundle",
+      "report_sha256": "f0dfee98d9a64648696b21957bf28d0ed28baf6b0332820ec90b8d3255018e78"
+    },
+    "ridge": {
+      "run": "artifacts/lipo_pilot_v1/bundle_ridge_agent_run/bundle",
+      "report_sha256": "19d5988f7bf21b25663330047c543f060a4190ff49ff0cd0d49fc7b6f6a28f4b"
+    },
+    "extra_trees": {
+      "run": "artifacts/lipo_pilot_v1/bundle_extra_trees_agent_run/bundle",
+      "report_sha256": "ba6c2fad08e4781154658f568120e158b58d00b1b6b7d61dfefdb96cbccddde0"
+    }
+  }
+}

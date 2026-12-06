@@ -1,0 +1,10 @@
+{
+  "schema": "minimol_admet_rank_export_v1",
+  "kind": "neural",
+  "sources": [
+    {
+      "run": "artifacts/microsome_rank_pilot_v1/seed11_agent_run/model",
+      "report_sha256": "84869b1e4a574ca415c6bd357d159eef13a4257a3b8793f7f4d8dd8f3d18a6a0"
+    }
+  ]
+}

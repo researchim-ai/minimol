@@ -1,0 +1,40 @@
+{
+  "controls": "artifacts/davis_pilot_v1/bind/controls",
+  "neural_controls": [
+    "artifacts/davis_pilot_v1/bind/linear",
+    "artifacts/davis_pilot_v1/bind/ligand_only"
+  ],
+  "protocol": "configs/research/davis_bind_protocol_v1.json",
+  "reports": [
+    {
+      "path": "artifacts/davis_pilot_v1/bind/seed11/report.json",
+      "sha256": "42d3fafff8314fb46f76dc6117dfde4ad27f3e4aecaf4ce2ccb29b27b84bccd6"
+    },
+    {
+      "path": "artifacts/davis_pilot_v1/bind/seed29/report.json",
+      "sha256": "99e282c927c40b9fd5c2d94fd6a392023e8eaf5580dffb5488a28a9bfeeff723"
+    },
+    {
+      "path": "artifacts/davis_pilot_v1/bind/seed47/report.json",
+      "sha256": "8ed90218c1481f2243a2a3a16ff6bc75c680f92fa46324778f81c89582c96a6e"
+    },
+    {
+      "path": "artifacts/davis_pilot_v1/bind/linear/report.json",
+      "sha256": "179cd243e550a6fb4f7d62e066304c93c3f1c64476490f8dcf3286f5b23bd4b3"
+    },
+    {
+      "path": "artifacts/davis_pilot_v1/bind/ligand_only/report.json",
+      "sha256": "f8d00fd0a5b96b320aa0965e1a7c07c7b938acd41866fe949a3a97a596d09f1b"
+    },
+    {
+      "path": "artifacts/davis_pilot_v1/bind/controls/report.json",
+      "sha256": "c3af8469716d7298d95af26f4546361f6d59906b76080216b30c2cad1f09bce8"
+    }
+  ],
+  "runs": [
+    "artifacts/davis_pilot_v1/bind/seed11",
+    "artifacts/davis_pilot_v1/bind/seed29",
+    "artifacts/davis_pilot_v1/bind/seed47"
+  ],
+  "schema": "minimol_davis_assessment_plan_v1"
+}

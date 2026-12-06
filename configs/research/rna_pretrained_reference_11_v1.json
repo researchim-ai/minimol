@@ -1,0 +1,11 @@
+{
+  "batch": 1024,
+  "data": "artifacts/rna_variable_v1/prepare_agent_run/data",
+  "data_report_sha256": "8cc028f16a44588304d5c889feaeaa71251bfb8338cdd7201706ffefc4d59c1c",
+  "epochs": 90,
+  "family": "reference",
+  "schema_version": "minimol_rna_pretrained_experiment_v1",
+  "seed": 11,
+  "source": "artifacts/rna_development_v1/reference30_resume_agent_run/model",
+  "source_report_sha256": "6fe22b240dd7318ca58ffbe9f54886a0d2e9c2d555afb2c8f7a0faf41b24bd86"
+}

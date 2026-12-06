@@ -1,0 +1,12 @@
+{
+  "schema": "minimol_solv_context_regularized_protocol_v1",
+  "code_sha256": "bf9ff36b770958df54801cdb3ca563d7d9b6d0c12af8445ce83078ab4aaa10a6",
+  "base_protocol": "configs/research/solv_context_protocol_v1.json",
+  "base_protocol_sha256": "6ee3d6a8a64c540db4d3bd5aa143e4e7b327be86bb2d126ddec44e9fc753758a",
+  "initial_screen": "artifacts/solv_context_models_v1/screen",
+  "initial_screen_report_sha256": "cfeb0b9c9a0f75e0ddc7c623ab749cd7731636f5d4be17b7b753549992a1fe66",
+  "hypothesis": "curve-balanced sampling + FPdropout.35 +AdamWlr.0003wd.01;2seeds then47 onlyifbothbeat frozenbestcontrol",
+  "budgets": "2fits120s,conditional47fit180s;160epochs20minpat30;initial8fits preserved",
+  "holdout_previously_scored": false,
+  "automatic_publication": false
+}

@@ -1,0 +1,15 @@
+{
+  "source": "Ernst et al. Nature Biotechnology 2016, GSE71279",
+  "publication": "https://doi.org/10.1038/nbt.3678",
+  "url": "https://ernstlab.github.io/SHARPR/Scaleup_counts_sequences.zip",
+  "bytes": 26414463,
+  "sha256": "5dfd1d3750a3d4bdec2b505a25613ae377ceb45de2f3618de37be95bdabff903",
+  "use": "LOCAL_USE",
+  "redistribution": "no",
+  "license_assertion": "Public author supplementary data; GEO data-use policy; no CC-BY license asserted",
+  "DNA_minimum": 20,
+  "RNA_minimum": 0,
+  "pseudocount": 1,
+  "genome": "hg19",
+  "sequence_length": 145
+}

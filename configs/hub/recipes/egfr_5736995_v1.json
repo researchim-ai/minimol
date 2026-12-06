@@ -1,0 +1,39 @@
+{
+  "acquisition": "fetch exact source version, then verify payload SHA; fail if upstream changed",
+  "builder": "minimol.hub.assembly:v1",
+  "identity": "3df321b0103de5bffda821b01aebba8407e3a60f74a2f8e85fa9e53e7280e09f",
+  "include_test": false,
+  "preprocessing": {
+    "assembly_sha256": "bf13da076e575cbac9e27a3cdd7fa9b92697469d5726ab751a434a37244262a0",
+    "standardizer_sha256": "a13e7c47443961942ce9ef635666caa0bc0961c6ee5c13e9aec75912478ef4bd"
+  },
+  "schema": "minimol_recipe_v1",
+  "seed": 11,
+  "source_lock": {
+    "identity": "29ce24ab0da0e0cc8e67e6facca1dee9750d2b5c284a0fce7372845f87395b1b",
+    "payload": "data/raw/hub_v2/chembl_egfr_5736995/snapshot.json",
+    "redistribution": "not granted by this tool; preserve upstream terms",
+    "schema": "minimol_source_lock_v1",
+    "sha256": "0f78d95e519d7efb7af92992aa4bfd6af82968a32c83aaa00ebca73ffedd0009",
+    "source": {
+      "adapter": "chembl",
+      "assay_id": "CHEMBL5736995",
+      "citation": "ChEMBL37 doi:10.6019/CHEMBL.database.37; original document identifiers retained in snapshot",
+      "decision": "LOCAL_USE",
+      "domain": "molecule_target",
+      "endpoint": "IC50",
+      "id": "chembl.egfr_ic50_5736995",
+      "kind": "regression",
+      "license": "CC-BY-SA-3.0",
+      "license_evidence": "https://www.ebi.ac.uk/chembl/",
+      "local_path": null,
+      "metric": "spearman",
+      "notes": "Selected by full metadata scan of18381 activities, highest eligible count975, confidence9/no explicit variant. No model-score selection; one known target and assay. Snapshot and scaffold audit required before quality claims. Assay description permits two ATP/enzyme settings; per-row condition assignment unresolved. Preserve source context, do not claim identical experimental conditions.",
+      "reviewed_on": "2026-11-30",
+      "target_id": "CHEMBL203",
+      "title": "ChEMBL37 EGFR IC50 assay CHEMBL5736995",
+      "url": "https://www.ebi.ac.uk/chembl/",
+      "version": "ChEMBL_37"
+    }
+  }
+}

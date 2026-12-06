@@ -1,0 +1,40 @@
+{
+  "automatic_publication": false,
+  "budget": {
+    "batch": 1024,
+    "epochs": 160,
+    "fit_seconds": 90
+  },
+  "checkpoint_selection": "family-hash20percent calibration inside fold training;never evaluation fold",
+  "control": "ExtraTrees64_depth16_minleaf8_features.25_seed11;identical core fit rows and TRAIN-only normalization",
+  "data": "artifacts/bigsol_context_v2/data",
+  "folds": "artifacts/solv_context_models_v1/folds_agent_run/folds/folds.parquet",
+  "gate": "meanfoldgain>=2%;worstfoldgain>=-2%;pooledMAEstrictlyimproves;pooledcurve/familymacroMAEnoworse;all18fits>=5epochs",
+  "independent_quality_claim": false,
+  "old_holdout_allowed": false,
+  "old_holdout_consumed": true,
+  "outer_validation_allowed": false,
+  "pins": {
+    "artifacts/bigsol_context_v2/data/report.json": "85b099a59d3acd0eb18508956de1fbaa4aaebaaeb67795a5687d5e67d3765d8b",
+    "artifacts/solv_context_models_v1/folds_agent_run/folds/folds.parquet": "556cc781893f8dc5ba59e73be52c634c50ce5da4e3b1e105c18e5cb5962104ec",
+    "artifacts/solv_context_models_v1/folds_agent_run/folds/report.json": "6b9164da9ded0fc5205f7b8c7dcbf71594cc45ab1914ff06ab0b4047ba185091",
+    "src/minimol/research_admet_continuous_checks.py": "b718aaddc8f0f7c951734d40ba0f3ccf5205c6502bbcfcbeea8f05454bcfcbad",
+    "src/minimol/research_bigsol_data.py": "029d0d9d1349b0ebf16c13815d73decd7a76dbb661119c2ba731ac17a5630a44",
+    "src/minimol/research_bigsol_source.py": "4e397460ddf85f6436f7d96e5028234e2f840dc6df783f6915461d64877e9064",
+    "src/minimol/research_lipo.py": "5c4ccf84f16da314dab0bb5804e5fcb96da785165ec5a6d6512a5879d2dbd382",
+    "src/minimol/research_solv_context.py": "bc4429557b11fa871fbd5ca4645d89d4a8b296a62badaae76554e31ee9d30025",
+    "src/minimol/research_solv_context_cv.py": "13910db4df1e1cb0f6bf5a1a86876a12aa0fa8c57657dfe5620da842b0569618"
+  },
+  "primary": "unweighted mean fold MAE of fixed two-seed log-mean vs matched ExtraTrees",
+  "recipes": [
+    "pair_curve",
+    "pair_rows",
+    "concat_curve"
+  ],
+  "sample_budget": "one point per curve vs uniform without replacement;equal samples per epoch",
+  "schema": "minimol_solv_context_cv_protocol_v1",
+  "seeds": [
+    11,
+    29
+  ]
+}

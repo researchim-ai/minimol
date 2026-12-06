@@ -1,0 +1,23 @@
+{
+  "schema": "minimol_panel_followup_protocol_v2",
+  "date": "2026-12-01",
+  "seeds": [11, 29, 47],
+  "seed11": "reuse artifacts/tox21_panel_v1/model, no duplicate training",
+  "new_training": {"epochs": 30, "seconds_per_fit": 120, "device": "cpu", "threads": 2, "same_architecture_and_optimizer_as_v1": true},
+  "calibration": {
+    "data": "calibration partition only, GroupKFold3 by scaffold",
+    "candidates": ["identity", "temperature", "platt"],
+    "temperature_bounds": [0.25, 4.0],
+    "platt": "LogisticRegression C1/liblinear; nonpositive slope falls back to identity",
+    "selection": "per-head minimum OOF Brier; change from identity only if >=1% relative OOF improvement and descriptive paired group-bootstrap CI95 upper<0",
+    "minimum_support": "50 measured labels, 5 of each class, 6 scaffold groups; otherwise identity",
+    "final_refit": "chosen calibrator on full calibration partition",
+    "validation_labels_used_for_calibration_selection": false,
+    "guard_scope": "heuristic guard, no multiple-testing/formal calibration guarantee"
+  },
+  "ensemble": "uniform probability mean of three raw seed networks, followed by its own calibration-only selector; count all3networks and fitted calibration scalars",
+  "evaluation": "all seeds and ensemble, same fixed v1 measured validation pools and six strategies, no winner-based seed/weight selection",
+  "test_access": false,
+  "publication": false,
+  "automatic_retry_or_sweep": false
+}

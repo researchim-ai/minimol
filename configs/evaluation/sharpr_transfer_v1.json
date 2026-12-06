@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "initialization": "artifacts/reg_readout_probe_v1/summary/candidate.pt",
+  "initialization_sha256": "469dbdf1782d2c2d1874272786487bf34b9ea2c7264a078e50b7598be66f5105",
+  "primary_cache": "data/processed/malinois_full_author_v1",
+  "auxiliary_cache": "data/processed/sharpr_v1",
+  "auxiliary_data_sha256": "695bf88cc7c9d1bf48e2132ce2201e03f480c2e81ea316af29528a13ee325c6f",
+  "baseline_mae": 0.4005653133587731,
+  "remaining_at_creation": 2184.8864995559993
+}

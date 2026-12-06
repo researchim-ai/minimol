@@ -1,0 +1,15 @@
+{
+  "bigsol_source": "data/raw/bigsolv22_v1",
+  "outcome_access": false,
+  "pins": {
+    "data/raw/bigsolv22_v1/report.json": "13ece736cef2ed965a72d8a10a3854764f8521807956a21b7a08d7f7fdcb0bb3",
+    "data/raw/mixturesol_v1/report.json": "01689d2c05d830845ba274db0d0aac09150c4a5bb83947c71b505f6d6ba0dc8a",
+    "src/minimol/research_b3db_data.py": "3e37a4c423490c4359e0f1b1328d77397807f5b035e10abab5578442f5359d6f",
+    "src/minimol/research_bigsol_data.py": "029d0d9d1349b0ebf16c13815d73decd7a76dbb661119c2ba731ac17a5630a44",
+    "src/minimol/research_bigsol_source.py": "4e397460ddf85f6436f7d96e5028234e2f840dc6df783f6915461d64877e9064",
+    "src/minimol/research_mixture_audit.py": "851c006269cf74d4f39ae8547f07815a13fdf4e48b0362ae094a0a0665e9003d",
+    "src/minimol/research_mixture_source.py": "db42b0d6447c8368d31899cfb6e92118e200dc88b411ae11b57c8c56713b1da2"
+  },
+  "schema": "minimol_mixture_overlap_config_v1",
+  "source": "data/raw/mixturesol_v1"
+}

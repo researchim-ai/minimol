@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "cache": "data/processed/malinois_full_author_v1",
+  "sources": {
+    "none": {
+      "checkpoint": "artifacts/sharpr_transfer_v1/none/candidate.pt",
+      "sha256": "9d12086b34ca56fdd58268ef947036838fa2b02fd7ac9f61ce29f22975bbd774",
+      "validation_mae": 0.40056531342210333
+    },
+    "sharpr": {
+      "checkpoint": "artifacts/sharpr_transfer_v1/sharpr/candidate.pt",
+      "sha256": "9b4e8d9dcc8ef4c757279bbf3f613d967c13d39033d6a8228ee68336c830b284",
+      "validation_mae": 0.4001867101687592
+    }
+  },
+  "remaining_at_creation": 1260.8494425519998
+}

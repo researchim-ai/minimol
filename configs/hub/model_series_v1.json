@@ -1,0 +1,95 @@
+{
+  "models": [
+    {
+      "family": "regulatory",
+      "id": "minimol-reg-ownpair-3.938m",
+      "manifest": "configs/models/reg_context_pair_benchmarked_v1.json",
+      "manifest_sha256": "cc785e506307d4cc34181e36a139f246f572a50f92ebf65ecba1e6b41a464fad",
+      "notes": "Own inference graph; historical transfer and LOCAL_USE preserved. Not a public release.",
+      "parameters": 3937767,
+      "status": "LOCAL_RESEARCH_WEIGHTS"
+    },
+    {
+      "family": "regulatory",
+      "id": "minimol-reg-standard-3.704m",
+      "manifest": "configs/models/reg_own_standard_v1.json",
+      "manifest_sha256": "73df0c079c4b2805e3f19c772d33f5229e0c419783edcfdecd5df6af6c97a294",
+      "notes": "Own inference graph; historical transfer and LOCAL_USE preserved. Not a public release.",
+      "parameters": 3703733,
+      "status": "LOCAL_RESEARCH_WEIGHTS"
+    },
+    {
+      "family": "regulatory",
+      "id": "minimol-reg-compact-2.054m",
+      "manifest": "configs/models/reg_lowrank_branch_research_v1.json",
+      "manifest_sha256": "6e74dad118d962c1af56d576809eaa9cc7f41a63fb469e49af9bce271403c47c",
+      "notes": "Own inference graph; historical transfer and LOCAL_USE preserved. Not a public release.",
+      "parameters": 2053540,
+      "status": "LOCAL_RESEARCH_WEIGHTS"
+    },
+    {
+      "family": "molecular_property",
+      "id": "minimol-hub-baseline-lipophilicity",
+      "manifest": "artifacts/minimol_hub_v1/lipophilicity/report.json",
+      "manifest_sha256": "b68d90dae5f409b04d75ddb2be0be99b02ae3e5a8fa23c51c90ac39ab3df40e1",
+      "notes": "Fixed train/validation baseline; not a released tiny neural model. Review metrics and group counts.",
+      "parameters": 2060,
+      "status": "DEVELOPMENT_CPU_BASELINE"
+    },
+    {
+      "family": "variant_effect",
+      "id": "minimol-hub-baseline-satmut",
+      "manifest": "artifacts/minimol_hub_v1/satmut/report.json",
+      "manifest_sha256": "394308a57dab9d2f9ca748680e0437801ed31446f536919b434f6183b28bf402",
+      "notes": "Fixed train/validation baseline; not a released tiny neural model. Review metrics and group counts.",
+      "parameters": 2060,
+      "status": "DEVELOPMENT_CPU_BASELINE"
+    },
+    {
+      "family": "single_target_activity",
+      "id": "minimol-hub-baseline-chembl_egfr_ic50",
+      "manifest": "artifacts/minimol_hub_v1/chembl_egfr_ic50/report.json",
+      "manifest_sha256": "19db0e624255400f9aff58a8c0644c623821eab9094b0446de2ff9c538ffbc4c",
+      "notes": "Fixed train/validation baseline; not a released tiny neural model. Review metrics and group counts.",
+      "parameters": 2060,
+      "status": "DEVELOPMENT_CPU_BASELINE"
+    },
+    {
+      "family": "molecular_property",
+      "id": "minimol-mol-small",
+      "manifest": null,
+      "manifest_sha256": null,
+      "notes": "No trained release claimed by this catalog entry.",
+      "parameters": null,
+      "status": "PLANNED"
+    },
+    {
+      "family": "molecule_target",
+      "id": "minimol-bind-multitarget",
+      "manifest": null,
+      "manifest_sha256": null,
+      "notes": "No trained release claimed by this catalog entry.",
+      "parameters": null,
+      "status": "PLANNED"
+    },
+    {
+      "family": "rna",
+      "id": "minimol-rna",
+      "manifest": null,
+      "manifest_sha256": null,
+      "notes": "No trained release claimed by this catalog entry.",
+      "parameters": null,
+      "status": "PLANNED"
+    },
+    {
+      "family": "protein",
+      "id": "minimol-protein",
+      "manifest": null,
+      "manifest_sha256": null,
+      "notes": "No trained release claimed by this catalog entry.",
+      "parameters": null,
+      "status": "PLANNED"
+    }
+  ],
+  "schema": "minimol_model_series_v1"
+}

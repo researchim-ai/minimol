@@ -1,0 +1,50 @@
+# Фиксированныйансамбль противисходногоMalinois
+
+Пользовательпрямопопросилпроверить, побеждаетлиансамбльисходныйMalinois«вовсём».
+Это отдельныйbenchmark поегоуказанию, не условныйtestgateпредыдущихpilotов.
+ИхNO_GO/guardsнепереписываются. Ранееиспользованныйpublictestнеявляетсяновым
+независимымreleaseholdout. Запрос не даётразрешениявыбиратьweightsпоtest.
+
+Доtestзафиксированыsources:
+ConstructRegRCcandidatea3c8de23e8791084fdd1f06b5a7b05e27a1afbc6af64fabb4873b649368beeaa;
+ExpandedResidualsummary469dbdf1782d2c2d1874272786487bf34b9ea2c7264a078e50b7598be66f5105.
+Не новыйdistilledcandidate; проверяетсятотжесамыйансамбль, которыйдал0.37486val.
+Weight0.5/0.5безоптимизации,3703733parameters,3forwardviews.
+PublishedMalinois4107183params/2RCviews, пинованныерелизныевеса+проверенный
+actual-length600bpconstructadapter. Нетновогообученияиdownloadавторскихвесов.
+
+Сначалаповторнаяvalidationinferenceобоихmodel иавторскогобейзлайна, затем
+все62582QCtestrowschr7/13. y/mask/sequencehashиlocusgroupsсовпадаютсфrozenreference,
+точныепересечениясtrain/valзапрещены. НоваяпредсказаннаяtestматрицаMalinois
+сверяетсяссохранённой; meanpredictiondelta<=.001. Метрическиенесовпадения
+из-заGPUkernelrounding фиксируются, никакихadjustment поtest нет.
+
+ОсновнаяметрикаrawmacroMAE; RMSE,Pearson,Spearman по3клеткам иmacro;
+weak/maxy<.5, moderate[.5,2),strong>=2; cellargmaxchoiceaccuracyбезties
+иrawmeasuredregret. Интервалыdifference поlocusbootstrap2000, не поотдельным
+строкамсвязанноголокуса. Этоописательныеintervalsбезпоправкинаисториюразработки.
+
+Дополнительно12threshold-events .25/.75/1.25/1.75log2FC по3клеткам:
+Brier,NLL,ECE,endpointAUROC/AUPRC. Уобоиходинаковыйпостпроцесс:
+sigma=std(validationmu−y)≥.05поcell, одинtemperaturegridexp[-3,3]/121значение
+минимизируетvalidationBrier. Ничегонеfitнаtest. Посколькуvalidationранее
+использоваласьдляcheckpointselectionикалибровки, еёprobabilityметрики
+неявляютсянезависимойcalibrationоценкой. Вероятностнаяобёртканеподменяет
+изначальнуюregressionметрикуипубликуетсякакsecondarypipeline.
+
+GPUtiming: FP32/128residentbatch, включаетconstruct+всеmodelviews,
+3warmup/12repetitions,sync; CPUtimingbatch1/2threads. Первыеtraininputs,
+неtest длявыборабыстрогоbatch. Показатьmedian,p10,p90,examples/s иincremental
+CUDAallocatedactivationpeak, исключаядругиерезидентныевеса. Общийruntime
+иloading/encodingсюданевходят, memoryнеявляетсяall-processRSS.
+Числопараметроввключаетобаencoder иlegacyunusedscalehead, не скрыватьего.
+
+Исходы: победапоmacroMAEнеозначаетпобедувкаждойстрате/корреляции/скорости.
+Reportсодержитwinsпоцелям, не сводитразнонаправленныеметрикиводин«100%».
+НезаявлятьSOTA/универсальнуюбиологическуюполезностьпорезультатуодногоbenchmark.
+Историческийсоставtrainавторскихвесовполностьюнеизвестен; нашExpandedтакже
+унаследовалBassetprior. Нужнанезависимаяпанельпередrelease.
+
+Runtimecap600sGPU0only, изостаткаoriginalallocation; fixedweightsнеизменяемы.
+Предшествующийдиагностическийprobe8.0181sсписан. Всеinputs/planhashes
+замороженыдоtest. Послеоценкиникакихавтоматическихtraining/sweep.

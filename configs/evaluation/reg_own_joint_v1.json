@@ -1,0 +1,23 @@
+{
+  "source_manifest": "configs/models/reg_ensemble_research_v1.json",
+  "source_validation": "artifacts/reg_dual_full_v1/validation_own.npz",
+  "cache": "data/processed/malinois_full_author_v1",
+  "width": 32,
+  "hidden": 64,
+  "epochs": 2,
+  "encoder_lr": 0.000003,
+  "readout_lr": 0.00001,
+  "fusion_lr": 0.0001,
+  "seed": 11,
+  "precision": "bf16",
+  "save_steps": 100,
+  "batch_candidates": [128, 256, 384, 512],
+  "memory_cap_gib": 22,
+  "stage_cap_seconds": 1800,
+  "parameter_cap": 4107183,
+  "mae_gain": 0.0025,
+  "rmse_gain": 0.005,
+  "guard_regression": 0.005,
+  "test_access": false,
+  "authorization": "User wants strong own models. One jointly trained own-encoder model on measured full-train labels, no published component/targets, no failed-fusion initialization or test tuning."
+}

@@ -1,0 +1,17 @@
+# Starter Decision adapter. Revision stays empty until the Hub commit is pinned.
+# The runner refuses a Hub model without a 40-character SHA.
+model: Qwen/Qwen3-0.6B
+revision: null
+rank: 16
+alpha: 32
+dropout: 0.05
+max_length: 2048
+batch_size: 1
+accumulation: 16
+lr: 0.0001
+warmup_ratio: 0.05
+epochs: 3
+seed: 11
+max_steps: -1
+qlora: false
+rslora: false

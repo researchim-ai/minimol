@@ -1,0 +1,27 @@
+{
+  "automatic_publication": false,
+  "automatic_training": false,
+  "endpoints": [
+    "cyp2c9_substrate_carbonmangels",
+    "cyp2c9_veith",
+    "cyp2d6_substrate_carbonmangels",
+    "cyp2d6_veith",
+    "cyp3a4_substrate_carbonmangels",
+    "cyp3a4_veith"
+  ],
+  "pins": {
+    "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2c9_substrate_carbonmangels/report.json": "2a17512f31be904f3862350eb79d03076692cb9e2275c61f6b98e11e39bb0f65",
+    "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2c9_veith/report.json": "f939a582e55cda6a5c70f76144ed94e6886b9e896400e8853aab3b49453e155a",
+    "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2d6_substrate_carbonmangels/report.json": "a732a06fa06a3d24c4837664925573b2809f8e5897b54aaec8f8dbaa8a41e282",
+    "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2d6_veith/report.json": "1c2528828a9482dce62565bbf7490934b1c5e54cae4dda9426c34749a48554f2",
+    "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp3a4_substrate_carbonmangels/report.json": "1428cfab69b24f03e4f4a9e9c7696a5b9369c15ad912324eb0f73737c44e61bc",
+    "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp3a4_veith/report.json": "7a9f793f5886324427053cee4a2d7fb8c45f3061059aa1ffee82b5257784555a",
+    "configs/rights/tdc_admet_v1.json": "963a82a65dc0e7549c4dcbea17b3438c4aeb893390d5578b5cc51d7bef0a2ee7",
+    "src/minimol/cyp_inference.py": "771a2c854cf4590ff0f3f8e49afb18e089fefabe822332ef0cfd36a6e39c1f5a",
+    "src/minimol/research_admet_canonical.py": "b8a4588e2a68d47bdd7a2f3df58f74cb73dbab0868f5de4454081645ec130071",
+    "src/minimol/research_cyp_data.py": "1a5780357c26f0fd4a4722025e4d808298daf8a8ca89d53af3b5821663632c15"
+  },
+  "schema": "minimol_cyp_data_protocol_v1",
+  "source": "artifacts/admet_canonical_v1/prepare_agent_run/data",
+  "test_targets_allowed": false
+}

@@ -1,0 +1,75 @@
+# Дальнейшаяработа: качество, сжатие, скорость ивоспроизводимость
+
+27Nov2026. Пользовательпроситразвитьдостигнутыйрезультат. Fixedensemble50/50
+выигрываетуpublishedMalinoisпоMAEнаизвестномpublictest, ноуступаетпоRMSE,
+частигрупп иruntime;3703733paramsне2xsmaller. Результатнепереписывается,
+источниксравненияdocs/Own_Ensemble_Benchmark_Result.md. Нижеочередьразработки,
+а нетверждениеобужеисполненныхбудущихпунктах.
+
+## 1. Исправитьконкретноеограничениедистилляции
+
+Pretestдиагноз artifacts/reg_distill_fit_diagnosis_v1/report.json:
+trainprobeMSEкteacher .0122578→.0114866, validationMSE .0327940→.0330213.
+Следованиеансамблю почти неизменилось; увеличениечислаэпох само по себе
+неустраняетпричину. Старыйobjective |mu−y|+.5Huber_beta.25(mu−teacher):
+градиентteacherслагаемого<=.5,hardMAEградиент±1. Дляотдельногонеограниченного
+прогнозаминимум остаётсяy. Общаянейросетьсвязываетпримеры, поэтомустарыйKD
+можетизменитьпуть/обобщение — нельзясчитатьегодословноравнымчистомуMAE.
+Но сильноеteacherimitationэтотobjectiveнемотивирует. Этоограничениенашего
+рецепта, а недоказаннаяневозможностьсжатьансамбль.
+
+Новыйзафиксированныйobjective: MSE(mu,teacher)+.1SmoothL1_beta.5(mu,y).
+Уpointwiseоптимума |mu−teacher|<=.05; реальныеметкисохраняютсякакмалыйrobustanchor.
+Тестдемонстрируетпротивоположныеградиентыстарой/новойпотери приy0,t1,mu.5,
+новыйpointwiseoptimum~.95, старый0. Никакогоновогодатасета,выдуманныхtruth,
+измененияансамблевыхвесовилиMalinois-supervision. Teachertraincacheпереиспользуется.
+
+Одинstagecap1200sGPU0only,3full627661trainpasses,BF16/512,lr1e-4cosine,
+тотжестартовыйRCcheckpoint/seed11/loader. Контрольнеперетренируется: предыдущий
+supervisedarmимелточнотежеinit/seed/LR/epochs/batch/updatecount; сравнение
+историческое, не новыйconcurrentrandomizedtrial. FrozenbestweakKDтакжеучаствует
+какпорогпродолжения. Нетподбораlambda/grid. BestпоrawvalidationMAEвключаетparent.
+Новыйreportпоказываетtrainprobe/valteacherMSEкаждуюэпоху, ссохранениемRNGвокруг
+дополнительныхdiagnosticforward, чтобыонинеменялиstochastictrainingsequence.
+Приплохомteacherfit — искатьoptimization/architecture; приtrainfitбезvalfit —
+обобщение/teachercoverage, а не слепоповторятьчислоэпох.
+
+Лаунчерscripts/run_construct_teacher_regression.py, trainerconstruct_teacher_finish.py,
+rootartifacts/reg_construct_teacher_regression_v1. Никакихновыхчасов: остаток
+предшествующеголимитанаследуется. Ниодногоавтоматическоговторогозапуска.
+PROMISINGтолькопри>=.25%gainотобоихpreviouscontrols,negativepairedlocusCI,
+non-regressioncell/stratumguards; отдельноfullMalinoisvalidationgate.
+Testнепереоткрываетсяинеподбираетпараметры; ужеувиденныйensembletestнестановится
+«независимым»длябудущихмоделей. Выборметодаобоснованpretestдиагнозомloss.
+
+## 2. Ансамблькаквоспроизводимыйисследовательскийинструмент
+
+Сохранитьточные2checkpointSHA+0.5/0.5+input/preprocessing/unitsвmanifest,
+датьлокальныйbatchinferenceCLI иresearchmodelcard. Никакойпубликацииданных/весов.
+Реальныеinferenceinputsбезфиктивныхизмеренныхlabels,1–200bpDNA, строгиемаски,
+нетусечения; paddedbatch/singleпрогнозыдолжнысовпадатьсчисленнымдопуском.
+Беззаявокcalibratedsuccessprobability/off-targetselectivityпоrawactivity.
+
+## 3. Скорость: измерятьнаодинаковыхусловиях
+
+ПрежнийFP32benchmark:GPUансамбль~5.9xмедленнееMalinois,CPU~3.1x. Числопараметров
+не заменяетruntime. СледующаяоптимизацияпослеосвобожденияGPU0: profilerпо2составным
+частям/construct/RC/collate, затемодинзаранеезаписанныйscreenFP32/BF16 дляОБОИХ
+моделей иbatch1/128/512. ПопробоватьjointRCbatching иfoldConvBN/compileпосле
+проверкиvalidationpredictionparity; не выдаватьteacherBF16vsMalFP32заускорение.
+Зафиксироватьwarmup,hardware,numthreads,всеviews/encoding/transfer отдельно.
+НеудачныйruntimeвариантнеперезаписываетMAEcheckpoint и не запускаетHPO.
+
+## 4. Качество иданныепослеcompressionpilot
+
+Есликомпактнаямодельвоспроизводитteacher, ноошибкаmoderateостаётся — усиливать
+самteacher/данныепоотдельномупротоколу, а не скрыватьпровалсредним. Архитектурное
+перераспределениеёмкостиисточниковпроверяетсяраздельно, безодновременнойсмены
+длины/целей/сэмплинга. НовыеSahu/SuRE/PARMподключатьчерезsource-specifictargets,
+послеterms,overlap,assembly иcontextaudits; не объединятьсырыеactivityscales.
+
+Передreleaseнужнанезависимаяmatched-contextпанельсзаранеепровереннымnovelty:
+study/parent/DNA/RC/nearoverlap. Внешнийassaytransfer — отдельнаязадача, не
+заменяетsame-assaytest. Отчётыдолжныпоказывать3cell,weak/moderate/strong,
+MAE/RMSE/rank,utility,calibration иruntime. НезаявлятьуниверсальныйSOTA.
+RetroRank/ADMETпродолжаютсякакдругиетрекитольковсвоихочередях; GPU1неиспользовать.

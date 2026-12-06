@@ -1,0 +1,16 @@
+{
+  "models": {
+    "masked_gated": {
+      "11": "artifacts/rna_masked_v1/masked_gated_11_agent_run/model",
+      "29": "artifacts/rna_masked_v1/masked_gated_29_agent_run/model",
+      "47": "artifacts/rna_masked_v1/masked_gated_47_agent_run/model"
+    },
+    "masked_optimus": {
+      "11": "artifacts/rna_masked_v1/masked_optimus_11_agent_run/model",
+      "29": "artifacts/rna_masked_v1/masked_optimus_29_agent_run/model",
+      "47": "artifacts/rna_masked_v1/masked_optimus_47_agent_run/model"
+    }
+  },
+  "protocol": "configs/research/rna_masked_protocol_v1.json",
+  "schema": "minimol_rna_masked_collection_v1"
+}

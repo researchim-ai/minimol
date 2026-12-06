@@ -1,0 +1,69 @@
+{
+  "convergence_protocol": {
+    "path": "configs/research/rna_convergence_protocol_v1.json",
+    "sha256": "02f75e019d1251170351cb63141e7f662ebb3b329293dcaf13b93c7741d54654"
+  },
+  "grouped_protocol": {
+    "path": "configs/research/rna_grouped_protocol_v1.json",
+    "sha256": "8cec99e740ab2956c5d7fc776d827554120cba00665326480dc7558fd104e9a3"
+  },
+  "models": {
+    "fixed16": {
+      "11": {
+        "path": "artifacts/rna_convergence_v1/fixed16_11_agent_run/model",
+        "sha256": "8efdf4bcda2c8f42576ef1b06ce621f3cee4f801e2cd566ec7f155c90d9e22ed"
+      },
+      "29": {
+        "path": "artifacts/rna_convergence_v1/fixed16_29_agent_run/model",
+        "sha256": "e852edb719aab4f85b35806f7bbc8cd73fdfdbc7b6e3219d6211f8d5ddb91227"
+      },
+      "47": {
+        "path": "artifacts/rna_convergence_v1/fixed16_47_agent_run/model",
+        "sha256": "877cdced335a0ec9a308cda03070eb78f343fcf91df6ad0fe57373c31253c62c"
+      }
+    },
+    "grouped16": {
+      "11": {
+        "path": "artifacts/rna_grouped_v1/grouped16_11_agent_run/model",
+        "sha256": "c10a8bbb5d8067239ef1a3272e0fd0f6303a805161ca822dcb43526bb6bfbdf1"
+      },
+      "29": {
+        "path": "artifacts/rna_grouped_v1/grouped16_29_agent_run/model",
+        "sha256": "b727da42e728e982ab8eed7736cb91ecdf676ff4fb6127d0c081e83e95154a1b"
+      },
+      "47": {
+        "path": "artifacts/rna_grouped_v1/grouped16_47_agent_run/model",
+        "sha256": "2a00bb4442f26a9c33f71c91062f239a837ecef3a5a32de0e9be32a3614e53b1"
+      }
+    },
+    "projected16": {
+      "11": {
+        "path": "artifacts/rna_convergence_v1/projected16_11_agent_run/model",
+        "sha256": "2b90d93ba8982d3fa60251de3a85057ad1d14745d9618335c55af2db1db95cb3"
+      },
+      "29": {
+        "path": "artifacts/rna_convergence_v1/projected16_29_agent_run/model",
+        "sha256": "f28912b09c5a8c57deaa3e3edf67c6a9afa2f84616d7a41b11aae2240d9bcf28"
+      },
+      "47": {
+        "path": "artifacts/rna_convergence_v1/projected16_47_agent_run/model",
+        "sha256": "6a262dcf3b0bc4a1fc39545bf8c1f8730b35aec77e3af2cd7d9900c2ed436615"
+      }
+    },
+    "reference": {
+      "11": {
+        "path": "artifacts/rna_convergence_v1/reference_11_agent_run/model",
+        "sha256": "b92c286edd727425a4936da0ae075679c4bfdbcb1b35b33bb7e832aeca8e54e9"
+      },
+      "29": {
+        "path": "artifacts/rna_convergence_v1/reference_29_agent_run/model",
+        "sha256": "5869e218a06fa18e660b3153e0fa3e0bd0cf8ea9855f838b34bf3d7e5f78c7cb"
+      },
+      "47": {
+        "path": "artifacts/rna_convergence_v1/reference_47_resume2_agent_run/model",
+        "sha256": "972bb16cb99de3ee9a4b5beb54a1b779c24e0a3c3dd3524ed6ebf71478a6b8ba"
+      }
+    }
+  },
+  "schema": "minimol_rna_quality_collection_v1"
+}

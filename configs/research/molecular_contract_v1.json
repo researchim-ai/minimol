@@ -1,0 +1,6 @@
+{
+  "schema_version": "minimol_research_request_v1",
+  "operation": "data.contract",
+  "parameters": {"assembly": "data/processed/minimol_hub_v2/egfr_5736995"},
+  "wall_seconds": 30
+}

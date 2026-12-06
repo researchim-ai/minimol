@@ -1,0 +1,15 @@
+{
+  "minimum_reads": 100,
+  "outcome_access": false,
+  "pins": {
+    "data/raw/rna_castillo2024_v1/report.json": "f4578aade901e4cd455b2caf373f3ba11847fe6408d78429e4e6f7fe049d1681",
+    "src/minimol/research_rna_castillo_inputs.py": "b286702f03efd9a7759f7f73e9171dd68fb733182ce520c7f655e42270992b2a",
+    "src/minimol/research_rna_castillo_source.py": "4781cdd3eb4283260724a9a49293bc7e28e9c38b54388d887eee19bc05e83dce",
+    "src/minimol/research_rna_designed.py": "b344746d4dfc2586d743059275acd64511c91fd87afdd5f0fcf8c2ca495cc004",
+    "src/minimol/research_rna_variable.py": "bd99577b6440d1054aa23c3af82e2397e65f0e465b63839edecfa0e0032a3a95"
+  },
+  "prior_variable": "data/raw/rna_variable_v1/GSM4084997_varying_length_25to100.csv.gz",
+  "prior_variable_sha256": "067dafb970278953cad66c5e5caa0cd97e235cef04f5aff36b2d32bfffa1e36c",
+  "schema": "minimol_rna_castillo_inputs_protocol_v1",
+  "source": "data/raw/rna_castillo2024_v1"
+}

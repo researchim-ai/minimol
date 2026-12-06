@@ -1,0 +1,37 @@
+{
+  "source": "kircher2019_satmut",
+  "revision": "5c82406a372370e709813b6ccc66d5ac6a232d5e",
+  "publication": "https://doi.org/10.1038/s41467-019-11526-w",
+  "license_evidence": [
+    "https://kircherlab.bihealth.org/satMutMPRA/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6687891/"
+  ],
+  "decision": "LOCAL_USE",
+  "max_bytes": 3000000,
+  "files": [
+    {
+      "path": "elements.tsv.gz",
+      "kind": "measured_variant_table",
+      "url": "https://raw.githubusercontent.com/kircherlab/MPRA_SaturationMutagenesis/5c82406a372370e709813b6ccc66d5ac6a232d5e/data/elements.tsv.gz",
+      "size": 2677485,
+      "git_blob_sha1": "2074411440ba43fe50d255b940307d4967925c5e",
+      "license": "Kircher2019 published portal data-use terms; attribution"
+    },
+    {
+      "path": "enhancers.tsv",
+      "kind": "element_catalog",
+      "url": "https://raw.githubusercontent.com/kircherlab/MPRA_SaturationMutagenesis/5c82406a372370e709813b6ccc66d5ac6a232d5e/data/enhancers.tsv",
+      "size": 110,
+      "git_blob_sha1": "86e35831b8f1f22f121a4ad03ab8d59247aad80d",
+      "license": "Kircher2019 published portal data-use terms; attribution"
+    },
+    {
+      "path": "promoters.tsv",
+      "kind": "element_catalog",
+      "url": "https://raw.githubusercontent.com/kircherlab/MPRA_SaturationMutagenesis/5c82406a372370e709813b6ccc66d5ac6a232d5e/data/promoters.tsv",
+      "size": 101,
+      "git_blob_sha1": "72c7dbf08d1cd887c7cb4b017feca31d6fa38900",
+      "license": "Kircher2019 published portal data-use terms; attribution"
+    }
+  ]
+}

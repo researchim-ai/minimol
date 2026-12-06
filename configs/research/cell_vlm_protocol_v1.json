@@ -1,0 +1,24 @@
+{
+  "batch": 256,
+  "data": "artifacts/cell_vlm_v1/data_v2",
+  "data_report_sha256": "817907a2f536fd37c69a439557741a3c5e3f1f469eb7bb77ce91d415a9f3b9c3",
+  "ensemble": "fixed mean probabilities",
+  "epochs": 30,
+  "lr": 0.001,
+  "min_epochs": 15,
+  "patience": 8,
+  "schema": "minimol_cell_vlm_protocol_v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "selection": "validation_nll",
+  "validation_gate": "all image_text seeds accuracy above TRAIN majority",
+  "weight_decay": 0.001,
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ]
+}

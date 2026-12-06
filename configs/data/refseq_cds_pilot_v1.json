@@ -1,0 +1,46 @@
+{
+  "schema": "minimol_refseq_cds_sources_v1",
+  "rights": "LOCAL_USE",
+  "sources": [
+    {
+      "id": "bsub168",
+      "assembly": "GCF_000009045.1",
+      "manifest_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/009/045/GCF_000009045.1_ASM904v1/md5checksums.txt",
+      "manifest_sha256": "42b6ae208e865fdd53f64e7485d258f2960e37a3f1eafa2da7d7d19075e8f829",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/009/045/GCF_000009045.1_ASM904v1/GCF_000009045.1_ASM904v1_genomic.fna.gz",
+          "filename": "GCF_000009045.1_ASM904v1_genomic.fna.gz",
+          "md5": "87378255941a61ec4b4384af8ba28ff5",
+          "max_bytes": 3000000
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/009/045/GCF_000009045.1_ASM904v1/GCF_000009045.1_ASM904v1_genomic.gff.gz",
+          "filename": "GCF_000009045.1_ASM904v1_genomic.gff.gz",
+          "md5": "fac0e3479a5522113eaaa55ec7740ae8",
+          "max_bytes": 3000000
+        }
+      ]
+    },
+    {
+      "id": "blichen_dsm13",
+      "assembly": "GCF_000011645.1",
+      "manifest_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/645/GCF_000011645.1_ASM1164v1/md5checksums.txt",
+      "manifest_sha256": "9e81c9b7450f44457862082cde802b50c29bba6706d9e4735fc6de65ab29dfc8",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/645/GCF_000011645.1_ASM1164v1/GCF_000011645.1_ASM1164v1_genomic.fna.gz",
+          "filename": "GCF_000011645.1_ASM1164v1_genomic.fna.gz",
+          "md5": "e3472646c28be35d1e57efa28d2b9d82",
+          "max_bytes": 3000000
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/645/GCF_000011645.1_ASM1164v1/GCF_000011645.1_ASM1164v1_genomic.gff.gz",
+          "filename": "GCF_000011645.1_ASM1164v1_genomic.gff.gz",
+          "md5": "1081737f50130e743ac5ea459f6a2854",
+          "max_bytes": 3000000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "jobs": [
+    {
+      "id": "verify-data",
+      "request": {
+        "operation": "data.verify",
+        "parameters": {
+          "assembly": "data/processed/minimol_hub_v1/lipophilicity"
+        },
+        "wall_seconds": 30
+      }
+    },
+    {
+      "depends_on": [
+        "verify-data"
+      ],
+      "id": "profile",
+      "request": {
+        "operation": "data.profile",
+        "parameters": {
+          "assembly": "data/processed/minimol_hub_v1/lipophilicity"
+        },
+        "wall_seconds": 30
+      }
+    },
+    {
+      "depends_on": [
+        "profile"
+      ],
+      "id": "fit",
+      "request": {
+        "operation": "ml.baseline",
+        "parameters": {
+          "assembly": "data/processed/minimol_hub_v1/lipophilicity"
+        },
+        "wall_seconds": 60
+      }
+    },
+    {
+      "bindings": {
+        "run": "fit"
+      },
+      "depends_on": [
+        "fit"
+      ],
+      "id": "predict",
+      "request": {
+        "operation": "model.predict",
+        "parameters": {
+          "input": "artifacts/research_sessions_v1/lipophilicity_inputs.jsonl"
+        },
+        "wall_seconds": 30
+      }
+    }
+  ],
+  "max_attempts_per_job": 2,
+  "schema_version": "minimol_research_session_v1",
+  "title": "Real measured lipophilicity data -> fixed CPU baseline -> inference;workflow acceptance,not scientific improvement",
+  "wall_budget_seconds": 240
+}

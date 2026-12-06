@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "artifacts/rna_castillo_train_v1/gated37k_seed11_chunk0/model/report.json": "8fdff222e4b283928191749ff6be15126ca1d3f761b1a4b78dbc0f6baca3cc2f",
+    "artifacts/rna_castillo_train_v1/gated37k_seed29_chunk0/model/report.json": "e8f57f8986412fc21a80e4387ef22e3cd5d798b53dcef23f30353382923dbc3e",
+    "artifacts/rna_castillo_train_v1/gated37k_seed47_chunk0/model/report.json": "1190457605427ef191d8a0a98dd7416977e7672a58649334da43f19d07c25f62",
+    "artifacts/rna_castillo_train_v1/reference475k_seed11_chunk0/model/report.json": "8fefe2c079a7ec5fcd1de9930788df855eb6c36e904da016f76db6867cb7627b",
+    "artifacts/rna_castillo_train_v1/reference475k_seed29_chunk0/model/report.json": "d8b884f0ad11b34d161e1662431be6f580caaa5e49c1b90bcf94494fa25f565d",
+    "artifacts/rna_castillo_train_v1/reference475k_seed47_chunk0/model/report.json": "6a8d9220c181da9112264fc5a7f02444c09878ac043022f3f89d4d73b6e4c8e8",
+    "configs/research/rna_castillo_fresh_training_v1.json": "066b5f6ed01d94866e1c9c089f853b45a3acaa4e1f767e3ed2f9afd9321dfeba",
+    "src/minimol/research_rna_castillo_train_verify.py": "4c4a22819c78b6a7f3b74720aa2ccbc66019bfccbe3fc5500d2ebd4d2ce238f9"
+  },
+  "protocol": "configs/research/rna_castillo_fresh_training_v1.json",
+  "runs": [
+    "artifacts/rna_castillo_train_v1/gated37k_seed11_chunk0/model",
+    "artifacts/rna_castillo_train_v1/gated37k_seed29_chunk0/model",
+    "artifacts/rna_castillo_train_v1/gated37k_seed47_chunk0/model",
+    "artifacts/rna_castillo_train_v1/reference475k_seed11_chunk0/model",
+    "artifacts/rna_castillo_train_v1/reference475k_seed29_chunk0/model",
+    "artifacts/rna_castillo_train_v1/reference475k_seed47_chunk0/model"
+  ],
+  "schema": "minimol_rna_castillo_fresh_verification_v1"
+}

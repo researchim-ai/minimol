@@ -1,0 +1,8 @@
+{
+  "schema": "minimol_solv_context_folds_config_v1",
+  "data": "artifacts/bigsol_context_v2/data",
+  "data_report_sha256": "85b099a59d3acd0eb18508956de1fbaa4aaebaaeb67795a5687d5e67d3765d8b",
+  "code_sha256": "0f57c41040588ae13e3584c192197fe874ff677694315f666968561a1ac75ef3",
+  "folds": 3,
+  "outcome_access": false
+}

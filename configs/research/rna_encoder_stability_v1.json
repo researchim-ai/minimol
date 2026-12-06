@@ -1,0 +1,8 @@
+{
+  "schema_version": "minimol_research_request_v1",
+  "operation": "rna.series.run",
+  "parameters": {
+    "protocol": "configs/research/rna_encoder_stability_protocol_v1.json"
+  },
+  "wall_seconds": 240
+}

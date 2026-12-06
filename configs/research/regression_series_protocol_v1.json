@@ -1,0 +1,20 @@
+{
+  "schema": "minimol_regression_series_protocol_v1",
+  "date": "2026-12-02",
+  "tasks": ["solubility_aqsoldb", "lipophilicity_astrazeneca", "sample2019_rna_mrl"],
+  "training_data": "full curated per-task train, no row subsampling; original development validation",
+  "molecule_features": "Morgan radius2/1024 +8 computed RDKit descriptors normalized on train only",
+  "rna_features": "directional50nt positional onehot +3mer/4mer,520fixedfeatures",
+  "model": "input-128-64-1,LayerNorm/SiLU/dropout0.1,fresh weights",
+  "loss": "SmoothL1 beta1 on train-standardized targets",
+  "optimizer": "AdamW lr0.001,weight_decay0.01,batch256,clip1",
+  "seed": 11,
+  "cpu_threads": 2,
+  "molecule_budget": {"max_epochs": 60, "training_seconds": 45},
+  "rna_budget": {"max_epochs": 10, "training_seconds": 45},
+  "checkpoint": "minimum validation MAE,then RMSE;patience8after10epochs;discard partial epoch",
+  "controls": ["Ridge alpha1 with identical features and rows", "train median"],
+  "scope": "development pilot,not independent test;no sweep/no automatic promotion;practical usefulness,not mandatory SOTA",
+  "gpu": false,
+  "publication": false
+}

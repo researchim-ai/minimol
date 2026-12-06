@@ -1,0 +1,24 @@
+{
+  "automatic_publication": false,
+  "data": "artifacts/mixture_data_v1/data",
+  "pins": {
+    "LICENSES/MixtureSolDB_Source_Review_v1.md": "4e3bebbda3bebd7ed7580c845332d0724397edd8b377e3efda05f446b87bbef2",
+    "artifacts/mixture_baseline_v1/controls/report.json": "520835afa43ab0c45c48101c4551e629197694bf86b96b4ea9be32cb1c25206a",
+    "artifacts/mixture_data_v1/data/report.json": "871a182c575e914e3bfa0b7b249a9e73c8e7ac7cb18e83eb9d9a48afb27f1673",
+    "artifacts/mixture_neural_v1/agent_run/screen/report.json": "a002ee48e57f71a4695968a8706781f3495cf3661cbed5af45f0f8b5e71179b2",
+    "src/minimol/mixture_inference.py": "e34a171b7a4f0ac30cc04783e25887ec09914ae7726983454bf62f6fb7f43ecf",
+    "src/minimol/research_admet_continuous_checks.py": "b718aaddc8f0f7c951734d40ba0f3ccf5205c6502bbcfcbeea8f05454bcfcbad",
+    "src/minimol/research_b3db_data.py": "3e37a4c423490c4359e0f1b1328d77397807f5b035e10abab5578442f5359d6f",
+    "src/minimol/research_bigsol_data.py": "029d0d9d1349b0ebf16c13815d73decd7a76dbb661119c2ba731ac17a5630a44",
+    "src/minimol/research_bigsol_source.py": "4e397460ddf85f6436f7d96e5028234e2f840dc6df783f6915461d64877e9064",
+    "src/minimol/research_lipo.py": "5c4ccf84f16da314dab0bb5804e5fcb96da785165ec5a6d6512a5879d2dbd382",
+    "src/minimol/research_mixture_audit.py": "851c006269cf74d4f39ae8547f07815a13fdf4e48b0362ae094a0a0665e9003d",
+    "src/minimol/research_mixture_baseline.py": "6bdd2ce058cff60258faa4d0e4989dd3379e547dd5e8a9f74fdc028d3247a1b2",
+    "src/minimol/research_mixture_data.py": "27f44cd0ec7a2e890d618cf385c0f181650c9aab2ec3cf11b9bae7fe1ab07cd7",
+    "src/minimol/research_mixture_neural.py": "024a6ea47320af3f73b0a90549df5393bab8b2de66b1b4bbe6b6e9065e5e04aa",
+    "src/minimol/research_solv_context.py": "bc4429557b11fa871fbd5ca4645d89d4a8b296a62badaae76554e31ee9d30025",
+    "src/minimol/runtime.py": "2b03fb16841e214f7dbff88d7e5d08231b5f729e938e15c07661ac0ef430f80d"
+  },
+  "schema": "minimol_mixture_bundle_config_v1",
+  "screen": "artifacts/mixture_neural_v1/agent_run/screen"
+}

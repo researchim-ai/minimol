@@ -1,0 +1,29 @@
+{
+  "controls": "artifacts/davis_pilot_v1/precision/controls",
+  "neural_controls": [],
+  "protocol": "configs/research/davis_precision_protocol_v1.json",
+  "reports": [
+    {
+      "path": "artifacts/davis_pilot_v1/precision/seed11/report.json",
+      "sha256": "4564c271fb1341014f15ea43b0c2180400044cbbc6b2f92c72d5cbfd42a3df8c"
+    },
+    {
+      "path": "artifacts/davis_pilot_v1/precision/seed29/report.json",
+      "sha256": "ab2ce8cb8e8401fc34211b4aa7be590c0358d691bd3ce50251efcb671bca679f"
+    },
+    {
+      "path": "artifacts/davis_pilot_v1/precision/seed47/report.json",
+      "sha256": "8b104ca16c15f7eb00a2098b08081488e83c91304cb4c7fed91750d6eda43aa8"
+    },
+    {
+      "path": "artifacts/davis_pilot_v1/precision/controls/report.json",
+      "sha256": "42af5a3bdb45dbe1b12319110ece67875343a011cc7b495bd8eb76e1bd5f7bbc"
+    }
+  ],
+  "runs": [
+    "artifacts/davis_pilot_v1/precision/seed11",
+    "artifacts/davis_pilot_v1/precision/seed29",
+    "artifacts/davis_pilot_v1/precision/seed47"
+  ],
+  "schema": "minimol_davis_assessment_plan_v1"
+}

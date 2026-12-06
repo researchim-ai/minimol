@@ -1,0 +1,18 @@
+{
+  "cache": "data/processed/malinois_full_author_v1",
+  "source_manifest": "configs/models/reg_prefix_research_v1.json",
+  "source_validation": "artifacts/reg_construct_prefix_supervised_v1/validation_predictions.npz",
+  "base_validation": "artifacts/reg_construct_own_distill_v2/distilled/validation_predictions.npz",
+  "feature_cache": "data/processed/reg_prefix_features_v1",
+  "arms": [
+    "base_only",
+    "plain",
+    "conditioned"
+  ],
+  "epochs": 20,
+  "batch_size": 8192,
+  "lr": 0.0001,
+  "seed": 11,
+  "stage_cap_seconds": 600,
+  "authorization": "User explicitly asks to continue after prior compact-model progress; one new bounded600sGPU0stage inside original remaining allocation, plain continuation versus zero-initialized context plus a cheap output-only reference, no test or automatic follow-on"
+}

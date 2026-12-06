@@ -1,0 +1,35 @@
+{
+  "schema": "minimol_admet_rank_protocol_v1",
+  "endpoint": "clearance_microsome_az",
+  "data": "artifacts/admet_canonical_v1/prepare_agent_run/data/clearance_microsome_az",
+  "data_report_sha256": "e6d5bcbfc8efafa799cdaf59b38fbfb3fb68f18cf7f6de344709138bb36349ce",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "epochs": 160,
+  "batch": 128,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "min_epochs": 30,
+  "patience": 25,
+  "max_seconds_per_fit": 120,
+  "selection": "validation_spearman_earliest_tie",
+  "ensemble": "equal_rank_score_mean",
+  "loss": "midrank_mse_plus_pairwise_logistic",
+  "pair_weight": 0.1,
+  "invalid_smiles_fallback": "fixed_train_rank_median",
+  "controls": [
+    "ridge_alpha10",
+    "extra_trees128_leaf2_maxfeatures0.5_seed11",
+    "tanimoto_top5",
+    "constant_train_rank_median"
+  ],
+  "primary": "spearman",
+  "score_interpretation": "ordering_only_not_physical_value_or_probability",
+  "test_role": "archived_public_test_not_new_independent",
+  "rights": "LOCAL_USE",
+  "code_sha256": "5d303bcc3766f5a6d9cd0946e4338ee850ffc19c27bb2fb7abc87dce5926e05d",
+  "helper_code_sha256": "5c4ccf84f16da314dab0bb5804e5fcb96da785165ec5a6d6512a5879d2dbd382"
+}

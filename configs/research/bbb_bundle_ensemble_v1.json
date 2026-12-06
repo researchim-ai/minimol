@@ -1,0 +1,5 @@
+{
+  "schema": "minimol_bbb_export_config_v1",
+  "run": "artifacts/bbb_pilot_v1/ensemble_agent_run/ensemble",
+  "report_sha256": "e8433fa51e6270fca1849493e9bb716bc1fa575af0ca21d24ed21921d155f08c"
+}

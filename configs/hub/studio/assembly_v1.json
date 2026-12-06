@@ -1,0 +1,114 @@
+{
+  "code_hashes": {
+    "src/minimol/data/standardize.py": "a13e7c47443961942ce9ef635666caa0bc0961c6ee5c13e9aec75912478ef4bd",
+    "src/minimol/hub/assembly.py": "bf13da076e575cbac9e27a3cdd7fa9b92697469d5726ab751a434a37244262a0",
+    "src/minimol/hub/studio_data.py": "623c3746d6fcdd01aa0f5ec18cb644975af22fbcc35529762392095ef1c5eb1d"
+  },
+  "identity": "61fd7765792bac91f499bdc52cdc4334ecb3405caa8f9c08d9afb7bf8c4c2c94",
+  "payloads": {
+    "tdc.ames": {
+      "path": "data/processed/tdc_admet/ames/data.parquet",
+      "sha256": "9d3afdf5716496b3cf4b4022caee0378b13abf30d058c756276ea66e154de2d5"
+    },
+    "tdc.herg": {
+      "path": "data/processed/tdc_admet/herg/data.parquet",
+      "sha256": "465fd1b7e4e97cfb27020d8da0cfe056141f05669093d62026f5eba9a0a4e5c1"
+    },
+    "tdc.lipophilicity_astrazeneca": {
+      "path": "data/processed/tdc_admet/lipophilicity_astrazeneca/data.parquet",
+      "sha256": "ce347b305436739585fb8cb941d215412154283603d265f0532eaa62c7ea1c2d"
+    },
+    "tdc.solubility_aqsoldb": {
+      "path": "data/processed/tdc_admet/solubility_aqsoldb/data.parquet",
+      "sha256": "73c59bc61a33c87243e8bba1cb905797ad496b94b4a2fcf7be075052ec22ee1b"
+    }
+  },
+  "reference_assembly_identity": "037934a6b2d65f4fda30f41b918105128a7390f56d6e55a393adaae3bdd86900",
+  "schema": "minimol_studio_recipe_v1",
+  "scope": "source caches must be acquired separately with their original terms; no data in recipe; global train versus all source evaluation firewall",
+  "seed": 11,
+  "source_split_status": "cached source splits; no official leaderboard claim",
+  "sources": [
+    {
+      "adapter": "tdc",
+      "assay_id": null,
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "decision": "LOCAL_USE",
+      "domain": "molecule",
+      "endpoint": "ames",
+      "id": "tdc.ames",
+      "kind": "binary",
+      "license": "per-dataset source terms, inherited LOCAL_USE",
+      "license_evidence": "LICENSES/data_registry.csv#tdc_admet",
+      "local_path": "data/processed/tdc_admet/ames/data.parquet",
+      "metric": "roc-auc",
+      "notes": "Existing local table; prior source import may have quarantined official test rows for some endpoints. Hub results are development only, not official leaderboard. Source availability not live-verified by listing.",
+      "reviewed_on": null,
+      "target_id": null,
+      "title": "TDC ames",
+      "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "version": "dataverse-4426004"
+    },
+    {
+      "adapter": "tdc",
+      "assay_id": null,
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "decision": "LOCAL_USE",
+      "domain": "molecule",
+      "endpoint": "herg",
+      "id": "tdc.herg",
+      "kind": "binary",
+      "license": "per-dataset source terms, inherited LOCAL_USE",
+      "license_evidence": "LICENSES/data_registry.csv#tdc_admet",
+      "local_path": "data/processed/tdc_admet/herg/data.parquet",
+      "metric": "roc-auc",
+      "notes": "Existing local table; prior source import may have quarantined official test rows for some endpoints. Hub results are development only, not official leaderboard. Source availability not live-verified by listing.",
+      "reviewed_on": null,
+      "target_id": null,
+      "title": "TDC herg",
+      "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "version": "dataverse-4426004"
+    },
+    {
+      "adapter": "tdc",
+      "assay_id": null,
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "decision": "LOCAL_USE",
+      "domain": "molecule",
+      "endpoint": "solubility_aqsoldb",
+      "id": "tdc.solubility_aqsoldb",
+      "kind": "regression",
+      "license": "per-dataset source terms, inherited LOCAL_USE",
+      "license_evidence": "LICENSES/data_registry.csv#tdc_admet",
+      "local_path": "data/processed/tdc_admet/solubility_aqsoldb/data.parquet",
+      "metric": "mae",
+      "notes": "Existing local table; prior source import may have quarantined official test rows for some endpoints. Hub results are development only, not official leaderboard. Source availability not live-verified by listing.",
+      "reviewed_on": null,
+      "target_id": null,
+      "title": "TDC solubility_aqsoldb",
+      "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "version": "dataverse-4426004"
+    },
+    {
+      "adapter": "tdc",
+      "assay_id": null,
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "decision": "LOCAL_USE",
+      "domain": "molecule",
+      "endpoint": "lipophilicity_astrazeneca",
+      "id": "tdc.lipophilicity_astrazeneca",
+      "kind": "regression",
+      "license": "per-dataset source terms, inherited LOCAL_USE",
+      "license_evidence": "LICENSES/data_registry.csv#tdc_admet",
+      "local_path": "data/processed/tdc_admet/lipophilicity_astrazeneca/data.parquet",
+      "metric": "mae",
+      "notes": "Existing local table; prior source import may have quarantined official test rows for some endpoints. Hub results are development only, not official leaderboard. Source availability not live-verified by listing.",
+      "reviewed_on": null,
+      "target_id": null,
+      "title": "TDC lipophilicity_astrazeneca",
+      "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "version": "dataverse-4426004"
+    }
+  ],
+  "test_materialized": false
+}

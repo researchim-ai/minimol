@@ -1,0 +1,8 @@
+version: composition_screen_v1
+relative_brier_gain: 0.02
+max_accuracy_drop: 0.01
+max_balanced_accuracy_drop: 0.01
+max_constraint_violation: 0.01
+min_consistency: 0.99
+min_monotonicity: 0.99
+min_groups_per_rule: 128

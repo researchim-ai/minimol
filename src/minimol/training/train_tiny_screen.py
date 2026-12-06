@@ -6,7 +6,9 @@ Official validation and test are not read.
 
 from __future__ import annotations
 
+import hashlib
 import json
+import time
 from pathlib import Path
 
 import numpy as np
@@ -34,6 +36,22 @@ FACTORIAL = ("huber", "huber_matched", "positional_huber", "distribution", "posi
 ALLOWED_RECIPES = set(RECIPES) | set(FACTORIAL)
 EVENT_LAMBDA = 1.0
 REGRESSION_SELECTOR = {"huber", "huber_matched", "positional_huber"}
+
+
+def screen_provenance(data_path: Path, split_dir: Path) -> dict:
+    root = Path(__file__).parents[1]
+    sources = [Path(__file__), root / 'training/loop.py', root / 'training/checkpoint.py',
+               root / 'training/train_reg.py', root / 'training/losses.py', root / 'models/tiny_screen.py',
+               root / 'models/blocks.py', root / 'data/normalize.py', root / 'data/sequences.py',
+               root / 'data/codecs.py', root / 'data/inner_split.py', root / 'evaluation/reg_decide.py',
+               root / 'evaluation/metrics.py', root / 'tracking.py', root / 'seeding.py', root / 'cli.py']
+    return {'data_sha256': sha256_file(data_path), 'source_hashes': {
+        **{str(path.relative_to(root)): sha256_file(path) for path in sources},
+        'split_manifest': sha256_file(split_dir / 'manifest.json'),
+        'split_assignments': sha256_file(split_dir / 'assignments.parquet'),
+        'runtime_versions': hashlib.sha256(json.dumps({'torch': torch.__version__, 'numpy': np.__version__,
+                                                       'pandas': pd.__version__}, sort_keys=True).encode()).hexdigest(),
+    }}
 PARTITION_TO_SPLIT = {"inner_train": "train", "development": "validation", "calibration": "calibration"}
 
 
@@ -132,11 +150,19 @@ def train_tiny_recipe(
     epochs: int = 8,
     patience: int = 3,
     batch_size: int = 128,
+    provenance: dict | None = None,
+    resume_from: Path | None = None,
+    stop_after_epochs: int | None = None,
 ) -> dict:
+    started = time.monotonic()
     if recipe not in ALLOWED_RECIPES:
         raise MinimolError(f"unknown recipe {recipe}")
+    if resume_from is not None and (not provenance or not provenance.get('data_sha256') or not provenance.get('source_hashes')):
+        raise MinimolError('resume requires verified data/split/code provenance; legacy checkpoints need a new experiment')
     set_seed(seed)
     device = resolve_device("auto")
+    if device.type == 'cuda':
+        torch.cuda.reset_peak_memory_stats(device)
     model = TinyScreen(recipe, n_assays=len(assays))
     train_rows = rows_by_split["train"]
     dev_rows = rows_by_split["validation"]
@@ -238,6 +264,7 @@ def train_tiny_recipe(
         "scaler": scaler.state_dict(),
         "epochs_budget": epochs,
         "patience": patience,
+        **(provenance or {}),
     }
     result = fit(
         model,
@@ -256,7 +283,11 @@ def train_tiny_recipe(
         checkpoint_dir=out_dir,
         metadata=metadata,
         base_lr=lr,
+        resume_from=resume_from,
+        stop_after_epochs=stop_after_epochs,
     )
+    if result['stop_reason'] == 'epoch_boundary_interruption':
+        raise MinimolError('epoch-boundary interruption saved; resume the checkpoint, not evaluation')
     load_checkpoint(out_dir / "checkpoint_best.pt", model, map_location=device)
     dev_mu, dev_scale, dev_y, dev_mask, dev_ordinal = _predict(model, dev_rows, scaler, assays, device)
     cal_mu, cal_scale, cal_y, cal_mask, cal_ordinal = _predict(model, rows_by_split["calibration"], scaler, assays, device)
@@ -307,6 +338,13 @@ def train_tiny_recipe(
         "official_test_used": False,
         "research_use_only": True,
         "clinical_use": False,
+        'data_sha256': metadata.get('data_sha256'),
+        'source_hashes': metadata.get('source_hashes'),
+        'checkpoint_sha256': sha256_file(out_dir / 'checkpoint_best.pt'),
+        'epochs_budget': epochs,
+        'patience': patience,
+        'elapsed_seconds': time.monotonic() - started,
+        'cuda_peak_allocated_bytes': torch.cuda.max_memory_allocated(device) if device.type == 'cuda' else None,
     }
     np.savez_compressed(
         out_dir / "development_predictions.npz",
@@ -342,7 +380,8 @@ def load_screen_rows(data_path: Path, split_dir: Path) -> tuple[dict, list[str],
     return _manifest, assays, grouped
 
 
-def run_screen(data_path: Path, split_dir: Path, out_dir: Path, recipes=RECIPES, epochs: int = 8, patience: int = 3, seed: int = 11) -> dict:
+def run_screen(data_path: Path, split_dir: Path, out_dir: Path, recipes=RECIPES, epochs: int = 8, patience: int = 3, seed: int = 11, *, resume: bool = False) -> dict:
+    provenance = screen_provenance(data_path, split_dir)
     manifest, assays, grouped = load_screen_rows(data_path, split_dir)
     print(
         f"inner train {len(grouped['train'])} development {len(grouped['validation'])} "
@@ -354,8 +393,14 @@ def run_screen(data_path: Path, split_dir: Path, out_dir: Path, recipes=RECIPES,
     for recipe in recipes:
         finished = out_dir / recipe / "metrics.json"
         if finished.exists():
+            previous = json.loads(finished.read_text())
+            expected = {**provenance, 'seed': seed, 'recipe': recipe, 'epochs_budget': epochs, 'patience': patience}
+            if any(previous.get(k) != v for k, v in expected.items()):
+                raise MinimolError('completed recipe provenance/config differs; use a new directory')
+            if previous.get('checkpoint_sha256') != sha256_file(out_dir / recipe / 'checkpoint_best.pt'):
+                raise MinimolError('completed recipe checkpoint changed')
             print(f"reuse {recipe}", flush=True)
-            reports.append(json.loads(finished.read_text()))
+            reports.append(previous)
             continue
         reports.append(
             train_tiny_recipe(
@@ -367,11 +412,13 @@ def run_screen(data_path: Path, split_dir: Path, out_dir: Path, recipes=RECIPES,
                 seed=seed,
                 epochs=epochs,
                 patience=patience,
+                provenance=provenance,
+                resume_from=(out_dir / recipe / 'checkpoint_last.pt') if resume and (out_dir / recipe / 'checkpoint_last.pt').exists() else None,
             )
         )
-    control = next(item for item in reports if item["recipe"] == "huber")
+    control = next((item for item in reports if item["recipe"] == "huber"), None)
     for item in reports:
-        item["brier_delta_vs_huber"] = item["development_object_macro_brier"] - control["development_object_macro_brier"]
+        item["brier_delta_vs_huber"] = item["development_object_macro_brier"] - control["development_object_macro_brier"] if control else None
     summary = {
         "split_version": manifest["version"],
         "data_sha256": manifest["data_sha256"],

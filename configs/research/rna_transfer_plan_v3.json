@@ -1,0 +1,30 @@
+{
+  "schema": "minimol_rna_transfer_plan_v3",
+  "source_id": "geo.sample2019_egfp_unmod_rep1",
+  "target_payload": "data/raw/rna_transfer_v1/GSM3130435_egfp_unmod_1.csv.gz",
+  "target_sha256": "23bbd468ff6c6905f11e7dfdd7509601730e0f99c8ad2a78f37f3dfe99c31719",
+  "original_payload": "data/raw/hub_rna_v1/GSM3130436_egfp_unmod_2.csv.gz",
+  "reference_lock": "artifacts/rna_long_recipe_v1/freeze_agent_run/lock",
+  "reference_lock_sha256": "acd555f06bd6c83acd5070e8263bd9df72cd53ae2befb0fecc1789457d34d9f6",
+  "exclusion": "all_source_raw_exact_and_hamming_le1",
+  "minimum_rows": 100,
+  "cell_mapping": {
+    "legacy_training": "HEK293",
+    "primary_metadata": "HEK293T"
+  },
+  "training": false,
+  "calibration": false,
+  "publication": false,
+  "gpu": false,
+  "selection": "all fixed three seeds,all eligible rows after source QC;no target model selection",
+  "primary": "mean single-model MAE across seeds;success >=2% gain vsoldCNN and pairedbootstrap95 upper<0;not an ensemble",
+  "scope": "same study/different experimental replicate;not independentlab or authorbenchmark",
+  "target_sequence_format": "50nt_utr_only",
+  "target_cds_evidence": "eGFP reporter from GEO metadata;target CSV does not contain CDS bases",
+  "target_read_depth_field": "total_reads",
+  "target_value_range": [
+    0,
+    11
+  ],
+  "value_range_scope": "training-support range,not full replicate MRL distribution"
+}

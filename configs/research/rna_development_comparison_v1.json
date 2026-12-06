@@ -1,0 +1,9 @@
+{
+  "schema": "minimol_rna_development_comparison_v1",
+  "models": [
+    "artifacts/rna_development_v1/short40k_agent_run/model",
+    "artifacts/rna_development_v1/long40k_agent_run/model",
+    "artifacts/rna_development_v1/gated37k_agent_run/model",
+    "artifacts/rna_development_v1/reference30_resume_agent_run/model"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "acquisition": "fetch exact source version, then verify payload SHA; fail if upstream changed",
+  "builder": "minimol.hub.assembly:v1",
+  "identity": "a01bcf5f80e28c25b8e6263e8af248305afa53c6515ba3af299b1628db5dd8e2",
+  "include_test": false,
+  "preprocessing": {
+    "assembly_sha256": "bf13da076e575cbac9e27a3cdd7fa9b92697469d5726ab751a434a37244262a0",
+    "standardizer_sha256": "a13e7c47443961942ce9ef635666caa0bc0961c6ee5c13e9aec75912478ef4bd"
+  },
+  "schema": "minimol_recipe_v1",
+  "seed": 11,
+  "source_lock": {
+    "identity": "3891699288a0a18b5c832c75ad5a7d41276908920bd88e9778352735621dd8fd",
+    "payload": "data/raw/hub_v1/chembl_egfr_ic50/snapshot.json",
+    "redistribution": "not granted by this tool; preserve upstream terms",
+    "schema": "minimol_source_lock_v1",
+    "sha256": "83e0e0389a4e4232a28595d07cf3743998425bb27216aa8687ac18bfcf249a22",
+    "source": {
+      "adapter": "chembl",
+      "assay_id": "CHEMBL679944",
+      "citation": "ChEMBL37 doi:10.6019/CHEMBL.database.37; original document identifiers retained in snapshot",
+      "decision": "LOCAL_USE",
+      "domain": "molecule_target",
+      "endpoint": "IC50",
+      "id": "chembl.egfr_ic50",
+      "kind": "regression",
+      "license": "CC-BY-SA-3.0",
+      "license_evidence": "https://www.ebi.ac.uk/chembl/",
+      "local_path": null,
+      "metric": "spearman",
+      "notes": "Known EGFR target, one assay, equality nM only. Source home license checked; no redistribution or weight-license conclusion. Bounded API snapshot checked before/after for release drift.",
+      "reviewed_on": "2026-11-30",
+      "target_id": "CHEMBL203",
+      "title": "ChEMBL37 EGFR single binding assay IC50",
+      "url": "https://www.ebi.ac.uk/chembl/",
+      "version": "ChEMBL_37"
+    }
+  }
+}

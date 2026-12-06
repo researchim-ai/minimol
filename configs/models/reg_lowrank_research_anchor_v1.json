@@ -1,0 +1,41 @@
+{
+  "schema": "minimol_reg_lowrank_research_anchor_v1",
+  "model_id": "Minimol-Reg-Compressed-Ensemble-2.053M-anchor-v1",
+  "checkpoint": "artifacts/reg_ensemble_lowrank_anchor_v1/candidate.pt",
+  "sha256": "b17a08c8a410d20d576fbee6100188f5ecb50bc735d9105d68bbb6f78bded3eb",
+  "parameters": 2053237,
+  "validation_rows": 58811,
+  "validation": {
+    "mae": 0.38111186899980165,
+    "per_cell_mae": [
+      0.38810552928947856,
+      0.3531487763910691,
+      0.40208130131885733
+    ],
+    "strata_mae": {
+      "weak": 0.24414557855215466,
+      "moderate": 0.36563494903780114,
+      "strong": 0.7714737579214173
+    },
+    "rmse": 0.5825916984879501
+  },
+  "source_stage": "artifacts/reg_ensemble_lowrank_v1",
+  "source_report_sha256": "4ccbba24a710d7a98ce23eca7a7f765fd2174702144349e92160305f1e3aedf5",
+  "files": {
+    "artifacts/reg_ensemble_lowrank_anchor_v1/verified_summary.json": "8640457594170fb9a41ee0d967c19c0e7a427be99cf79c324fb8b24c28e717c5",
+    "artifacts/reg_ensemble_lowrank_anchor_v1/report.json": "4ccbba24a710d7a98ce23eca7a7f765fd2174702144349e92160305f1e3aedf5",
+    "artifacts/reg_ensemble_lowrank_anchor_v1/additional_metrics.json": "c898667dc1c8675eb85001fc20ed7191b7f891b21ef7ff85d53e6083299ed098",
+    "artifacts/reg_ensemble_lowrank_anchor_v1/candidate.pt": "b17a08c8a410d20d576fbee6100188f5ecb50bc735d9105d68bbb6f78bded3eb",
+    "artifacts/reg_ensemble_lowrank_anchor_v1/allocation.json": "543c97347f6ac3169b4ba8ab7c4ffdcc42b4a268439e1e3c225878f466d82813",
+    "artifacts/reg_ensemble_lowrank_anchor_v1/validation_predictions.npz": "fb6dad2620d83a04de6a2a9a51016b842e114e561e3e7d01e2c6b3019d636dad"
+  },
+  "status": "FROZEN_RESEARCH_REFERENCE_NOT_PROMOTED",
+  "guard_status": "NO_GO_PILOT",
+  "malinois_mae_CI95": [
+    -0.004352398007619582,
+    0.0027644839451284983
+  ],
+  "test_opened": false,
+  "license_status": "LOCAL_USE",
+  "release": "NOT_READY"
+}

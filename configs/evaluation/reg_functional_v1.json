@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "seed": 11,
+  "epochs": 4,
+  "primary_cache": "data/processed/malinois_full_author_v1",
+  "auxiliary_cache": "data/processed/lentimpra_v1",
+  "initialization": "artifacts/expanded_hpo_v1/trials/backbone_lr/trial_ema.pt",
+  "initialization_sha256": "7b6667f2a13659ef4e1d192ffb27cb5488193bcc2d7cb73bc9fb636a188e1501",
+  "initial_validation_mae": 0.40856927694199446,
+  "trial_cap_seconds": 2400
+}

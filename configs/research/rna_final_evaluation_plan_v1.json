@@ -1,0 +1,28 @@
+{
+  "schema": "minimol_rna_final_evaluation_plan_v1",
+  "candidate_protocol": "configs/research/rna_long_recipe_protocol_v1.json",
+  "candidate_seeds": [
+    11,
+    29,
+    47
+  ],
+  "baseline_cnn_series": "artifacts/rna_encoder_stability_v1/train_agent_run/series",
+  "baseline_mlp_series": "artifacts/regression_stability_v1_verified/series",
+  "ridge": "artifacts/research_regression_v1/rna_run/model",
+  "source_payload": "data/raw/hub_rna_v1/GSM3130436_egfp_unmod_2.csv.gz",
+  "source_sha256": "0a067d1a053bd39ccdd12515205138fcd2365e703a01292e8dc40cc78188d85f",
+  "split_seed": 11,
+  "expected_test_rows": 24456,
+  "selection": "development mean MAE gain >=2% and no same-seed regression;freeze all three model hashes before test reading;no test model selection",
+  "primary": "mean over three seeds of per-sequence absolute error;not prediction ensemble",
+  "success": "test mean MAE >=2% lower than original CNN and paired sequence-group bootstrap95 upper bound <0;MLP/Ridge reported separately",
+  "bootstrap": {
+    "seed": 11,
+    "replicates": 1000,
+    "scope": "conditional on these three fixed seeds,exact sequence groups;not homology or biological replicate CI"
+  },
+  "raw_ingestion_previously_inspected_outcomes": true,
+  "test_role": "previously unscored own sequence-hash holdout;not author benchmark or external dataset",
+  "publication": false,
+  "gpu": false
+}

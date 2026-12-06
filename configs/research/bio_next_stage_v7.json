@@ -1,0 +1,243 @@
+{
+  "actor_required": false,
+  "completed": [
+    {
+      "data": "artifacts/rna_variable_v1/prepare_agent_run/data",
+      "human_transfer": 3431,
+      "id": "rna-variable-length-review",
+      "model_trained": false,
+      "random_test": 5586,
+      "random_train": 45027,
+      "random_validation": 5558,
+      "report_sha256": "8cc028f16a44588304d5c889feaeaa71251bfb8338cdd7201706ffefc4d59c1c",
+      "source_gene_ids_available": false,
+      "status": "COMPLETED_WITH_COVERAGE_AND_GENE_LIMITATIONS"
+    },
+    {
+      "epochs": 30,
+      "evidence": "artifacts/rna_masked_v1/series_card.json",
+      "evidence_sha256": "ee6cee21652443bdbbf1f7be2c7b0bc38849a2a1cf40fe64268ac9ad57b0ae8b",
+      "id": "rna-variable-compact-trainer",
+      "models": 6,
+      "parameters": {
+        "masked_gated": 30081,
+        "masked_optimus": 714681
+      },
+      "primary_criterion_passed": false,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "status": "COMPLETE_NEGATIVE_QUALITY_RESULT",
+      "test_mean_mae": {
+        "masked_gated": 0.502400892447513,
+        "masked_optimus": 0.39985444023735733
+      }
+    },
+    {
+      "additional_parameters": 1600,
+      "all_pairs_lower_mae": true,
+      "control_mean_mae": 0.48802179634393833,
+      "evidence": "artifacts/rna_readout_v1/summarize_agent_run/summary/series_card.json",
+      "evidence_sha256": "9b727a8cf1e200da21a716e4ab0d265d28dcab43c2bc0e502cc964e230f48671",
+      "heldout_labels_parsed_this_stage": false,
+      "human_labels_parsed_this_stage": false,
+      "id": "rna-readout-controlled-development",
+      "parameters": 31681,
+      "reference_mean_mae": 0.3964617319872381,
+      "relative_mean_mae_gain": 0.146360954289376,
+      "status": "COMPLETED_DEVELOPMENT_GAIN",
+      "validation_mean_mae": 0.416594460517024
+    },
+    {
+      "id": "rna-readout-convergence-development",
+      "maskedgn90_mean_mae": 0.41998142975190683,
+      "matrix": "artifacts/rna_convergence_v1/summary_agent_run/summary/report.json",
+      "new_trajectories": 12,
+      "projected90_mean_mae": 0.4096624187528139,
+      "reference_mean_mae": 0.3964617319872381,
+      "status": "NEGATIVE_QUALITY_CONTROLS_PRESERVED"
+    },
+    {
+      "evidence": "artifacts/rna_pretrained_v1/benchmark_card.json",
+      "human_single_gain": 0.03898764425243195,
+      "id": "rna-pretrained-variable-recipe",
+      "prior_test_already_viewed": true,
+      "publication": false,
+      "randomtest_single_gain": 0.033609363994097086,
+      "reference_parameters": 714681,
+      "single_parameters": 62753,
+      "source_train_rows": 239887,
+      "status": "MAE_WIN_MATCHED_LOCAL_REFERENCE",
+      "target_train_rows": 45027
+    },
+    {
+      "id": "rna-local-inference-packages",
+      "evidence": "artifacts/rna_inference_v1/isolated_parity.json",
+      "status": "COMPLETE_SINGLE_AND_FIXED_ENSEMBLE",
+      "new_training": false,
+      "publication": false
+    },
+    {
+      "id": "tox21-native-reuse",
+      "evidence": "artifacts/model_recovery_v1/tox21_reuse.json",
+      "status": "COMPLETE_NATIVE_CHECK_NOT_NEW_QUALITY_EVAL"
+    },
+    {
+      "id": "research-session-layer",
+      "evidence": "artifacts/research_sessions_v1/acceptance.json",
+      "status": "COMPLETE_TWO_REAL_WORKFLOWS_AND_RESUME",
+      "actor_required": false
+    },
+    {
+      "id": "historical-edit-lentimpra-recovery",
+      "evidence": "artifacts/model_recovery_v2/replay_summary.json",
+      "status": "COMPLETE_3_WEIGHT_EXPORTS_AND_ORIGINAL_GPU_MODE_REPLAY",
+      "previous_cpu_mismatches_preserved": true,
+      "new_training": false
+    }
+  ],
+  "publication": false,
+  "schema": "minimol_bio_followup_plan_v7",
+  "scored_benchmarks_may_be_retuned": false,
+  "status": "INFERENCE_PACKAGING_SESSIONS_AND_HISTORICAL_RECOVERY_COMPLETE_NOT_ALL_MODEL_FAMILIES",
+  "tasks": [
+    {
+      "id": "rna-fresh-independent-validation",
+      "phase": "REVIEWED_MATCHING_SOURCE_REQUIRED",
+      "priority": 1,
+      "actions": [
+        "Keep existing weights fixed; no retuning on previously scored randomtest/human.",
+        "Find genuinely new measured compatible UTR/MRL endpoint and context; review source-specific terms and authentic family IDs.",
+        "Seal cohort and primary metric before one evaluation; no selection/calibration on its labels."
+      ],
+      "automatic_publication": false
+    },
+    {
+      "id": "admet-canonical-evaluation-repair",
+      "phase": "ORIGINAL_SOURCE_AND_METRIC_AUDIT_REQUIRED",
+      "priority": 2,
+      "actions": [
+        "Recover pinned original official test for one endpoint; do not score a quarantined/changed test as official.",
+        "Remove conflicting TRAIN rows; preserve audited and official protocols separately.",
+        "Restore the true primary metric; train any new candidate only after dataset/protocol/code identities and bounded budget are frozen."
+      ],
+      "automatic_publication": false
+    },
+    {
+      "id": "edit-lentimpra-confirmation",
+      "phase": "FIXED_TRAINING_AND_INDEPENDENT_EVALUATION_PROTOCOL_REQUIRED",
+      "priority": 3,
+      "actions": [
+        "Use recovered model routes; preserve the one-seed and assay/family limitations.",
+        "Check zero-effect/utility controls for Edit and matched context controls for lentiMPRA.",
+        "Predeclare bounded multiseed confirmation before fitting; do not repeat already-scored test-based selection."
+      ],
+      "automatic_publication": false
+    },
+    {
+      "id": "protein-first-measured-model",
+      "phase": "ASSAY_RIGHTS_PAYLOAD_SPLIT_REVIEW_REQUIRED",
+      "priority": 4,
+      "actions": [
+        "Continue official ProteinGym metadata review pinned at HF revision1ea2aa10a328cc085b64328e790c54755fe32b10.",
+        "Choose one nonclinical experimental assay, original paper and upstream terms; pin necessary bytes.",
+        "Verify mutations/reference and duplicate groups; official HF train storage partition is not an evaluation protocol.",
+        "Freeze within-assay/family-transfer claim, splits, metric, matched control and short compute budget, then train compact own model."
+      ],
+      "automatic_publication": false,
+      "evidence": "LICENSES/ProteinGym_Metadata_Review.md",
+      "source_approved_for_training": false
+    },
+    {
+      "id": "bind-measured-multitarget",
+      "phase": "REVIEWED_MEASURED_ASSAY_ASSEMBLY_REQUIRED",
+      "priority": 5,
+      "actions": [
+        "Review ChEMBL/BindingDB exact source version and reuse conditions; preserve Ki/Kd/IC50 and censoring semantics.",
+        "Build compound/target-family split with explicit assay context; EGFR-only baseline is not multitarget evidence.",
+        "Freeze target encoder size in full parameter count and run bounded matched supervised fusion pilot."
+      ],
+      "automatic_publication": false
+    },
+    {
+      "id": "cds-real-genomes",
+      "phase": "PINNED_FASTA_GFF_AND_STRAND_VALIDATION_REQUIRED",
+      "priority": 6,
+      "actions": [
+        "Select reviewed reference assembly FASTA/GFF; verify coordinates, strands and bases.",
+        "Keep chromosomes/species independent; no synthetic-smoke F1 in biological claims.",
+        "Train measured-label compact baseline; consider Carbon-A teacher only after its rights, revision and utility checks."
+      ],
+      "automatic_publication": false
+    },
+    {
+      "id": "retro-rank-supervised",
+      "phase": "SEARCH_VERIFIER_AND_TRAIN_ONLY_LABELS_REQUIRED",
+      "priority": 7,
+      "actions": [
+        "Implement deterministic complete-route verifier and fixed-budget search baseline.",
+        "Create train-only option labels and family split; censored unexplored alternatives remain unknown.",
+        "Freeze 1.4M prototype recipe and compare supervised model at identical options/search budget; no actor or REINFORCE requirement."
+      ],
+      "automatic_publication": false
+    },
+    {
+      "id": "precision-wt-mutant",
+      "phase": "MATCHED_DRUG_TARGET_MUTANT_MEASUREMENTS_REQUIRED",
+      "priority": 8,
+      "actions": [
+        "Acquire reviewed matched molecule/WT/mutant experimental pairs with assay metadata.",
+        "Keep drug-response delta separate from regulatory DNA Edit; no fabricated pairs or docking pseudo-truth.",
+        "Freeze compound/protein/mutation split and bounded paired fusion pilot."
+      ],
+      "automatic_publication": false
+    },
+    {
+      "id": "candidate-multiobjective-rank",
+      "phase": "PREFERENCE_LABEL_AND_CONSTRAINT_PROTOCOL_REQUIRED",
+      "priority": 9,
+      "actions": [
+        "Define candidate sets, objectives, hard constraints and explicit selection/abstention utility.",
+        "Review observed preference/outcome labels; do not invent biological successes from surrogate scores.",
+        "Freeze candidate-family split and compare learned ranker with deterministic scoring."
+      ],
+      "automatic_publication": false
+    },
+    {
+      "id": "bio-llm-adaptation",
+      "phase": "MEASURED_TASK_BENCHMARK_AND_LOCAL_MODEL_REVIEW_REQUIRED",
+      "priority": 10,
+      "actions": [
+        "Use existing reviewed measured-task export and local LoRA backend; two-update smoke is not a useful trained model.",
+        "Pin base-model revision, tokenizer, rights, train/validation split and structured-output metrics.",
+        "Run bounded LoRA pilot against untuned reference; QLoRA/DDP are not claimed implemented."
+      ],
+      "automatic_publication": false
+    },
+    {
+      "id": "bio-vlm-backend-and-pilot",
+      "phase": "REVIEWED_PAIRED_IMAGE_DATA_REQUIRED",
+      "priority": 11,
+      "actions": [
+        "Select a concrete biological imaging endpoint and reviewed image/measurement pairs.",
+        "Pin image/entity IDs, preprocessing and entity-level split; implement a backend matching existing contracts.",
+        "Run bounded pilot and compare untuned/image-only controls; do not use arbitrary web images as measured labels."
+      ],
+      "automatic_publication": false
+    },
+    {
+      "id": "publication",
+      "phase": "SOURCE_SPECIFIC_RIGHTS_AND_RELEASE_REVIEW_REQUIRED",
+      "priority": 12,
+      "actions": [
+        "Keep all existing weights/data local under current terms.",
+        "After scientific checks, prepare attribution, cards, dependency/runtime measurements and reviewed release files.",
+        "Public upload is a separate explicit action, not an automatic job."
+      ],
+      "automatic_publication": false
+    }
+  ],
+  "coverage": "configs/hub/model_coverage_v2.json"
+}

@@ -1,0 +1,10 @@
+{
+  "epochs": 90,
+  "family": "projected16",
+  "learning_rate": 5e-05,
+  "parent": "artifacts/rna_readout_v1/projected16_11_agent_run/model",
+  "parent_checkpoint_sha256": "9c97a657dca5a049e46de97fd660c84d07ff27d8777983265054a64d0c2d5584",
+  "parent_report_sha256": "9a9a7d533cd989d1bf5b02cb9be0f7302be02fb53f23e9bfd475925a2dc40842",
+  "schema_version": "minimol_rna_convergence_experiment_v1",
+  "seed": 11
+}

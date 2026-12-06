@@ -1,0 +1,65 @@
+{
+  "batch": 1024,
+  "best_seed_selected": false,
+  "data": "artifacts/rna_variable_v1/prepare_agent_run/data",
+  "data_report_sha256": "8cc028f16a44588304d5c889feaeaa71251bfb8338cdd7201706ffefc4d59c1c",
+  "default_seed": 11,
+  "ensemble": false,
+  "go": "at least2percent meanMAE gain and paired suffix-clusterCI upper<0",
+  "human_labels_read": false,
+  "identity": "92914a629400b7b747e3f913a119eca88a22b6dc9637a5e1934047e5d3c6b8e2",
+  "jobs": [
+    {
+      "config": "configs/research/rna_masked_masked_gated_11_v1.json",
+      "config_sha256": "20f57ca0dcce9f7ff787db86f4c58840eb010ab595421b270476af1f3bedc6c3",
+      "family": "masked_gated",
+      "seed": 11
+    },
+    {
+      "config": "configs/research/rna_masked_masked_gated_29_v1.json",
+      "config_sha256": "ef493db826283a0144eb02b7afd6860a9602f2b5be5a731a3bbb24b56dc39c40",
+      "family": "masked_gated",
+      "seed": 29
+    },
+    {
+      "config": "configs/research/rna_masked_masked_gated_47_v1.json",
+      "config_sha256": "c875520165d25b0f39867d62d972fac4acc52d916a69346c5cd273bbe9c58bab",
+      "family": "masked_gated",
+      "seed": 47
+    },
+    {
+      "config": "configs/research/rna_masked_masked_optimus_11_v1.json",
+      "config_sha256": "3dba38c7c00b3bfde1eeecafd10bf02575b6132684e2bf060320a412ad41977d",
+      "family": "masked_optimus",
+      "seed": 11
+    },
+    {
+      "config": "configs/research/rna_masked_masked_optimus_29_v1.json",
+      "config_sha256": "9749dea77f736300c5a5d5f35cc6c5bd1ea4f275c9988bab7f628436f05636f3",
+      "family": "masked_optimus",
+      "seed": 29
+    },
+    {
+      "config": "configs/research/rna_masked_masked_optimus_47_v1.json",
+      "config_sha256": "33a49a198d427ee4093b825f45646f012ef6fde00c9a6449c167722b62e07283",
+      "family": "masked_optimus",
+      "seed": 47
+    }
+  ],
+  "model_selection": "validation MAE then RMSE only",
+  "primary": "random test single-model three-seed meanMAE",
+  "publication": false,
+  "runtime_sha256": "82156bd63dd51fcb5025ed3a3e3b82db669f68a159a07026807c949ded150947",
+  "schema": "minimol_rna_masked_protocol_v1",
+  "secondary": "human transfer and each length/range coverage;undefined correlations null",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "target_calibration": false,
+  "target_fit": false,
+  "target_normalization": "TRAIN only",
+  "test_labels_read": false,
+  "throughput_sha256": "29a4ec30191a741a18d5e5c2c328b0b6a9d4ec102253a21200ecdef3690d49bb"
+}

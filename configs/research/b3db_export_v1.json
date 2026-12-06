@@ -1,0 +1,5 @@
+{
+  "schema": "minimol_b3db_export_v1",
+  "run": "artifacts/b3db_models_v1/screen",
+  "report_sha256": "124c4a756f47bbe5580e4ab7517a05fb5e6d4e46c8be7b2bdf6dedb71b18d4e7"
+}

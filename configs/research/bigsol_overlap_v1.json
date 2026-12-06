@@ -1,0 +1,7 @@
+{
+  "schema": "minimol_bigsol_overlap_config_v1",
+  "data": "artifacts/bigsol_context_v2/data",
+  "data_report_sha256": "85b099a59d3acd0eb18508956de1fbaa4aaebaaeb67795a5687d5e67d3765d8b",
+  "aqsoldb": "artifacts/admet_canonical_v1/prepare_agent_run/data/solubility_aqsoldb",
+  "aqsoldb_report_sha256": "c13092c38461c6e3bd0c015c55202c593dd94a459daa82da43ca9aba3c623415"
+}

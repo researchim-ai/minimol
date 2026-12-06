@@ -1,0 +1,15 @@
+{
+  "source": "artifacts/reg_construct_campaign_v1/trials/construct_2m/seed_11/candidate.pt",
+  "cache": "data/processed/malinois_full_author_v1",
+  "validation_reference": "artifacts/reg_validation_gap_v1/predictions.npz",
+  "device": "cuda:0",
+  "seed": 11,
+  "epochs": 2,
+  "patience": 3,
+  "batch_size": 256,
+  "precision": "bf16",
+  "lr": 0.00003,
+  "save_steps": 100,
+  "validation_target": 0.37800597217469284,
+  "authorization": "User asks to investigate what must change to beat Malinois after accelerated refinement; one matched short pilot within30min and original allocation, no automatic follow-on"
+}

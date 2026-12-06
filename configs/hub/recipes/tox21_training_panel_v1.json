@@ -1,0 +1,40 @@
+{
+  "acquisition": "fetch exact source version, then verify payload SHA; fail if upstream changed",
+  "builder": "minimol.hub.panel_data:v1",
+  "identity": "2390bd4dba18f4faab7b2df89cba1dd0d036ad1503a8f4bc7f66deee2bf6972d",
+  "include_test": false,
+  "preprocessing": {
+    "assembly.py": "bf13da076e575cbac9e27a3cdd7fa9b92697469d5726ab751a434a37244262a0",
+    "panel_data.py": "118438737dc90c085e1a5be63211973c943366e0f2f6ec09757832cf97896fa2",
+    "standardizer": "a13e7c47443961942ce9ef635666caa0bc0961c6ee5c13e9aec75912478ef4bd"
+  },
+  "schema": "minimol_recipe_v1",
+  "seed": 11,
+  "source_lock": {
+    "identity": "42b4a609487984d0351aeb4edbf9797d94e50b27bd5a9d52827ba72815851ec6",
+    "payload": "data/raw/tox21_panel_v1/official_training.zip",
+    "redistribution": "not granted by this tool; preserve upstream terms",
+    "schema": "minimol_source_lock_v1",
+    "sha256": "024a3ae2690bcd4a593e6e0b10b455470b9bcb1d8f299dd36f220a250181517b",
+    "source": {
+      "adapter": "tox21_panel",
+      "assay_id": null,
+      "citation": "NIH/NCATS, EPA, NTP/NIEHS Tox21 challenge2014, original training archive; preserve source assay IDs",
+      "decision": "LOCAL_USE",
+      "domain": "molecule",
+      "endpoint": "tox21_12_assay_panel",
+      "id": "nih.tox21_training2014",
+      "kind": "binary",
+      "license": "NIH public training-data terms with third-party caveats; LOCAL_USE research review",
+      "license_evidence": "LICENSES/Tox21_Training_Panel_Attribution.md",
+      "local_path": "data/raw/tox21_panel_v1/official_training.zip",
+      "metric": "roc-auc",
+      "notes": "Separate precise reviewed TRAINING archive, not promotion of broader metadata record. No official test/final acquired. Use panel CLI, own grouped train/calibration/validation/heldout split. Missing/conflicting cells remain unknown, not inactive. No clinical safety or release claim.",
+      "reviewed_on": "2026-12-01",
+      "target_id": null,
+      "title": "NIH Tox21 challenge original TRAINING-only panel",
+      "url": "https://tripod.nih.gov/tox21/challenge/download?id=tox21_10k_data_allsdf&sec=",
+      "version": "challenge2014-training-sha256-024a3ae2690bcd4a"
+    }
+  }
+}

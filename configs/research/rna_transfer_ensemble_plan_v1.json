@@ -1,0 +1,28 @@
+{
+  "candidate_total_parameters": 188259,
+  "claim": "deployment size/quality tradeoff on previouslyselecteddevelopment;no singlemodel/same-training-budget/SOTA claim",
+  "condition": "only if originalseed11gatepasses",
+  "default_seed_or_member_selection": false,
+  "heldout_scoring": false,
+  "identity": "04631778c4e19902cef7de677d467b96c775cd96ea820ff27406617980e91790",
+  "primary_protocol_sha256": "c6f7fdbe83fe3e2cf2bfffe12cb27cfb16574ea62dd9ce4d42487d53cc038213",
+  "primary_singlemodel_protocol": "configs/research/rna_pretrained_protocol_v1.json",
+  "publication": false,
+  "reference_ensemble_total_parameters": 2144043,
+  "reference_single_parameters": 714681,
+  "reference_single_seed": 11,
+  "report_both_reference_single_and_ensemble": true,
+  "schema": "minimol_rna_transfer_ensemble_plan_v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "status": "EXPLORATORY_SECONDARY_PREDECLARED_BEFORE_SEED29_47_FIT",
+  "target_calibration": false,
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ]
+}

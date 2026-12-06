@@ -118,3 +118,10 @@ decision-lora-demo:
 
 decision-lora-train:
 	$(PYTHON) scripts/tune_decision_lora.py train --model $(DECISION_BASE) --revision "$(DECISION_REVISION)" --data $(DECISION_DATA) --out $(DECISION_OUT)
+
+.PHONY: git-hygiene git-hygiene-history
+git-hygiene:
+	$(PYTHON) scripts/check_repository_hygiene.py
+
+git-hygiene-history:
+	$(PYTHON) scripts/check_repository_hygiene.py --history

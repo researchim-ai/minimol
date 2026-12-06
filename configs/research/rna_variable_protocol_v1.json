@@ -1,0 +1,15 @@
+{
+  "annotation_notebook": "artifacts/rna_variable_v1/source_review/variable_modeling.ipynb",
+  "annotation_sha256": "14ad1a7d37464ce80eafeac0b1889d1aa2c0fb7855b4b71af0e5269d88b6c145",
+  "fit_on_human": false,
+  "metadata": "artifacts/rna_variable_v1/source_review/sample_metadata.json",
+  "metadata_sha256": "e5f2f97aeaf2e0a27aedaf72162aea61a2fc0cb029ea379e6b4713eb8671e397",
+  "minimum_reads": 100,
+  "payload_sha256": "067dafb970278953cad66c5e5caa0cd97e235cef04f5aff36b2d32bfffa1e36c",
+  "publication": false,
+  "raw": "data/raw/rna_variable_v1/GSM4084997_varying_length_25to100.csv.gz",
+  "review": "LICENSES/Sample2019_Variable_Length_Review.md",
+  "schema_version": "minimol_rna_variable_protocol_v1",
+  "source_labels_read": false,
+  "split_seed": 11
+}

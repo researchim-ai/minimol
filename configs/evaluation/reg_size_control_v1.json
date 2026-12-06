@@ -1,0 +1,31 @@
+{
+  "cache": "data/processed/malinois_full_author_v1",
+  "assay_context_checkpoint": "artifacts/reg_own_standard_export_v1/model.pt",
+  "assay_context_sha256": "6bc88d8c0fd0cd7799a02964337a406be8bafd9876f98db969249b5b12012ad0",
+  "compact_manifest": "configs/models/reg_lowrank_branch_research_v1.json",
+  "own_standard_validation": "artifacts/reg_dual_full_v1/validation_own.npz",
+  "seed": 29,
+  "epochs": 60,
+  "minimum_epochs": 16,
+  "patience": 12,
+  "active_duplication": true,
+  "lr": 0.0006,
+  "batch_candidates": [
+    512
+  ],
+  "save_steps": 100,
+  "memory_cap_gib": 22,
+  "stage_cap_seconds": 36000,
+  "pair_weights": [
+    0.5,
+    0.5
+  ],
+  "mae_gain": 0.0025,
+  "rmse_gain": 0.005,
+  "guard_regression": 0.005,
+  "test_access": false,
+  "authorization": "User explicitly approves full standalone3.603M architecture experiment. Fresh seed29 with successful full600 measured-label recipe; only size variant changes. Same batch512/LR0.0006/AMP/EMA/data and max60/min16/dual patience12. No imported learned weights, foreign network or targets, test, automatic follow-on or publication. Profile full horizon under10h from original remaining allocation; never shorten epochs for admission.",
+  "window_bp": 600,
+  "recipe": "construct_4m",
+  "primary_target_validation": "artifacts/reg_context_pair_benchmark_v1/validation_own_pair.npz"
+}

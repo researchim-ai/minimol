@@ -1,0 +1,25 @@
+{
+  "control": {
+    "path": "artifacts/cds_reference_v1/control",
+    "report_sha256": "a50b17f437eb1eb9e28efc5d25d6bd666da4272552abec6791120c5c8f3d32ff"
+  },
+  "protocol": {
+    "path": "configs/research/cds_reference_protocol_v1.json",
+    "sha256": "60dc13401e05d6afa61e5b8bafe1910417ba2be08e1d52000c88a6badc0f63ab"
+  },
+  "runs": [
+    {
+      "path": "artifacts/cds_reference_v1/seed11",
+      "report_sha256": "e1e278a26fe923ab89a7f1c1c6472bfcd58f66b856109a68d3946139c9d37b51"
+    },
+    {
+      "path": "artifacts/cds_reference_v1/seed29",
+      "report_sha256": "e4e65eaba74ac581f25d980738863aa8612fdd83f65976f6b0e00b890bb29581"
+    },
+    {
+      "path": "artifacts/cds_reference_v1/seed47",
+      "report_sha256": "98605f1292577f50f725eb6cdb8b63866a3f14bd775ccf1e497126105180f3e1"
+    }
+  ],
+  "schema": "minimol_cds_assessment_request_v1"
+}

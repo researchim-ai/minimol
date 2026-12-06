@@ -1,0 +1,25 @@
+{
+  "batch": 32,
+  "data": "artifacts/retro_rank_v1/data_v2",
+  "data_report_sha256": "c977231f38a2b691a7d8208ddfda45edc297ba750e35dd2cd06bd3e238b324c8",
+  "epochs": 80,
+  "lr": 0.0003,
+  "min_epochs": 20,
+  "objective": "multi_positive_demonstration_mass_not_chemical_negative_labels",
+  "patience": 12,
+  "schema": "minimol_retro_rank_protocol_v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "selection": "validation_demonstration_nll",
+  "source": "data/raw/retroenv_runtime_v2",
+  "templates": "data/raw/retro_visible_templates_v1",
+  "weight_decay": 0.001,
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "automatic_publication": false,
+  "automatic_training": false,
+  "members": [
+    "Source Data/Fig 1C.csv",
+    "Source Data/Fig 1E.csv",
+    "Source Data/Fig S1.csv"
+  ],
+  "metadata": "artifacts/rna_new_source_review_v1/11398662.json",
+  "outcomes_allowed": false,
+  "pins": {
+    "artifacts/rna_new_source_review_v1/11398662.json": "bec0a159dcb696d02b5ccf921d040b2fca24ebdaaffc955c027c7e92dff1eed9",
+    "artifacts/rna_new_source_review_v1/archive_tail.bin": "832d92ceaa121a2b93fc4a7e7491bb3d0c8e1637390b0a290890f0a8ad0b5c7c",
+    "src/minimol/research_rna_castillo_source.py": "4781cdd3eb4283260724a9a49293bc7e28e9c38b54388d887eee19bc05e83dce",
+    "src/minimol/research_rna_context_headers.py": "024e84b32f6b01d91fe9c8bfef2cbda1e4d3d3da2cdd83cb3fa40d067158dd75"
+  },
+  "schema": "minimol_rna_context_header_protocol_v1",
+  "tail": "artifacts/rna_new_source_review_v1/archive_tail.bin",
+  "transfer_budget": 40000
+}

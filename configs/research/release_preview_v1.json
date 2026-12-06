@@ -1,0 +1,80 @@
+{
+  "schema": "minimol_release_preview_config_v1",
+  "bundles": [
+    {
+      "id": "solv-single",
+      "expert": "solv",
+      "path": "artifacts/solv_models_v1/export_single_agent_run/bundle",
+      "sha256": "6a4fc55346fef318afaeb8abd1c2b27c50a26a425134d52c73f7bf33ee5fcc34"
+    },
+    {
+      "id": "solv-ensemble",
+      "expert": "solv",
+      "path": "artifacts/solv_models_v1/export_ensemble_agent_run/bundle",
+      "sha256": "8adb5412fd66d7abaea8665b35793c057e92808884d61412c9af23a0b0f3cc7f"
+    },
+    {
+      "id": "bbb-single",
+      "expert": "bbb",
+      "path": "artifacts/b3db_models_v1/export_agent_run/bundle",
+      "sha256": "cf187ed132ea9db1385c91261f7947571d2e8f6bef07e2e696eaf391f4d40a16"
+    },
+    {
+      "id": "gb1-single",
+      "expert": "gb1",
+      "path": "artifacts/gb1_release_v1/single",
+      "sha256": "cab9e913b025d831b6fe96fbabe4d91237be8fc9ac69fda8f3b9acc8c6a8fafd"
+    },
+    {
+      "id": "gb1-ensemble",
+      "expert": "gb1",
+      "path": "artifacts/gb1_release_v1/ensemble",
+      "sha256": "84c3f985795d68f2704c7fa6c14c0c18f6c87a676e91316f8ebb73ba1056fab4"
+    }
+  ],
+  "assessments": {
+    "solv": {
+      "path": "artifacts/solv_models_v1/assessment_agent_run/assessment/report.json",
+      "sha256": "aa34991126839178ec4f125408d79c05cbaed4f8a4b10cfce6d1c329da7169c3"
+    },
+    "bbb": {
+      "path": "artifacts/b3db_models_v1/assessment/report.json",
+      "sha256": "733afe801986c5ef377875d99122bf7b27276082ab9df1d355f4bdb38686def5"
+    },
+    "gb1": {
+      "path": "artifacts/gb1_release_v1/assessment_agent_run/assessment/report.json",
+      "sha256": "87e415c7a3e4f5c0c5396c89fd9bafd566e5c7366981696c9c77f901e58d1cdf"
+    }
+  },
+  "documents": [
+    {
+      "path": "docs/Solv_Compact_Candidates_v1.md",
+      "sha256": "4e031aa8fc8763f183fcabbd6c5b306efab1dc2206ab9707bf431b76ae3ca6d8"
+    },
+    {
+      "path": "docs/B3DB_Compact_Candidates_v1.md",
+      "sha256": "3c0cbc88e104db6b479959215dc2fe69acd88fcfad69eb44eac1a86fc5d350ea"
+    },
+    {
+      "path": "docs/GB1_Compact_Candidates_v1.md",
+      "sha256": "2de49962987a36a618af1e4901fde063688df6a3d2e186542bf13a1fbafad3db"
+    },
+    {
+      "path": "docs/Release_Preview_v1.md",
+      "sha256": "26f157168d898cdc83e81afd2a272e234be13d3cba36fa992e3da84273c06260"
+    },
+    {
+      "path": "LICENSES/ProteinGym_GB1_Release_Review_v1.md",
+      "sha256": "db4654d114bb4b8ab8b058c8c04a49706e7c58ce1012d57e04c2ffbca9c5e2eb"
+    },
+    {
+      "path": "LICENSES/B3DB_Release_Source_Review_v1.md",
+      "sha256": "d5a38062e9e071b2409109065824ce5123ea616bbb28b4475c46fb34c263d915"
+    },
+    {
+      "path": "LICENSES/TDC_ADMET_Endpoint_Review_v1.md",
+      "sha256": "b7eb344cb488c5bc7da93c1a7e2c2d95204320a25d3872d5142fa989c6dcbf1e"
+    }
+  ],
+  "publication": false
+}

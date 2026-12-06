@@ -1,0 +1,10 @@
+{
+  "schema": "minimol_admet_continuous_export_v1",
+  "kind": "neural",
+  "sources": [
+    {
+      "run": "artifacts/solubility_pilot_v1/seed11_agent_run/model",
+      "report_sha256": "f7a858d8d1055588f2760a4e2c2d0d844471931113d04808e6bcc16cc67fb0bd"
+    }
+  ]
+}

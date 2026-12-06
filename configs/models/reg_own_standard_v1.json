@@ -1,0 +1,15 @@
+{
+  "schema": "minimol_own_standard_v1",
+  "model_id": "Minimol-Reg-Own-3.704M-v1",
+  "runtime_loader": "own_standard",
+  "checkpoint": "artifacts/reg_own_standard_export_v1/model.pt",
+  "sha256": "6bc88d8c0fd0cd7799a02964337a406be8bafd9876f98db969249b5b12012ad0",
+  "parameters": 3703733,
+  "forward_views": 3,
+  "published_malinois_component": false,
+  "clean_from_scratch": false,
+  "license_status": "LOCAL_USE",
+  "export_role": "EQUIVALENT_SOURCE_EXPORT_NO_NEW_QUALITY_GAIN",
+  "evidence": "artifacts/reg_own_ensemble_benchmark_v1/report.json",
+  "evidence_sha256": "21b0ef46ff9de9e87d4cbb66ad331e414aff144155ecb93c943c5a027c066f9b"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "minimol_admet_rank_export_v1",
+  "kind": "neural",
+  "sources": [
+    {
+      "run": "artifacts/microsome_rank_pilot_v1/seed11_agent_run/model",
+      "report_sha256": "84869b1e4a574ca415c6bd357d159eef13a4257a3b8793f7f4d8dd8f3d18a6a0"
+    },
+    {
+      "run": "artifacts/microsome_rank_pilot_v1/seed29_agent_run/model",
+      "report_sha256": "545c84661331b28cfb2cf01ea67f925ddbb19f8a88d78a0ab51f963fe9a77465"
+    },
+    {
+      "run": "artifacts/microsome_rank_pilot_v1/seed47_agent_run/model",
+      "report_sha256": "e871a838fad9cba4f8027bb86e4cc06fa9c859e2df5cb96e1a522cd0a419024e"
+    }
+  ]
+}

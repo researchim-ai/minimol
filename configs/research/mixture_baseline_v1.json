@@ -1,0 +1,14 @@
+{
+  "automatic_publication": false,
+  "data": "artifacts/mixture_data_v1/data",
+  "holdout_allowed": false,
+  "pins": {
+    "artifacts/mixture_data_v1/data/report.json": "871a182c575e914e3bfa0b7b249a9e73c8e7ac7cb18e83eb9d9a48afb27f1673",
+    "src/minimol/research_admet_continuous_checks.py": "b718aaddc8f0f7c951734d40ba0f3ccf5205c6502bbcfcbeea8f05454bcfcbad",
+    "src/minimol/research_lipo.py": "5c4ccf84f16da314dab0bb5804e5fcb96da785165ec5a6d6512a5879d2dbd382",
+    "src/minimol/research_mixture_baseline.py": "6bdd2ce058cff60258faa4d0e4989dd3379e547dd5e8a9f74fdc028d3247a1b2",
+    "src/minimol/research_mixture_data.py": "27f44cd0ec7a2e890d618cf385c0f181650c9aab2ec3cf11b9bae7fe1ab07cd7"
+  },
+  "recipe": "fixedRidge10+ET64depth16minleaf8maxfeatures.5seed11;35symmetric descriptors",
+  "schema": "minimol_mixture_baseline_config_v1"
+}

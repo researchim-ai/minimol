@@ -1,0 +1,10 @@
+{
+  "schema": "minimol_lipo_export_v1",
+  "kind": "ridge",
+  "sources": [
+    {
+      "run": "artifacts/lipo_pilot_v1/controls_agent_run/controls",
+      "report_sha256": "5a0ed3603fe3791f21c6a4e9c5e3186ab28fd828d1b11d99224099344836a3db"
+    }
+  ]
+}

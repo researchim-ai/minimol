@@ -1,0 +1,10 @@
+{
+  "epochs": 90,
+  "family": "reference",
+  "learning_rate": 5e-05,
+  "parent": "artifacts/rna_masked_v1/masked_optimus_47_agent_run/model",
+  "parent_checkpoint_sha256": "7c768ff9062d64053ad6b09564882e5dfa8817447c41574ed5ddb0a19be0c210",
+  "parent_report_sha256": "49c10138d340bbf1b587af0a8121e01adbc33814fddb8aeaad16be572d668608",
+  "schema_version": "minimol_rna_convergence_experiment_v1",
+  "seed": 47
+}

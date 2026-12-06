@@ -1,0 +1,490 @@
+{
+  "schema": "minimol_tdc_rights_policy_v1",
+  "reviewed_on": "2026-12-04",
+  "reviewer": "Primary-source terms review;operational interpretation,not legal warranty",
+  "archive": "data/raw/tdc_admet/admet_group.zip",
+  "archive_sha256": "bd0005246cb6f1672333c28ad202112a8bf071ab65d847848715030308faf1f1",
+  "evidence": [
+    {
+      "path": "artifacts/tdc_rights_review_v1/evidence/aqsoldb_author_metadata.txt",
+      "sha256": "67f973980907efbdf7ee35b3a58e37d7951540d50c9154d533a367636c113da4",
+      "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/OVHAW8"
+    },
+    {
+      "path": "artifacts/tdc_rights_review_v1/evidence/tdc_archive_metadata.txt",
+      "sha256": "108332dc203355b0a87dfb64d6f44292729a102dd4e2918aaa7a7be90df5aff6",
+      "url": "https://dataverse.harvard.edu/api/files/4426004/metadata"
+    },
+    {
+      "path": "artifacts/tdc_rights_review_v1/evidence/tdc_adme.txt",
+      "sha256": "c47f082e01633b970be181140c27c48893f2aea8d83660db7bb23de91be79903",
+      "url": "https://tdcommons.ai/single_pred_tasks/adme/"
+    },
+    {
+      "path": "artifacts/tdc_rights_review_v1/evidence/tdc_tox.txt",
+      "sha256": "b60096de20decee11f1bbaf9b5ce81dd2a6a7d5cdc3a8c0743181b2f1ca75112",
+      "url": "https://tdcommons.ai/single_pred_tasks/tox/"
+    },
+    {
+      "path": "artifacts/tdc_rights_review_v1/evidence/chembl_license.txt",
+      "sha256": "6f2c71c34181c5def5f89d693bf88483f9671a31ace610a197dbb49c17439317",
+      "url": "https://chembl.gitbook.io/chembl-interface-documentation/about"
+    },
+    {
+      "path": "artifacts/tdc_rights_review_v1/evidence/cc_by_legal.txt",
+      "sha256": "af85d252aa55c8ccc33d2a89f2e16b766a1868e634f1d0ba1d401ab69320eca2",
+      "url": "https://creativecommons.org/licenses/by/4.0/legalcode.en"
+    },
+    {
+      "path": "artifacts/tdc_rights_review_v1/evidence/aqsoldb_author_readme.txt",
+      "sha256": "b44a7cc192c794fc3d62eed41a49c540dfb0de59def4e8d89f31cf9c7a3c2c73",
+      "url": "https://raw.githubusercontent.com/mcsorkun/AqSolDB/master/README.md"
+    }
+  ],
+  "endpoints": [
+    {
+      "endpoint": "ames",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/tox/#ames-mutagenicity",
+      "metadata_bindings": [
+        "95379f8a1533b24473169c5953730afe383ac6189b131531a59094fd827e45bd",
+        "aca110e60d4d6fa227a2191f924dd1304217bf0a9ca90c09c8909deaccafaf4e"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    },
+    {
+      "endpoint": "bbb_martins",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#bbb-blood-brain-barrier-martins-et-al",
+      "metadata_bindings": [
+        "532b7719986c77d16521645d140d33fc0f50b682ffa6a6a8731a8d9a464a3c49",
+        "23e1e3ba986ad353b0e8b3f752a751339d917e8d093de882fa4aa3239e41f9ac"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    },
+    {
+      "endpoint": "bioavailability_ma",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#bioavailability-ma-et-al",
+      "metadata_bindings": [
+        "e0862e893056dfb05ef25175aeaf9d086f162ff8fbd2b6fd2725d22960f7ba01",
+        "0339d04cef484484d92f7258a0f8653404b8d14cc565aaaabba7b47202e2ebf8"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    },
+    {
+      "endpoint": "caco2_wang",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#caco-2-cell-effective-permeability-wang-et-al",
+      "metadata_bindings": [
+        "51d7bf6539a96dfaf39774ed94a87a803d241e2000ec8c3930992595bad7ee14",
+        "3aa9fa52b54c1c777af2346fd314dcb7a7afdef2ba9a23da41d484a149387271"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    },
+    {
+      "endpoint": "clearance_hepatocyte_az",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#clearance-astrazeneca",
+      "metadata_bindings": [
+        "87161025027e3d07cf43e288831a32e8123f146155f44622dfd7cceac4521978",
+        "aa34da73651ccfef1307f4c792c7ffbac349f98a22a5803683a931e4ac597be6"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    },
+    {
+      "endpoint": "clearance_microsome_az",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#clearance-astrazeneca",
+      "metadata_bindings": [
+        "e6d5bcbfc8efafa799cdaf59b38fbfb3fb68f18cf7f6de344709138bb36349ce",
+        "ae68ae6b34fc5a011c4abc4451616135e80047528aa9f2ebfb6a3a021384cb24"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    },
+    {
+      "endpoint": "cyp2c9_substrate_carbonmangels",
+      "training_allowed": true,
+      "evidence_level": "PUBLISHER_DATA_LICENSE_DECLARED",
+      "declared_data_license": "CC-BY-4.0",
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#cyp2c9-substrate-carbon-mangels-et-al",
+      "metadata_bindings": [
+        "2a17512f31be904f3862350eb79d03076692cb9e2275c61f6b98e11e39bb0f65",
+        "6cc11fbb33d9ffd11badb9b43898bc7d0d5d28745fdc7d32b23178e5e5f08364"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Explicit publisher dataset license;upstream provenance still matters for release"
+    },
+    {
+      "endpoint": "cyp2c9_veith",
+      "training_allowed": true,
+      "evidence_level": "PUBLISHER_DATA_LICENSE_DECLARED",
+      "declared_data_license": "CC-BY-4.0",
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#cyp-p450-2c9-inhibition-veith-et-al",
+      "metadata_bindings": [
+        "f939a582e55cda6a5c70f76144ed94e6886b9e896400e8853aab3b49453e155a",
+        "5187c64137339248d9a863e06d1abfb8dd5bcadaf5cab710196a29ab3abd7528"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Explicit publisher dataset license;upstream provenance still matters for release"
+    },
+    {
+      "endpoint": "cyp2d6_substrate_carbonmangels",
+      "training_allowed": true,
+      "evidence_level": "PUBLISHER_DATA_LICENSE_DECLARED",
+      "declared_data_license": "CC-BY-4.0",
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#cyp2d6-substrate-carbon-mangels-et-al",
+      "metadata_bindings": [
+        "a732a06fa06a3d24c4837664925573b2809f8e5897b54aaec8f8dbaa8a41e282",
+        "2ccca76c2d3bde926cb094ecd59e774b1220cf32d7914f952bdaecb6f5c43c45"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Explicit publisher dataset license;upstream provenance still matters for release"
+    },
+    {
+      "endpoint": "cyp2d6_veith",
+      "training_allowed": true,
+      "evidence_level": "PUBLISHER_DATA_LICENSE_DECLARED",
+      "declared_data_license": "CC-BY-4.0",
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#cyp-p450-2d6-inhibition-veith-et-al",
+      "metadata_bindings": [
+        "1c2528828a9482dce62565bbf7490934b1c5e54cae4dda9426c34749a48554f2",
+        "c8151cdc8bc66e93391b7174259266de50375ed31c7d79f293e0035aaae524e1"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Explicit publisher dataset license;upstream provenance still matters for release"
+    },
+    {
+      "endpoint": "cyp3a4_substrate_carbonmangels",
+      "training_allowed": true,
+      "evidence_level": "PUBLISHER_DATA_LICENSE_DECLARED",
+      "declared_data_license": "CC-BY-4.0",
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#cyp3a4-substrate-carbon-mangels-et-al",
+      "metadata_bindings": [
+        "1428cfab69b24f03e4f4a9e9c7696a5b9369c15ad912324eb0f73737c44e61bc",
+        "810c3ae31f7646f323274e3d2f0397fbec366f38682111b3ce7b748eb2e84b6b"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Explicit publisher dataset license;upstream provenance still matters for release"
+    },
+    {
+      "endpoint": "cyp3a4_veith",
+      "training_allowed": true,
+      "evidence_level": "PUBLISHER_DATA_LICENSE_DECLARED",
+      "declared_data_license": "CC-BY-4.0",
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#cyp-p450-3a4-inhibition-veith-et-al",
+      "metadata_bindings": [
+        "7a9f793f5886324427053cee4a2d7fb8c45f3061059aa1ffee82b5257784555a",
+        "0459618dbb61a9174033fb1c3de3f25d0b6c30fa6f0c34245cec0b6871f0cb0d"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Explicit publisher dataset license;upstream provenance still matters for release"
+    },
+    {
+      "endpoint": "dili",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/tox/#dili-drug-induced-liver-injury",
+      "metadata_bindings": [
+        "d679d53ff04969209bc5667aba4480f44f15f97ff1a0ba2a95f798329af2b60d",
+        "267faf58926e4d0715e1025831e91dc56f842794d4de12acbb8f49edadb70076"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    },
+    {
+      "endpoint": "half_life_obach",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#half-life-obach-et-al",
+      "metadata_bindings": [
+        "3a624db67deae6489fb6de70df0abf62d27966475b3b434075b10cea6e36c5f6",
+        "ab88afa9247ac4bcd04834a597b92594e651d2fd17de42e80bba1c908a3b7925"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    },
+    {
+      "endpoint": "herg",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/tox/#herg-blockers",
+      "metadata_bindings": [
+        "a287242b1191c35cc2c48b0fbf483aa10f3196d777f54cb2d3e4797dec132506",
+        "060d96da5607ff79800efc096fe355ff69b7dcb149a9585d48e906e4fc08061b"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    },
+    {
+      "endpoint": "hia_hou",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#hia-human-intestinal-absorption-hou-et-al",
+      "metadata_bindings": [
+        "db65972ff48df6a928ceceb4e7d04b75b54172e4af2cc9c273ef15ee8a78b50d",
+        "91c43ccdb3999ff34f838bcb50810e5a85f04fbaa39b3e03f7fd0d867e143321"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    },
+    {
+      "endpoint": "ld50_zhu",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/tox/#acute-toxicity-ld50",
+      "metadata_bindings": [
+        "d5580a8322738013e448a44cdab1b76d26a41e2a9d81e0e091df57817c0e9606",
+        "56d3a0730e0f27fb4ab7897a27ba58f2dfdf5c9182e47d6f43c01390ba4cc9fd"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    },
+    {
+      "endpoint": "lipophilicity_astrazeneca",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#lipophilicity-astrazeneca",
+      "metadata_bindings": [
+        "dbcb52572a09e68c1ad4c116e9591d68f8bc9a74fec1859bd31a8bda2af379af",
+        "3c6be5a0613ab09926db11bab780dc9803143b20e82cd8349d6ea167a051b468"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    },
+    {
+      "endpoint": "pgp_broccatelli",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#pgp-p-glycoprotein-inhibition-broccatelli-et-al",
+      "metadata_bindings": [
+        "fc4c164a8afbe3f1001a8d2573ecf4a5b5c188fe18821499358cd8b8d9518b0e",
+        "169d7d4133aaf760315d795a58266568cf46bc43b80fafcec118fc13d05201d5"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    },
+    {
+      "endpoint": "ppbr_az",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#ppbr-plasma-protein-binding-rate-astrazeneca",
+      "metadata_bindings": [
+        "cda8f2d036095f4c4fd72c744db8431160e73d4f08343a1df83a43db493d20de",
+        "0719420289bb266c94f7dbd6c90ff25f694dd5e44debaebf4e42a2127ef4aeb7"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    },
+    {
+      "endpoint": "solubility_aqsoldb",
+      "training_allowed": true,
+      "evidence_level": "UPSTREAM_AND_PUBLISHER_DECLARED",
+      "declared_data_license": "CC-BY-4.0",
+      "upstream_data_license": "CC0-1.0",
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#solubility-aqsoldb",
+      "metadata_bindings": [
+        "c13092c38461c6e3bd0c015c55202c593dd94a459daa82da43ca9aba3c623415",
+        "bf71462e7019735827b146be87baca4701db78f5a46854356b34e33420164938"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Explicit publisher dataset license;upstream provenance still matters for release"
+    },
+    {
+      "endpoint": "vdss_lombardo",
+      "training_allowed": false,
+      "evidence_level": "AMBIGUOUS_PUBLISHER_NOTICE",
+      "declared_data_license": null,
+      "upstream_data_license": null,
+      "publisher_url": "https://tdcommons.ai/single_pred_tasks/adme/#vdss-volumn-of-distribution-at-steady-state-lombardo-et-al",
+      "metadata_bindings": [
+        "94f9118a466c86ffb76ccd101b426d078b4f9af44e262e9002f8882b4eb76530",
+        "9c23eb66074247881487ffd46daefa0bfaf275264dd00813427dd0002aff9420"
+      ],
+      "obligations": [
+        "cite original dataset/study and TDC",
+        "retain license link and indicate preprocessing changes",
+        "do not imply endorsement"
+      ],
+      "weight_release_review_required": true,
+      "automatic_publication": false,
+      "reason": "Mixed unspecified/CC-BY page notice;local cache alone does not establish grant"
+    }
+  ],
+  "local_use_is_license_grant": false,
+  "software_license_covers_dataset": false,
+  "publication_granted_by_this_policy": false,
+  "scope": "Known reviewed local TDC dataset metadata only;publisher-declared grants permit local training with attribution. Ambiguous notices need clarification;no inference of past illegality."
+}

@@ -1,0 +1,86 @@
+{
+  "automatic_publication": false,
+  "bundles": [
+    {
+      "id": "solv-single",
+      "source_manifest_sha256": "6a4fc55346fef318afaeb8abd1c2b27c50a26a425134d52c73f7bf33ee5fcc34",
+      "tensors": {
+        "seed11.pt": "b20003eb398986b4a74b127f2c3244c95c004bf34948ccd0b2d88280a7535e55"
+      }
+    },
+    {
+      "id": "solv-ensemble",
+      "source_manifest_sha256": "8adb5412fd66d7abaea8665b35793c057e92808884d61412c9af23a0b0f3cc7f",
+      "tensors": {
+        "seed11.pt": "b20003eb398986b4a74b127f2c3244c95c004bf34948ccd0b2d88280a7535e55",
+        "seed29.pt": "11b9ad40f08213c86051f049b54a6d176aa822ac470c8d2320e2de8654a09cba",
+        "seed47.pt": "315a1e3f09bd3eae3119db8b06a519757b5e3511481020e63992bbb655357dc4"
+      }
+    },
+    {
+      "id": "bbb-single",
+      "source_manifest_sha256": "cf187ed132ea9db1385c91261f7947571d2e8f6bef07e2e696eaf391f4d40a16",
+      "tensors": {
+        "weights.pt": "1c120e4653f57e052dc27018ff2e662fb8905f9fb1e5f57cdae9b085899e2cad"
+      }
+    },
+    {
+      "id": "gb1-single",
+      "source_manifest_sha256": "da0c9f99291b0e9f2feadd1d18f2e509c01e2fa42dd085d6641e6242037e8c89",
+      "tensors": {
+        "seed11.pt": "944308b806d7816e98fda8392c7555786da21d9577d4c7d17a9a00ef44ae72ef"
+      }
+    },
+    {
+      "id": "gb1-ensemble",
+      "source_manifest_sha256": "15fc1e2ceffd17ee9dc480b90ed35fa52a71d005576fe0e2fd577daf7491b083",
+      "tensors": {
+        "seed11.pt": "944308b806d7816e98fda8392c7555786da21d9577d4c7d17a9a00ef44ae72ef",
+        "seed29.pt": "0e3e59209ec142fca9658e841f4bff1245a426658e038cd0df00d0f434dde486",
+        "seed47.pt": "218fcd19e4fc9f40ef491a0baffa14ee3850857e50cab483acd39fd5a7fdfa82"
+      }
+    },
+    {
+      "id": "solv-context-research",
+      "quality_status": "NEGATIVE_HOLDOUT_NOT_RELEASE_SELECTED",
+      "source_manifest_sha256": "119de49478222a0d47939ead51817db5235462ce18555fd3173ecc992699ad6a",
+      "source_notices": "LICENSES/BigSolDB22_Source_Review_v1.md",
+      "tensors": {
+        "seed11.pt": "2cd3f878cd86006454e01659ae73c8c610bca6d3b956113281960e5f00ac1cf6",
+        "seed29.pt": "26de6f53fe41896107e4be151253e7fb38afad1273db2eac244b8e5fedf386d6",
+        "seed47.pt": "e3bef796c5b788022415c69c28383f2e77c61954f4eb58323296719240c8ce8b"
+      }
+    },
+    {
+      "id": "solv-context-cv-research",
+      "quality_status": "TRAIN_ONLY_CV_SELECTED_NO_NEW_INDEPENDENT_ASSESSMENT",
+      "source_manifest_sha256": "e3687b2fc5fc5f84dd8bc9267179e2194f357344a7cb818529e3a6e2996148d5",
+      "source_notices": "LICENSES/BigSolDB22_Source_Review_v1.md",
+      "tensors": {
+        "seed11.pt": "4a3f35c234838da1b287c3f1f13411cc104aa044eb0b75858b4000184e1fc557",
+        "seed29.pt": "43e86d0e06d7df27d36c8bae5de2074d2bf05a3f12910bf2bc4e0e541ec2bdf4"
+      }
+    },
+    {
+      "id": "mixture-symmetric-research",
+      "quality_status": "NEGATIVE_DEVELOPMENT_GATE_NOT_RELEASE_SELECTED",
+      "source_manifest_sha256": "eb33950b9a18442da3416c4c72265e95b80a3d169dce7508f1d8f08bec91d5a6",
+      "source_notices": "LICENSES/MixtureSolDB_Source_Review_v1.md",
+      "tensors": {
+        "seed11.pt": "408eab5c84eb2905ff9ecb896a1a9c9cc0b1dea2f56e3994296c7821f347e395",
+        "seed29.pt": "1eaac4c89a796b2d42683df4a0085850b148ffac8417983201a234303608de98"
+      }
+    }
+  ],
+  "decision_basis": "Explicit project-owner choice in this conversation",
+  "default_license": "Apache-2.0",
+  "license_file": "LICENSE-WEIGHTS",
+  "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "notice_file": "WEIGHTS_NOTICE.md",
+  "notice_sha256": "cf925dd559a5811c1b69122bf40e0758b24a59a0f67381ac46dcb6e064228cd8",
+  "previous_policy": "configs/rights/model_weights_v3.json",
+  "schema": "minimol_own_weight_license_policy_v1",
+  "scope": "own trained tensors;listed reviewed candidates;no third-party data/code/baseweight relicensing",
+  "source_notices": "docs/Model_Release_Notices_v1.md",
+  "source_notices_sha256": "e39fc2ca6f354550715539daddc8136b6e39cf0b64829e90159028f6ec6f3daf"
+}

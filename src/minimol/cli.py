@@ -196,7 +196,7 @@ def cmd_tiny_screen(args) -> int:
 
     write_inner_split_v2(Path(args.data), Path(args.split))
     recipes = tuple(args.recipe) if args.recipe else FACTORIAL
-    run_screen(Path(args.data), Path(args.split), Path(args.out), recipes=recipes, epochs=args.epochs, patience=args.patience, seed=args.seed)
+    run_screen(Path(args.data), Path(args.split), Path(args.out), recipes=recipes, epochs=args.epochs, patience=args.patience, seed=args.seed, resume=getattr(args, 'resume', False))
     return 0
 
 
@@ -467,7 +467,12 @@ def cmd_serve(args) -> int:
     if getattr(args, "decide_run", None):
         from minimol.decide import RegDecider
         decider = RegDecider.load(args.decide_run, backend=args.decide_backend)
-    app = create_app(decider=decider, reg=reg, cds=cds, token=args.token, rate_limit_per_minute=args.rate_limit)
+    decision_model = None
+    if getattr(args, 'decision_run', None):
+        from minimol.decision_runtime import DecisionModel
+
+        decision_model = DecisionModel.load(args.decision_run, device=args.decision_device, calibration=args.decision_calibration)
+    app = create_app(decision_model=decision_model, decider=decider, reg=reg, cds=cds, token=args.token, rate_limit_per_minute=args.rate_limit)
     uvicorn.run(app, host=args.host, port=args.port)
     return 0
 
@@ -583,6 +588,7 @@ def build_parser() -> argparse.ArgumentParser:
     tiny.add_argument("--epochs", type=int, default=20)
     tiny.add_argument("--patience", type=int, default=5)
     tiny.add_argument("--seed", type=int, default=11)
+    tiny.add_argument("--resume", action="store_true", help="Resume only checkpoints with matching data/split/code and epoch-boundary state")
     tiny.set_defaults(func=cmd_tiny_screen)
     rank = train_sub.add_parser("rank")
     rank.add_argument("--config")
@@ -711,6 +717,9 @@ def build_parser() -> argparse.ArgumentParser:
     release.set_defaults(func=cmd_release)
 
     serve = sub.add_parser("serve")
+    serve.add_argument("--decision-run")
+    serve.add_argument("--decision-device", default="cpu")
+    serve.add_argument("--decision-calibration")
     serve.add_argument("--decide-run")
     serve.add_argument("--decide-backend", choices=["trained", "calibrated_regression"], default="calibrated_regression")
     serve.add_argument("--host", default="127.0.0.1")

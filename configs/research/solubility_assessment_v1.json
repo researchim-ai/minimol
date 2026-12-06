@@ -1,0 +1,39 @@
+{
+  "schema": "minimol_admet_continuous_assessment_config_v1",
+  "models": [
+    {
+      "run": "artifacts/solubility_pilot_v1/seed11_agent_run/model",
+      "report_sha256": "f7a858d8d1055588f2760a4e2c2d0d844471931113d04808e6bcc16cc67fb0bd"
+    },
+    {
+      "run": "artifacts/solubility_pilot_v1/seed29_agent_run/model",
+      "report_sha256": "e29882011dea2865fe7c7ca0b1a508c7ee765bc3f68e2688336ac06beebf740e"
+    },
+    {
+      "run": "artifacts/solubility_pilot_v1/seed47_agent_run/model",
+      "report_sha256": "54736f6fc23b297747572aed6d416de64480e449e1c63d705011b66d44bc407d"
+    }
+  ],
+  "controls": {
+    "run": "artifacts/solubility_pilot_v1/controls_recovered_agent_run_v2/controls",
+    "report_sha256": "e1fb10a6b4c4befe6a9d2298a6e5e60548549e0ca842ed2c7494575ccba538f8"
+  },
+  "bundles": {
+    "single": {
+      "run": "artifacts/solubility_pilot_v1/bundle_single_agent_run/bundle",
+      "report_sha256": "1bab908d7edc5f4de7b2b48100903580e6be7a05a61dd0cd8f9d33af788ef861"
+    },
+    "ensemble": {
+      "run": "artifacts/solubility_pilot_v1/bundle_ensemble_agent_run/bundle",
+      "report_sha256": "f00e98b81006c2c80a91a2d14daae007e2a75bb5fe9ef6172f5be00a00cdf2ee"
+    },
+    "ridge": {
+      "run": "artifacts/solubility_pilot_v1/bundle_ridge_agent_run/bundle",
+      "report_sha256": "60145217ad5d5113fb90c7fd68eb012ee546bc40e47e4a46d9d8e80639d54e53"
+    },
+    "extra_trees": {
+      "run": "artifacts/solubility_pilot_v1/bundle_extra_trees_agent_run/bundle",
+      "report_sha256": "77870aee9920faebda5ddb3a9a35ecaa6f921a774049cf28f3719ca72581a54b"
+    }
+  }
+}

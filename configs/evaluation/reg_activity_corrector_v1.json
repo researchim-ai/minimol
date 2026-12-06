@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "cache": "data/processed/malinois_full_author_v1",
+  "initialization": "artifacts/reg_readout_probe_v1/summary/candidate.pt",
+  "initialization_sha256": "469dbdf1782d2c2d1874272786487bf34b9ea2c7264a078e50b7598be66f5105",
+  "data_sha256": "2c6e3a2dc8ef8ad0fef998d997aa97e191e7d5afba135444a76b630f88d22b2b",
+  "baseline_mae": 0.4005653133587731,
+  "remaining_at_creation": 2380.048470731999
+}

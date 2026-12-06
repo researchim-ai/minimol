@@ -1,0 +1,31 @@
+{
+  "automatic_publication": false,
+  "epochs": 90,
+  "fresh_protocol": "configs/research/rna_castillo_fresh_training_v1.json",
+  "future_test_open_now": false,
+  "matched_update_budget": false,
+  "maximum_additional_fit_seconds_per_seed": 180,
+  "no_lr_or_architecture_search": true,
+  "parents": {
+    "11": "artifacts/rna_castillo_train_v1/gated37k_seed11_chunk0/model",
+    "29": "artifacts/rna_castillo_train_v1/gated37k_seed29_chunk0/model",
+    "47": "artifacts/rna_castillo_train_v1/gated37k_seed47_chunk0/model"
+  },
+  "pins": {
+    "artifacts/rna_castillo_train_v1/gated37k_seed11_chunk0/model/report.json": "8fdff222e4b283928191749ff6be15126ca1d3f761b1a4b78dbc0f6baca3cc2f",
+    "artifacts/rna_castillo_train_v1/gated37k_seed29_chunk0/model/report.json": "e8f57f8986412fc21a80e4387ef22e3cd5d798b53dcef23f30353382923dbc3e",
+    "artifacts/rna_castillo_train_v1/gated37k_seed47_chunk0/model/report.json": "1190457605427ef191d8a0a98dd7416977e7672a58649334da43f19d07c25f62",
+    "artifacts/rna_castillo_train_v1/verify_agent_run/verification/report.json": "69ded0bbbf578288de6e3e716ca0e1320c9511e5c5890e18a591643c3161050a",
+    "configs/research/rna_castillo_fresh_training_v1.json": "066b5f6ed01d94866e1c9c089f853b45a3acaa4e1f767e3ed2f9afd9321dfeba",
+    "src/minimol/research_rna_castillo_continue.py": "8df797503038b6c02b7b65b80997c246dc384299cf1ba88700dedd6024c6d833"
+  },
+  "reason": "all compact best epochs29/30;reference best10..12;validation-only bounded convergence check before futuretest",
+  "reference_budget_epochs": 30,
+  "schema": "minimol_rna_castillo_continuation_protocol_v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "selection": "lowest complete epoch validation MAE over retained1..90,all seeds reported"
+}

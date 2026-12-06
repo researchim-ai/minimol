@@ -1,0 +1,20 @@
+{
+  "schema": "minimol_rna_bundle_export_v1",
+  "members": [
+    {
+      "path": "artifacts/rna_pretrained_v1/gated63k_11_agent_run/model",
+      "seed": 11,
+      "report_sha256": "94025cc0b8c6f1ed1837adb3c34b9190891de7de79e1551138cc36a72aaa6138"
+    },
+    {
+      "path": "artifacts/rna_pretrained_v1/gated63k_29_agent_run/model",
+      "seed": 29,
+      "report_sha256": "0186844ac43d3e14ee91034cdfc6fa84f0b8af94935ff5e7ad6a288a57d629b9"
+    },
+    {
+      "path": "artifacts/rna_pretrained_v1/gated63k_47_agent_run/model",
+      "seed": 47,
+      "report_sha256": "69c5af171fd2464ca99c3d6cd07efaa96c42150be55f574d29fe47d8e1269fab"
+    }
+  ]
+}

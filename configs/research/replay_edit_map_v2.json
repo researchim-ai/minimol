@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "path": "data/processed/satmut_decision_v1/variants.parquet",
+    "sha256": "0e7687c0ee8a7237f627878cd458d11c5d35b39954aa539aac314579d3490dd9"
+  },
+  "model_report_sha256": "8c0aea6bb19230eecb2a8f8cea85e3356fb481b89c84352c6f42dfe79f13e16a",
+  "predictions": {
+    "path": "artifacts/satmut_edits_v1/map/test_predictions.npz",
+    "sha256": "7380ff1e865ef74a5d9e5d1fb6a1734f3bc9325e12b460d766118a287ca0fbee"
+  },
+  "schema": "minimol_historical_prediction_replay_v1"
+}

@@ -1,0 +1,326 @@
+{
+  "actor_required": false,
+  "completed": [
+    {
+      "data": "artifacts/rna_variable_v1/prepare_agent_run/data",
+      "human_transfer": 3431,
+      "id": "rna-variable-length-review",
+      "model_trained": false,
+      "random_test": 5586,
+      "random_train": 45027,
+      "random_validation": 5558,
+      "report_sha256": "8cc028f16a44588304d5c889feaeaa71251bfb8338cdd7201706ffefc4d59c1c",
+      "source_gene_ids_available": false,
+      "status": "COMPLETED_WITH_COVERAGE_AND_GENE_LIMITATIONS"
+    },
+    {
+      "epochs": 30,
+      "evidence": "artifacts/rna_masked_v1/series_card.json",
+      "evidence_sha256": "ee6cee21652443bdbbf1f7be2c7b0bc38849a2a1cf40fe64268ac9ad57b0ae8b",
+      "id": "rna-variable-compact-trainer",
+      "models": 6,
+      "parameters": {
+        "masked_gated": 30081,
+        "masked_optimus": 714681
+      },
+      "primary_criterion_passed": false,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "status": "COMPLETE_NEGATIVE_QUALITY_RESULT",
+      "test_mean_mae": {
+        "masked_gated": 0.502400892447513,
+        "masked_optimus": 0.39985444023735733
+      }
+    },
+    {
+      "additional_parameters": 1600,
+      "all_pairs_lower_mae": true,
+      "control_mean_mae": 0.48802179634393833,
+      "evidence": "artifacts/rna_readout_v1/summarize_agent_run/summary/series_card.json",
+      "evidence_sha256": "9b727a8cf1e200da21a716e4ab0d265d28dcab43c2bc0e502cc964e230f48671",
+      "heldout_labels_parsed_this_stage": false,
+      "human_labels_parsed_this_stage": false,
+      "id": "rna-readout-controlled-development",
+      "parameters": 31681,
+      "reference_mean_mae": 0.3964617319872381,
+      "relative_mean_mae_gain": 0.146360954289376,
+      "status": "COMPLETED_DEVELOPMENT_GAIN",
+      "validation_mean_mae": 0.416594460517024
+    },
+    {
+      "id": "rna-readout-convergence-development",
+      "maskedgn90_mean_mae": 0.41998142975190683,
+      "matrix": "artifacts/rna_convergence_v1/summary_agent_run/summary/report.json",
+      "new_trajectories": 12,
+      "projected90_mean_mae": 0.4096624187528139,
+      "reference_mean_mae": 0.3964617319872381,
+      "status": "NEGATIVE_QUALITY_CONTROLS_PRESERVED"
+    },
+    {
+      "evidence": "artifacts/rna_pretrained_v1/benchmark_card.json",
+      "human_single_gain": 0.03898764425243195,
+      "id": "rna-pretrained-variable-recipe",
+      "prior_test_already_viewed": true,
+      "publication": false,
+      "randomtest_single_gain": 0.033609363994097086,
+      "reference_parameters": 714681,
+      "single_parameters": 62753,
+      "source_train_rows": 239887,
+      "status": "MAE_WIN_MATCHED_LOCAL_REFERENCE",
+      "target_train_rows": 45027
+    },
+    {
+      "evidence": "artifacts/rna_inference_v1/isolated_parity.json",
+      "id": "rna-local-inference-packages",
+      "new_training": false,
+      "publication": false,
+      "status": "COMPLETE_SINGLE_AND_FIXED_ENSEMBLE"
+    },
+    {
+      "evidence": "artifacts/model_recovery_v1/tox21_reuse.json",
+      "id": "tox21-native-reuse",
+      "status": "COMPLETE_NATIVE_CHECK_NOT_NEW_QUALITY_EVAL"
+    },
+    {
+      "actor_required": false,
+      "evidence": "artifacts/research_sessions_v1/acceptance.json",
+      "id": "research-session-layer",
+      "status": "COMPLETE_TWO_REAL_WORKFLOWS_AND_RESUME"
+    },
+    {
+      "evidence": "artifacts/model_recovery_v2/replay_summary.json",
+      "id": "historical-edit-lentimpra-recovery",
+      "new_training": false,
+      "previous_cpu_mismatches_preserved": true,
+      "status": "COMPLETE_3_WEIGHT_EXPORTS_AND_ORIGINAL_GPU_MODE_REPLAY"
+    },
+    {
+      "ensemble_parameters": 57219,
+      "evidence": "artifacts/protein_gb1_v1/assessment/report.json",
+      "heldout_protein": false,
+      "id": "protein-first-measured-model",
+      "official_cv": false,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 19073,
+      "status": "COMPLETE_SINGLE_PROTEIN_BLOCKED_CONTEXT_PILOT"
+    },
+    {
+      "ensemble_parameters": 117894,
+      "evidence": "artifacts/cds_reference_v1/assessment/report.json",
+      "full_gene_finder": false,
+      "id": "cds-real-genomes",
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 39298,
+      "source_genomes": 2,
+      "status": "COMPLETE_REAL_REFERENCE_ANNOTATION_PILOT",
+      "teacher_used": false
+    },
+    {
+      "ensemble_parameters": 1442307,
+      "evidence": "artifacts/davis_pilot_v1/bind/assessment/report.json",
+      "exact_test_MAE": 1.0242856025413964,
+      "id": "bind-measured-multitarget",
+      "publication": false,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 480769,
+      "status": "COMPLETE_NEGATIVE_EXACT_MAE"
+    },
+    {
+      "ensemble_parameters": 809184,
+      "evidence": "artifacts/davis_pilot_v1/precision/assessment/report.json",
+      "exact_test_MAE": 0.5033515114108807,
+      "id": "precision-wt-mutant",
+      "publication": false,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 269728,
+      "status": "COMPLETE_NARROW_ZERO_CONTROL_WIN"
+    },
+    {
+      "ensemble_parameters": 432387,
+      "evidence": "artifacts/assay_rank_v1/assessment/report.json",
+      "id": "assay-rank-three-assay-pilot",
+      "independent_test_pools": 23,
+      "linear_parameters": 3075,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "single_parameters": 144129,
+      "status": "COMPLETE_NEURAL_AND_LINEAR_WITH_NO_CONFIRMED_NEURAL_WIN",
+      "test_queries": 920
+    },
+    {
+      "base_parameters": 494032768,
+      "development_examples": 128,
+      "evidence": "artifacts/research_sft_pilot_v2/binary_quality_v1.json",
+      "id": "real-llm-lora-and-gpu-agent-backend",
+      "lora_parameters": 540672,
+      "primary_generation_evidence": "artifacts/research_sft_pilot_v2/quality_summary_v3.json",
+      "publication": false,
+      "status": "COMPLETE_BINARY_DEVELOPMENT_GAIN_FREE_GENERATION_NO_GO",
+      "steps": 160,
+      "test_labels_read": false,
+      "total_parameters": 494573440,
+      "unique_train_examples": 192
+    }
+  ],
+  "coverage": "configs/hub/model_coverage_v6.json",
+  "publication": false,
+  "schema": "minimol_bio_followup_plan_v10",
+  "scored_benchmarks_may_be_retuned": false,
+  "status": "ASSAY_RANK_AND_REAL_LORA_PILOT_COMPLETE_WITH_QUALITY_LIMITS_NOT_ALL_SCOPE_COMPLETE",
+  "tasks": [
+    {
+      "actions": [
+        "Keep existing weights fixed; no retuning on previously scored randomtest/human.",
+        "Find genuinely new measured compatible UTR/MRL endpoint and context; review source-specific terms and authentic family IDs.",
+        "Seal cohort and primary metric before one evaluation; no selection/calibration on its labels."
+      ],
+      "automatic_publication": false,
+      "id": "rna-fresh-independent-validation",
+      "phase": "REVIEWED_MATCHING_SOURCE_REQUIRED",
+      "priority": 1
+    },
+    {
+      "actions": [
+        "Recover pinned original official test for one endpoint; do not score a quarantined/changed test as official.",
+        "Remove conflicting TRAIN rows; preserve audited and official protocols separately.",
+        "Restore the true primary metric; train any new candidate only after dataset/protocol/code identities and bounded budget are frozen."
+      ],
+      "automatic_publication": false,
+      "id": "admet-canonical-evaluation-repair",
+      "phase": "ORIGINAL_SOURCE_AND_METRIC_AUDIT_REQUIRED",
+      "priority": 2
+    },
+    {
+      "actions": [
+        "Use recovered model routes; preserve the one-seed and assay/family limitations.",
+        "Check zero-effect/utility controls for Edit and matched context controls for lentiMPRA.",
+        "Predeclare bounded multiseed confirmation before fitting; do not repeat already-scored test-based selection."
+      ],
+      "automatic_publication": false,
+      "id": "edit-lentimpra-confirmation",
+      "phase": "FIXED_TRAINING_AND_INDEPENDENT_EVALUATION_PROTOCOL_REQUIRED",
+      "priority": 3
+    },
+    {
+      "actions": [
+        "Preserve failed fusion exactMAE and all fixedseeds;do not select/tune against scored test.",
+        "Use TRAIN/development to examine censor weighting/context encoder;include protein-only and strong matched controls.",
+        "Review independent measured source/version/assays and rights;freeze new assessment before next fits."
+      ],
+      "automatic_publication": false,
+      "id": "bind-quality-and-new-cohort",
+      "phase": "TRAIN_DEV_DIAGNOSTIC_THEN_NEW_FROZEN_HOLDOUT",
+      "priority": 5
+    },
+    {
+      "actions": [
+        "Implement deterministic complete-route verifier and fixed-budget search baseline.",
+        "Create train-only option labels and family split; censored unexplored alternatives remain unknown.",
+        "Freeze 1.4M prototype recipe and compare supervised model at identical options/search budget; no actor or REINFORCE requirement."
+      ],
+      "automatic_publication": false,
+      "id": "retro-rank-supervised",
+      "phase": "SEARCH_VERIFIER_AND_TRAIN_ONLY_LABELS_REQUIRED",
+      "priority": 7
+    },
+    {
+      "actions": [
+        "Preserve zero-control improvement and inconclusive mutation-mean comparison;do not pick seed from test.",
+        "Acquire additional exactly matched assay/mutation context with reviewed rights;no synthetic biological labels.",
+        "Freeze leave-mutation/target evaluation and stronger controls before new fitting."
+      ],
+      "automatic_publication": false,
+      "id": "precision-broader-transfer",
+      "phase": "NEW_MEASURED_CONTEXTS_AND_PREDECLARED_TRANSFER",
+      "priority": 8
+    },
+    {
+      "actions": [
+        "Preserve allthree seeds,matchedlinearcontrol and current scored test;do not optimizeagainstthatheldout.",
+        "Review further measured objectives,missing-panel/querytransfer scopes and label/utility provenance.",
+        "Predeclare new cohorts and matched stronger controls;posterior safety/experimental preference claims require actual corresponding labels."
+      ],
+      "automatic_publication": false,
+      "id": "candidate-multiobjective-rank",
+      "phase": "FIRST_THREE_ASSAY_PILOT_COMPLETE_BROADER_SCOPE_PENDING",
+      "priority": 9
+    },
+    {
+      "actions": [
+        "Preserve160stepfit/native reload/allfailedfreegeneration receipts;do not call secondary response-set likelihood a repaired generator.",
+        "Use more reviewed TRAIN exposure/appropriate completion objective;freeze new assessment before changes.",
+        "Compare exacttaskquality with priors/matchedML and independent studies;QLoRA/DDP not implemented;public release separate."
+      ],
+      "automatic_publication": false,
+      "id": "bio-llm-adaptation",
+      "phase": "BINARY_PILOT_POINT_GAIN_FREE_GENERATION_AND_INDEPENDENT_QUALITY_PENDING",
+      "priority": 10
+    },
+    {
+      "actions": [
+        "Select a concrete biological imaging endpoint and reviewed image/measurement pairs.",
+        "Pin image/entity IDs, preprocessing and entity-level split; implement a backend matching existing contracts.",
+        "Run bounded pilot and compare untuned/image-only controls; do not use arbitrary web images as measured labels."
+      ],
+      "automatic_publication": false,
+      "id": "bio-vlm-backend-and-pilot",
+      "phase": "REVIEWED_PAIRED_IMAGE_DATA_REQUIRED",
+      "priority": 11
+    },
+    {
+      "actions": [
+        "Keep all existing weights/data local under current terms.",
+        "After scientific checks, prepare attribution, cards, dependency/runtime measurements and reviewed release files.",
+        "Public upload is a separate explicit action, not an automatic job."
+      ],
+      "automatic_publication": false,
+      "id": "publication",
+      "phase": "SOURCE_SPECIFIC_RIGHTS_AND_RELEASE_REVIEW_REQUIRED",
+      "priority": 12
+    },
+    {
+      "actions": [
+        "Preserve all current GB1 seeds and fixed mean;do not retune on its scored test.",
+        "Select new measured nonclinical protein assays and family-aware transfer,not another split relabelled as heldout protein.",
+        "Compare stronger matched task-specific controls before any broader/SOTA claim."
+      ],
+      "automatic_publication": false,
+      "id": "protein-broader-transfer",
+      "phase": "ADDITIONAL_ASSAY_SOURCE_REVIEW_AND_NEW_PROTOCOL",
+      "priority": 13
+    },
+    {
+      "actions": [
+        "Preserve current Bacillus weights,validation choices and transfer labels;no test-based threshold/architecture search.",
+        "Review new genomes/clades and sequence-homology transfer protocol.",
+        "Add boundary/decoding metrics and matched established gene-finder controls before claiming full annotation or Carbon-A superiority."
+      ],
+      "automatic_publication": false,
+      "id": "cds-broader-genome-and-decoding",
+      "phase": "ADDITIONAL_REFERENCE_AND_HOMOLOGY_REVIEW_REQUIRED",
+      "priority": 14
+    }
+  ]
+}

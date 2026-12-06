@@ -1,0 +1,32 @@
+{
+  "linear_models": [
+    {
+      "path": "artifacts/retro_rank_v1/linear_seed11",
+      "report_sha256": "a877847ae3027b9c1721c4b24e3b9bdca39530be3653e2b94d3d3b7cd6c6d6b2"
+    },
+    {
+      "path": "artifacts/retro_rank_v1/linear_seed29",
+      "report_sha256": "f62056293aab183af4470fc5e62a7aae64b534462dd2c96dd24046fefd07bd85"
+    },
+    {
+      "path": "artifacts/retro_rank_v1/linear_seed47",
+      "report_sha256": "864dd3bd578368f65c4a81ffae0ef64e1409c8f8a9a47d6237bd91d42ce814c1"
+    }
+  ],
+  "models": [
+    {
+      "path": "artifacts/retro_rank_v1/retro_rank_seed11",
+      "report_sha256": "f3bf5f673b2f8b1d429a808f68ee3ae82f91e66409276fcfa0b7e570a2926fa3"
+    },
+    {
+      "path": "artifacts/retro_rank_v1/retro_rank_seed29",
+      "report_sha256": "18ed9a7b317e6d0e2bbf9fab9f007705ac7057e9bd5e263da5dcd2e692d5bd13"
+    },
+    {
+      "path": "artifacts/retro_rank_v1/retro_rank_seed47",
+      "report_sha256": "92c1e5635192cba85730f2ded0749a2159140b9b58f86886428a0dbc7c97e6c6"
+    }
+  ],
+  "protocol": "configs/research/retro_rank_protocol_v1.json",
+  "schema": "minimol_retro_demonstration_assessment_v1"
+}

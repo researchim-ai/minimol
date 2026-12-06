@@ -1,0 +1,56 @@
+{
+  "batch": 1024,
+  "controls": [
+    {
+      "path": "artifacts/rna_masked_v1/masked_gated_11_agent_run/model",
+      "sha256": "662b9bd12ed5881f91d36bdccaa8d7da6d2821b53d269bc37d5174ce8146882b"
+    },
+    {
+      "path": "artifacts/rna_masked_v1/masked_gated_29_agent_run/model",
+      "sha256": "f8f5c80905dd6a36f792aaa04403c554ea59b952c3fee05e05b7e489dc50dc74"
+    },
+    {
+      "path": "artifacts/rna_masked_v1/masked_gated_47_agent_run/model",
+      "sha256": "c90f9dd41f86dc49c8a34d4f01e863d5c26edd328149a1ef46b1c325420c1a49"
+    }
+  ],
+  "data": "artifacts/rna_variable_v1/prepare_agent_run/data",
+  "data_report_sha256": "8cc028f16a44588304d5c889feaeaa71251bfb8338cdd7201706ffefc4d59c1c",
+  "experiments": [
+    {
+      "path": "configs/research/rna_readout_11_v1.json",
+      "sha256": "4524ce04e5781d986f15174299fbb03372866bca420fbae157f3dd55bb0b0e26"
+    },
+    {
+      "path": "configs/research/rna_readout_29_v1.json",
+      "sha256": "752a68af8c94eb97df5170a9fbd4d39f5c8a1ce5643eac00ffc66505e01e5107"
+    },
+    {
+      "path": "configs/research/rna_readout_47_v1.json",
+      "sha256": "6752406c69d142b17823af71f8b30591f58a7b9a1d2dddb8efb62a37f3b0dce0"
+    }
+  ],
+  "heldout_scoring": false,
+  "human_fit": false,
+  "publication": false,
+  "references": [
+    {
+      "path": "artifacts/rna_masked_v1/masked_optimus_11_agent_run/model",
+      "sha256": "c009fc1e349c2252e2d5d13292ca17ef9cf05b7e53421cc65718106ffbef1cc2"
+    },
+    {
+      "path": "artifacts/rna_masked_v1/masked_optimus_29_agent_run/model",
+      "sha256": "73549eeabccdcc5758ec2a6bc69ab0cc68a80586d2336a7a4e63122a15b006fd"
+    },
+    {
+      "path": "artifacts/rna_masked_v1/masked_optimus_47_agent_run/model",
+      "sha256": "49c10138d340bbf1b587af0a8121e01adbc33814fddb8aeaad16be572d668608"
+    }
+  ],
+  "schema_version": "minimol_rna_readout_protocol_v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ]
+}

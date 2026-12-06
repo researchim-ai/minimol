@@ -1,0 +1,164 @@
+{
+  "schema": "minimol_release_program_v1",
+  "objective": "Three scoped useful own experts plus reproducible agent-led bio/molecule research studio",
+  "publication": false,
+  "all_models_ready": false,
+  "automatic_training": false,
+  "source_audit_completed": true,
+  "candidates": [
+    {
+      "id": "minimol-solv-v1",
+      "priority": 1,
+      "task": "aqueous_solubility_with_explicit_endpoint_scope",
+      "sources": [
+        "AqSolDB author CC0/TDC CC-BY-4.0"
+      ],
+      "target_single_parameters": [
+        300000,
+        1000000
+      ],
+      "maximum_single_parameters": 1500000,
+      "primary": "mae",
+      "status": "ARCHITECTURE_AND_FRESH_ASSESSMENT_REQUIRED"
+    },
+    {
+      "id": "minimol-bbb-b3db-v1",
+      "priority": 1,
+      "task": "BBB_classification_and_optional_separate_logBB_head",
+      "sources": [
+        "B3DB author CC0-1.0"
+      ],
+      "source_config": "configs/data/b3db_v1.json",
+      "source_config_sha256": "7e3a68450a8b4e3b02df0c8fe987e6164432210e6c3e288d7cd9c699cae30b37",
+      "audit": "artifacts/release_candidates_v1/b3db_audit_agent_run/audit.json",
+      "audit_sha256": "9e4d6c80cf324c7cf623b9202819b856db03cfad13237b4af21d1d788d01c31e",
+      "target_single_parameters": [
+        300000,
+        1000000
+      ],
+      "maximum_single_parameters": 1500000,
+      "primary": "auroc",
+      "secondary": [
+        "average_precision",
+        "brier"
+      ],
+      "status": "SOURCE_FETCHED_LABEL_FREE_AUDIT_COMPLETE_SPLIT_AND_MODEL_REQUIRED"
+    },
+    {
+      "id": "minimol-gb1-v1",
+      "priority": 2,
+      "task": "specific_measured_GB1_assay_fitness_not_general_protein",
+      "sources": [
+        "Wu2016 measured supplement/selected ProteinGym assay"
+      ],
+      "existing_single_parameters": 19073,
+      "status": "EXISTING_WEIGHTS_CONFIRMATION_RIGHTS_AND_PORTABLE_PACKAGE_REQUIRED"
+    }
+  ],
+  "secondary_tracks": [
+    {
+      "id": "cell",
+      "data": "BloodMNIST CC-BY-4.0",
+      "condition": "classification scope;not general VLM;new transfer assessment needed"
+    },
+    {
+      "id": "retro",
+      "data": "RetroEnv-Curated/PaRoutes CC-BY-4.0",
+      "condition": "new TRAIN coverage and equal-budget closed-route advantage needed"
+    },
+    {
+      "id": "cyp",
+      "data": "six TDC publisher CC-BY-4.0 endpoints",
+      "condition": "binary AUROC/AP contract and canonical assessment pending"
+    }
+  ],
+  "reserve_sources": [
+    {
+      "id": "polaris-biogen-adme-fang-v1",
+      "url": "https://polarishub.io/datasets/biogen/adme-fang-v1",
+      "data_license": "CC-BY-4.0 curator declaration",
+      "status": "DATA_ADAPTER_SOURCE_CHECKSUM_AND_ASSAY_COMPATIBILITY_PENDING",
+      "warning": "pH6.8 solubility log ug/mL not silently pooled with AqSolDB;3521summary versus3516curated counts distinct"
+    },
+    {
+      "id": "chembl-selected-assays",
+      "url": "https://chembl.gitbook.io/chembl-interface-documentation/about",
+      "data_license": "CC-BY-SA-3.0",
+      "status": "EXACT_ASSAY_SOURCE_BINDING_AND_SHAREALIKE_RELEASE_REVIEW_PENDING"
+    }
+  ],
+  "experiment_budget": {
+    "device": "cuda:0",
+    "screen_architectures": [
+      "count_fingerprint_descriptor_mlp",
+      "stereochemical_message_passing_descriptor_readout"
+    ],
+    "screen_sizes": [
+      300000,
+      1000000
+    ],
+    "screen_seeds": [
+      11,
+      29
+    ],
+    "maximum_screen_fits": 8,
+    "maximum_total_gpu_fit_seconds": 1800,
+    "confirmation_seeds": [
+      11,
+      29,
+      47
+    ],
+    "labels_used_for_selection": "TRAIN_and_validation_only",
+    "test_retuning": false
+  },
+  "stages": [
+    {
+      "id": "source-review",
+      "status": "B3DB_COMPLETED_OTHER_SOURCE_REVIEWS_RETAINED",
+      "acceptance": [
+        "author data license and exact revision pins",
+        "no code-license substitution for data terms"
+      ]
+    },
+    {
+      "id": "bbb-split-contract",
+      "status": "NEXT",
+      "acceptance": [
+        "same compound/family role across classification/logBB heads",
+        "old consumed cohort exact/scaffold/similarity/source audit",
+        "confidence group not experimental-study ID",
+        "invalid policy and label/assay semantics frozen before fits",
+        "no assertion of independent cohort solely from B3DB external filename"
+      ]
+    },
+    {
+      "id": "bounded-development-screen",
+      "status": "PENDING_SPLIT",
+      "acceptance": [
+        "two architectures/two sizes/two seeds,fit budget bound",
+        "strong matched controls and fixed selection metric",
+        "measure actual CPU/storage cost;parameter count alone not speed"
+      ]
+    },
+    {
+      "id": "frozen-assessment",
+      "status": "PENDING_SELECTED_WEIGHTS",
+      "acceptance": [
+        "predictions before assessment labels",
+        "cluster uncertainty and primary metric",
+        "fresh cohort required for independent-superiority claim;consumed test stays exploratory"
+      ]
+    },
+    {
+      "id": "release-package",
+      "status": "PENDING_SCIENTIFIC_ACCEPTANCE",
+      "acceptance": [
+        "portable inference plus dependency pins",
+        "source attribution and model cards",
+        "single/ensemble total sizes explicit",
+        "release manifest excludes raw data and author weights/code",
+        "public upload separate authorized action"
+      ]
+    }
+  ]
+}

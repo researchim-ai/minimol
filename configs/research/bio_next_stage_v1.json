@@ -1,0 +1,60 @@
+{
+  "actor_required": false,
+  "publication": false,
+  "schema": "minimol_bio_followup_plan_v1",
+  "scored_benchmarks_may_be_retuned": false,
+  "status": "PLANNED_NOT_EXECUTED",
+  "tasks": [
+    {
+      "id": "rna-variable-length-review",
+      "no_go": [
+        "unresolved rights",
+        "unverifiable target/context mapping",
+        "no adequate uncontaminated heldout families"
+      ],
+      "outputs": [
+        "source review",
+        "pinned schema and authentic annotations",
+        "overlap audit to all observed435/436/443 identities",
+        "variable-length task contract"
+      ],
+      "phase": "metadata_and_rights_preflight",
+      "priority": 1,
+      "source": "GSM4084997",
+      "training_authorized_by_plan": false
+    },
+    {
+      "go": "identity/QC/split and compute budget locked before fit",
+      "id": "tox21-compact-panel",
+      "metrics": [
+        "per-assay ROC-AUC",
+        "per-assay PR-AUC",
+        "defined-metric assay coverage"
+      ],
+      "official_final_or_test": false,
+      "outputs": [
+        "masked-label panel contract",
+        "grouped molecular split lock",
+        "matched per-assay controls",
+        "fixed three-seed compact multi-head experiment"
+      ],
+      "phase": "existing_reviewed_data_preflight",
+      "priority": 2,
+      "source": "nih.tox21_training2014",
+      "unknown_is_negative": false
+    },
+    {
+      "actor_required": false,
+      "arbitrary_shell_operation": false,
+      "id": "research-session-layer",
+      "outputs": [
+        "persisted typed job plan",
+        "input and runtime identities",
+        "budget and receipt-linked state transitions",
+        "resume only failed/missing jobs"
+      ],
+      "phase": "implementation",
+      "priority": 3
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "minimol_own_model_recovery_v1",
+  "kind": "context",
+  "result": {
+    "path": "artifacts/lentimpra_context_v1/run/result.json",
+    "sha256": "58b3f27829a2312c17279fd2f2f5085b5e40dfdffd14462246289a57c22c0930"
+  },
+  "checkpoint": {
+    "path": "artifacts/lentimpra_context_v1/run/checkpoint_best.pt",
+    "sha256": "c72e6e94b0038b4132ad4b0742ea041a18020a03176c2285d324d8e304a1963a"
+  }
+}

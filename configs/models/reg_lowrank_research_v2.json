@@ -1,0 +1,35 @@
+{
+  "schema": "minimol_reg_lowrank_research_v2",
+  "model_id": "Minimol-Reg-OutputSensitive-2.054M-research-v2",
+  "checkpoint": "artifacts/reg_lowrank_improvements_v1/output_sensitive/candidate.pt",
+  "sha256": "437872df6967f31157df8b48e9210ca1a4e76973630c207fa8fc7f9dfdb833fa",
+  "parameters": 2053557,
+  "validation_rows": 58811,
+  "validation": {
+    "mae": 0.37801863778751904,
+    "per_cell_mae": [
+      0.38502414315653977,
+      0.349504563098221,
+      0.3995272071077964
+    ],
+    "strata_mae": {
+      "weak": 0.24214792634301208,
+      "moderate": 0.3623403898781024,
+      "strong": 0.7659210162619252
+    },
+    "rmse": 0.5783065840202949
+  },
+  "selection": "best passing research-anchor arm among two predeclared validation evaluations; each checkpoint/ranks trained on train only",
+  "source_report": "artifacts/reg_lowrank_improvements_v1/report.json",
+  "source_report_sha256": "de6e21017778288b8a10a48ef26e9158fa24fa0ae389c6affb352817dedd316f",
+  "frozen_previous_reference": "configs/models/reg_lowrank_research_anchor_v1.json",
+  "research_anchor_guards": true,
+  "legacy_compact_guards": false,
+  "malinois_MAE_CI95": [
+    -0.007453187528051003,
+    -0.0004602382335595111
+  ],
+  "test_opened": false,
+  "license_status": "LOCAL_USE",
+  "release": "RESEARCH_ONLY_NOT_PUBLIC_RELEASE"
+}

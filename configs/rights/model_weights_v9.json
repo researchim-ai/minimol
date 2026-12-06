@@ -1,0 +1,246 @@
+{
+  "automatic_publication": false,
+  "bundles": [
+    {
+      "id": "solv-single",
+      "source_manifest_sha256": "6a4fc55346fef318afaeb8abd1c2b27c50a26a425134d52c73f7bf33ee5fcc34",
+      "tensors": {
+        "seed11.pt": "b20003eb398986b4a74b127f2c3244c95c004bf34948ccd0b2d88280a7535e55"
+      }
+    },
+    {
+      "id": "solv-ensemble",
+      "source_manifest_sha256": "8adb5412fd66d7abaea8665b35793c057e92808884d61412c9af23a0b0f3cc7f",
+      "tensors": {
+        "seed11.pt": "b20003eb398986b4a74b127f2c3244c95c004bf34948ccd0b2d88280a7535e55",
+        "seed29.pt": "11b9ad40f08213c86051f049b54a6d176aa822ac470c8d2320e2de8654a09cba",
+        "seed47.pt": "315a1e3f09bd3eae3119db8b06a519757b5e3511481020e63992bbb655357dc4"
+      }
+    },
+    {
+      "id": "bbb-single",
+      "source_manifest_sha256": "cf187ed132ea9db1385c91261f7947571d2e8f6bef07e2e696eaf391f4d40a16",
+      "tensors": {
+        "weights.pt": "1c120e4653f57e052dc27018ff2e662fb8905f9fb1e5f57cdae9b085899e2cad"
+      }
+    },
+    {
+      "id": "gb1-single",
+      "source_manifest_sha256": "da0c9f99291b0e9f2feadd1d18f2e509c01e2fa42dd085d6641e6242037e8c89",
+      "tensors": {
+        "seed11.pt": "944308b806d7816e98fda8392c7555786da21d9577d4c7d17a9a00ef44ae72ef"
+      }
+    },
+    {
+      "id": "gb1-ensemble",
+      "source_manifest_sha256": "15fc1e2ceffd17ee9dc480b90ed35fa52a71d005576fe0e2fd577daf7491b083",
+      "tensors": {
+        "seed11.pt": "944308b806d7816e98fda8392c7555786da21d9577d4c7d17a9a00ef44ae72ef",
+        "seed29.pt": "0e3e59209ec142fca9658e841f4bff1245a426658e038cd0df00d0f434dde486",
+        "seed47.pt": "218fcd19e4fc9f40ef491a0baffa14ee3850857e50cab483acd39fd5a7fdfa82"
+      }
+    },
+    {
+      "id": "solv-context-research",
+      "quality_status": "NEGATIVE_HOLDOUT_NOT_RELEASE_SELECTED",
+      "source_manifest_sha256": "119de49478222a0d47939ead51817db5235462ce18555fd3173ecc992699ad6a",
+      "source_notices": "LICENSES/BigSolDB22_Source_Review_v1.md",
+      "tensors": {
+        "seed11.pt": "2cd3f878cd86006454e01659ae73c8c610bca6d3b956113281960e5f00ac1cf6",
+        "seed29.pt": "26de6f53fe41896107e4be151253e7fb38afad1273db2eac244b8e5fedf386d6",
+        "seed47.pt": "e3bef796c5b788022415c69c28383f2e77c61954f4eb58323296719240c8ce8b"
+      }
+    },
+    {
+      "id": "solv-context-cv-research",
+      "quality_status": "TRAIN_ONLY_CV_SELECTED_NO_NEW_INDEPENDENT_ASSESSMENT",
+      "source_manifest_sha256": "e3687b2fc5fc5f84dd8bc9267179e2194f357344a7cb818529e3a6e2996148d5",
+      "source_notices": "LICENSES/BigSolDB22_Source_Review_v1.md",
+      "tensors": {
+        "seed11.pt": "4a3f35c234838da1b287c3f1f13411cc104aa044eb0b75858b4000184e1fc557",
+        "seed29.pt": "43e86d0e06d7df27d36c8bae5de2074d2bf05a3f12910bf2bc4e0e541ec2bdf4"
+      }
+    },
+    {
+      "id": "mixture-symmetric-research",
+      "quality_status": "NEGATIVE_DEVELOPMENT_GATE_NOT_RELEASE_SELECTED",
+      "source_manifest_sha256": "eb33950b9a18442da3416c4c72265e95b80a3d169dce7508f1d8f08bec91d5a6",
+      "source_notices": "LICENSES/MixtureSolDB_Source_Review_v1.md",
+      "tensors": {
+        "seed11.pt": "408eab5c84eb2905ff9ecb896a1a9c9cc0b1dea2f56e3994296c7821f347e395",
+        "seed29.pt": "1eaac4c89a796b2d42683df4a0085850b148ffac8417983201a234303608de98"
+      }
+    },
+    {
+      "id": "mixture-nested-cv-research",
+      "quality_status": "NEGATIVE_TRAIN_ONLY_DEVELOPMENT_NOT_RELEASE_SELECTED",
+      "scope": "own research checkpoints;not an inference release bundle",
+      "source_manifest_sha256": "3a3bebff66e39ccac1bf1f50a60f666bc320a912a072216ec9eb471b435e43c1",
+      "source_notices": "LICENSES/MixtureSolDB_Source_Review_v1.md",
+      "tensors": {
+        "fold0/curve_uniform_seed11.pt": "00e4ee857c4126a118456b0e2a3cb761bbc17ff7ca452b526ef39ed2b8c8277c",
+        "fold0/curve_uniform_seed29.pt": "b6deaef19fab1531cfe4aa9a1d27d2bdcfced25a7796508f3c6a540a3fa32274",
+        "fold0/family_uniform_seed11.pt": "bb6d6f41deb491710852393505999119f879b40643438c852269a704e4412ff5",
+        "fold0/family_uniform_seed29.pt": "852e7ef9e0df22e1efcd6e279e8513651d364438de174939db7bea5dbf59a42e",
+        "fold0/row_uniform_seed11.pt": "bca14b70c731a4c2a6987cfb20f2deda7047906e07d222df1055fd4866ad8105",
+        "fold0/row_uniform_seed29.pt": "a755e407cc04d90fc5af2989f1c2f8af1f0031ab675e3f44819246a5ed97909c",
+        "fold1/curve_uniform_seed11.pt": "ec9d533527591c53fb1c3007d8ba0137e93b4a666e67f38ad7f2730822e7e727",
+        "fold1/curve_uniform_seed29.pt": "ded3c4ed31fb416e575143937a84a43e3beb950d7288b435bd22bd5476037301",
+        "fold1/family_uniform_seed11.pt": "d40f161e9b7a571202f3f5f2a5a58cdf579e85de50fcb782404cf6f2ff69be70",
+        "fold1/family_uniform_seed29.pt": "7907c20edafd38a524c5543aeba274f5f5a0a83c281d457c4f34a4ac0f5e914f",
+        "fold1/row_uniform_seed11.pt": "bf40d9c889b3ba9e0d6b4ff66e85aee46e2be19f2fe9698b02405534575343a4",
+        "fold1/row_uniform_seed29.pt": "d611a7eb4af8ab4431b27e5d191c296841bb121e4d1b96f94f9efb196760415f",
+        "fold2/curve_uniform_seed11.pt": "e127d94c5180725db15ee404a26bcbc2f3024ddb64819f8f00d687bae70ec3e9",
+        "fold2/curve_uniform_seed29.pt": "a6e4a814f5094c1d67ede037e72103840fa0fa7c4ca1d3567c635677353d9507",
+        "fold2/family_uniform_seed11.pt": "3c49d2a923f43d35af0034ca1c97b163280eb590c140cf73e9835d47ac7ec151",
+        "fold2/family_uniform_seed29.pt": "3f681660ffba4c848405b8bd393c2a7409b44e3a9b208a3265448970d163e722",
+        "fold2/row_uniform_seed11.pt": "140c3956ebf8f49b6e82d4b85c7b25ec9363a324e8bb6b9601d5f8f2077b0844",
+        "fold2/row_uniform_seed29.pt": "9a8d041879174e185f03cb13e15325fe1c8ddc0f6172479078708d3dd634b9a0"
+      }
+    },
+    {
+      "id": "mixture-fullpass-research",
+      "quality_status": "NEGATIVE_TRAIN_ONLY_DEVELOPMENT_NOT_RELEASE_SELECTED",
+      "scope": "own research checkpoints;not an inference release bundle",
+      "source_manifest_sha256": "d93c163f6866b8e50407bc0ab3999d1c54dd88aa535e1a69f6d6e1ebf1a1c370",
+      "source_notices": "LICENSES/MixtureSolDB_Source_Review_v1.md",
+      "tensors": {
+        "fold0/seed11.pt": "efa939ae6ba749cd42bbe3c1ffddb9695cfd2a2d883b08f0cb14ce3d7484d8d5",
+        "fold0/seed29.pt": "15a8f6ec468334248d927dc6f1116e36a234c820252161082864b0b77bd85dc5",
+        "fold1/seed11.pt": "9e355797771633ec00aed886fc181e6e39e24e18410aebb37cc020c9ad97fb96",
+        "fold1/seed29.pt": "0a6e52ed7df49c76578db78997165a0a6229d5fccae3d1d54ab51fdc33ba9ab2",
+        "fold2/seed11.pt": "a886f7906b312184a4fbae3bf1315fe6c41611c532e09339ddcada26ed5297a3",
+        "fold2/seed29.pt": "600aa664ee2337253cc0919a23ab509a04a458775206d9bbb5aef635382d6c7d"
+      }
+    },
+    {
+      "id": "mixture-descriptor-cv-research",
+      "quality_status": "NEGATIVE_STABILITY_RESEARCH_ONLY_NOT_RELEASE_SELECTED",
+      "source_manifest_sha256": "0c7ba4fc065e3ff11e777d65b10466a7b1f5683af004f7b0ea05d214a4581d8c",
+      "source_notices": "LICENSES/MixtureSolDB_Source_Review_v1.md",
+      "tensors": {
+        "fold0/descriptor_mlp_seed11.pt": "cd4222d57a2ae28ba45d6a53ad15b529c1ef3f5e1728463051972a9e655b8c7f",
+        "fold0/descriptor_mlp_seed29.pt": "4801238a6fd12c85e085875c4e6eec4de91447afaa035df64ef8f31ebaf7b3b2",
+        "fold0/descriptor_ridge_residual_seed11.pt": "72460a691024e68d970320f5005bf66f72538ef761a099eff2458da665a884ec",
+        "fold0/descriptor_ridge_residual_seed29.pt": "b596876e2e8cec9be7ad9c1ce268005d1c01e4886f3eb6712f0f208644c4442c",
+        "fold1/descriptor_mlp_seed11.pt": "dddc381d79e6a4b29f2968aee251b9858e46e36e6ff9ffd5db74623b28b8f63e",
+        "fold1/descriptor_mlp_seed29.pt": "1d0c16746005ba1412af85623991099eb63c6f2182f1fa7ee135d2b79c91016b",
+        "fold1/descriptor_ridge_residual_seed11.pt": "128ea0ac56b5ca2fda0ec6a4cb665d7c58eb0bb0fccde7250fed60bf5eb0bd45",
+        "fold1/descriptor_ridge_residual_seed29.pt": "2c48f5a1a3248faef220e1e2afb111f33187911098cd08498a0d68db69bf82da",
+        "fold2/descriptor_mlp_seed11.pt": "6ad60a04e3c0f671808f1303169815f464f3050cd2b96f80a7125db0b09ce598",
+        "fold2/descriptor_mlp_seed29.pt": "4586e7a75dc28ce44d059446b3607a9a4419f46aa188f56caa84d391cdbaa025",
+        "fold2/descriptor_ridge_residual_seed11.pt": "3354eb75bc73c60402e45f20d32095492e6390fd714019ca3cb56a3ef065f4da",
+        "fold2/descriptor_ridge_residual_seed29.pt": "4cfc752841945eb5eb7ec4d01cdabd6ad3045dddb83cb733fae0185d11b68b89"
+      }
+    },
+    {
+      "id": "mixture-descriptor-tiny-refit-research",
+      "quality_status": "NEGATIVE_STABILITY_RESEARCH_ONLY_NOT_RELEASE_SELECTED",
+      "source_manifest_sha256": "582629e8d41a949a23e3da8bc8ed3e6254e3678fd975b647ea1d866274a83bc3",
+      "source_notices": "LICENSES/MixtureSolDB_Source_Review_v1.md",
+      "tensors": {
+        "seed11.pt": "d8397e7ce3dff9e099a83911851598eb77ffac934be48e933ae844d2e25ded59",
+        "seed29.pt": "34b5eef49303b430ad264fcfcc5e343dc7b673020ebd6dc0f8dba82f41ce5a04"
+      }
+    },
+    {
+      "id": "rna-castillo37k-fresh-single-and-ensemble",
+      "quality_status": "RESERVED_N50_TEST_PRIMARY_MAE_GAIN_N25_NO_GAIN",
+      "source_manifest_sha256": "af40833e824a9e1d7d6f6e5fd0f91ef71188194382ce717f428d8fdfc03513e5",
+      "source_notices": "LICENSES/CastilloHair2024_New_Only_Training_Review_v1.md",
+      "tensors": {
+        "seed11.pt": "a25af019e0e9c6c0546dfa4ef5766f597df71c3d0bc2e1a61ab73b0477aeb19d",
+        "seed29.pt": "07c9fff57a1e53271f1d1c2109719bd026326b4dee73d17d4e56cf53245c0537",
+        "seed47.pt": "b697ef1aef80791b6c0b161bafab78bd7b6ffd65aaf2c7bc4d46dd0c193aac93"
+      }
+    },
+    {
+      "id": "rna-castillo37k-fp16-storage-single-and-ensemble",
+      "quality_status": "VALIDATION_PRECISION_ACCEPTED_NOT_NEW_TEST_EVALUATION",
+      "source_manifest_sha256": "83b8ad4f624ee862f1d57924cd315f0608fe0c7474f037e1f300539ed7500cc4",
+      "source_notices": "LICENSES/CastilloHair2024_New_Only_Training_Review_v1.md",
+      "tensors": {
+        "seed11.pt": "3943408952a6213d1d93234f644d209cd0976b8f082d1cad7fde2186dcccd46f",
+        "seed29.pt": "a1f41a13afe2493debf12ffdf275f1b5de1820ce0544e3adc2e1ebe911117428",
+        "seed47.pt": "0b7f2b248b8884fa67a2f3399ee3322f3b86683d4d131cc7f58f0ee737956476"
+      }
+    },
+    {
+      "id": "cyp-cyp2c9_substrate_carbonmangels-single-and-ensemble",
+      "source_manifest_sha256": "35414b7daca4337f98f2bdc878e7269eaae4f257c5c9a0c70ffad8ed92939f46",
+      "tensors": {
+        "cyp2c9_substrate_carbonmangels/seed11.pt": "05e8da64978cf19c94c7bc595869f0896c0a5565a177315f92a8bfdbf57d1f6b",
+        "cyp2c9_substrate_carbonmangels/seed29.pt": "cac81b589286d4212f560b3b4bef92bea8188212439926f21601f9435d3ad35d",
+        "cyp2c9_substrate_carbonmangels/seed47.pt": "aee180bb8ed69e58baf5b3b6dfc9d5d64e2532409ff27d9b8ad108c0fdfc84ff"
+      },
+      "source_notices": "LICENSES/TDC_CYP_Fresh_Model_Review_v1.md",
+      "quality_status": "SIX_ENDPOINT_MIXED_RESULTS_NO_ADJUSTED_POSITIVE_SUPERIORITY"
+    },
+    {
+      "id": "cyp-cyp2c9_veith-single-and-ensemble",
+      "source_manifest_sha256": "35414b7daca4337f98f2bdc878e7269eaae4f257c5c9a0c70ffad8ed92939f46",
+      "tensors": {
+        "cyp2c9_veith/seed11.pt": "611f5253358836ba84f457ca1a2e891ece0ea73d824d91c4806eb51210a57ba9",
+        "cyp2c9_veith/seed29.pt": "d906a28a2f7838f6e00343ed7187b669c877190a0934384b23ae26228ba3fd94",
+        "cyp2c9_veith/seed47.pt": "15d5b0dabcc4267e5d31ece44abaa738cd150fda4e29e483288a947dffc1fca8"
+      },
+      "source_notices": "LICENSES/TDC_CYP_Fresh_Model_Review_v1.md",
+      "quality_status": "SIX_ENDPOINT_MIXED_RESULTS_NO_ADJUSTED_POSITIVE_SUPERIORITY"
+    },
+    {
+      "id": "cyp-cyp2d6_substrate_carbonmangels-single-and-ensemble",
+      "source_manifest_sha256": "35414b7daca4337f98f2bdc878e7269eaae4f257c5c9a0c70ffad8ed92939f46",
+      "tensors": {
+        "cyp2d6_substrate_carbonmangels/seed11.pt": "58505b4ae6b4c16ebb999b543299dcecbb3715cba8fc0aeb5a062540d3d7c987",
+        "cyp2d6_substrate_carbonmangels/seed29.pt": "950d99869a6ca4e1dca6fe262c60a9e64e3114b25641e460b7dd1996bcb48498",
+        "cyp2d6_substrate_carbonmangels/seed47.pt": "63ddc8f466d700a31a7ea326654e0dfc165964006328d0f9f7ff3a32424cf69a"
+      },
+      "source_notices": "LICENSES/TDC_CYP_Fresh_Model_Review_v1.md",
+      "quality_status": "SIX_ENDPOINT_MIXED_RESULTS_NO_ADJUSTED_POSITIVE_SUPERIORITY"
+    },
+    {
+      "id": "cyp-cyp2d6_veith-single-and-ensemble",
+      "source_manifest_sha256": "35414b7daca4337f98f2bdc878e7269eaae4f257c5c9a0c70ffad8ed92939f46",
+      "tensors": {
+        "cyp2d6_veith/seed11.pt": "b568b3aa69d48f704bc84e1a4ec1cbb77e57b1a3f520fae36ac2e37ae9a3e269",
+        "cyp2d6_veith/seed29.pt": "2e564476024d52fe8efc495bb18b116281e154e172f72d29c1fb44333ce317e7",
+        "cyp2d6_veith/seed47.pt": "7014883d0102b6f6bb6f1146e7c6f61103cfd23df1fc839496280a37ac458e23"
+      },
+      "source_notices": "LICENSES/TDC_CYP_Fresh_Model_Review_v1.md",
+      "quality_status": "SIX_ENDPOINT_MIXED_RESULTS_NO_ADJUSTED_POSITIVE_SUPERIORITY"
+    },
+    {
+      "id": "cyp-cyp3a4_substrate_carbonmangels-single-and-ensemble",
+      "source_manifest_sha256": "35414b7daca4337f98f2bdc878e7269eaae4f257c5c9a0c70ffad8ed92939f46",
+      "tensors": {
+        "cyp3a4_substrate_carbonmangels/seed11.pt": "592493fc5ef1fa789745040c748956149acd7a2c8da114809b47511dcfe229dc",
+        "cyp3a4_substrate_carbonmangels/seed29.pt": "99a076163c7ea4849ebc99760f9f69ade40000110ca2176cb7e48ccd53197e2f",
+        "cyp3a4_substrate_carbonmangels/seed47.pt": "c90413f4e7c8e7fe77a1ee5f3f407078075fe6930c9e131f2f5665be2f001b8b"
+      },
+      "source_notices": "LICENSES/TDC_CYP_Fresh_Model_Review_v1.md",
+      "quality_status": "SIX_ENDPOINT_MIXED_RESULTS_NO_ADJUSTED_POSITIVE_SUPERIORITY"
+    },
+    {
+      "id": "cyp-cyp3a4_veith-single-and-ensemble",
+      "source_manifest_sha256": "35414b7daca4337f98f2bdc878e7269eaae4f257c5c9a0c70ffad8ed92939f46",
+      "tensors": {
+        "cyp3a4_veith/seed11.pt": "8da8de260e70ac7393c3cf92fdce9fc6e20b437526fd20605a89e613a60cb0d5",
+        "cyp3a4_veith/seed29.pt": "77083db915a35351b8368379bb606b7e14104cf673b5f656430697825066376b",
+        "cyp3a4_veith/seed47.pt": "ceff5b7f1b7011c2fcc4976a341f9e74bca56d28f5d74a50d0082fecc0023809"
+      },
+      "source_notices": "LICENSES/TDC_CYP_Fresh_Model_Review_v1.md",
+      "quality_status": "SIX_ENDPOINT_MIXED_RESULTS_NO_ADJUSTED_POSITIVE_SUPERIORITY"
+    }
+  ],
+  "decision_basis": "Explicit project-owner choice in this conversation",
+  "default_license": "Apache-2.0",
+  "license_file": "LICENSE-WEIGHTS",
+  "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "notice_file": "WEIGHTS_NOTICE.md",
+  "notice_sha256": "cf925dd559a5811c1b69122bf40e0758b24a59a0f67381ac46dcb6e064228cd8",
+  "previous_policy": "configs/rights/model_weights_v8.json",
+  "schema": "minimol_own_weight_license_policy_v1",
+  "scope": "own trained tensors;listed reviewed candidates;no third-party data/code/baseweight relicensing",
+  "source_notices": "docs/Model_Release_Notices_v1.md",
+  "source_notices_sha256": "e39fc2ca6f354550715539daddc8136b6e39cf0b64829e90159028f6ec6f3daf"
+}

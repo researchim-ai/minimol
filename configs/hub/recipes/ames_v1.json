@@ -1,0 +1,39 @@
+{
+  "acquisition": "fetch exact source version, then verify payload SHA; fail if upstream changed",
+  "builder": "minimol.hub.assembly:v1",
+  "identity": "75f7ff89d5baf60d63d2501e301328f903ffa4c64aeab0ca48b5c80ca973e77c",
+  "include_test": false,
+  "preprocessing": {
+    "assembly_sha256": "bf13da076e575cbac9e27a3cdd7fa9b92697469d5726ab751a434a37244262a0",
+    "standardizer_sha256": "a13e7c47443961942ce9ef635666caa0bc0961c6ee5c13e9aec75912478ef4bd"
+  },
+  "schema": "minimol_recipe_v1",
+  "seed": 11,
+  "source_lock": {
+    "identity": "e0c8ac29c1e6fa5175c3ec4cc75b0407d885b4767f98a444ce102b2f6287e9c2",
+    "payload": "data/processed/tdc_admet/ames/data.parquet",
+    "redistribution": "not granted by this tool; preserve upstream terms",
+    "schema": "minimol_source_lock_v1",
+    "sha256": "9d3afdf5716496b3cf4b4022caee0378b13abf30d058c756276ea66e154de2d5",
+    "source": {
+      "adapter": "tdc",
+      "assay_id": null,
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "decision": "LOCAL_USE",
+      "domain": "molecule",
+      "endpoint": "ames",
+      "id": "tdc.ames",
+      "kind": "binary",
+      "license": "per-dataset source terms, inherited LOCAL_USE",
+      "license_evidence": "LICENSES/data_registry.csv#tdc_admet",
+      "local_path": "data/processed/tdc_admet/ames/data.parquet",
+      "metric": "roc-auc",
+      "notes": "Existing local table; prior source import may have quarantined official test rows for some endpoints. Hub results are development only, not official leaderboard. Source availability not live-verified by listing.",
+      "reviewed_on": null,
+      "target_id": null,
+      "title": "TDC ames",
+      "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "version": "dataverse-4426004"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "automatic_publication": false,
+  "compute_dtype": "float32",
+  "data": "artifacts/rna_castillo_training_v1/prepare_agent_run/data",
+  "encoding": "FP16allmatrices OR Q8Conv+FP16Linear;bias/norm/gatesFP32",
+  "max_p99_prediction_drift": 0.05,
+  "max_relative_mae_degradation": 0.005,
+  "max_storage_ratio": 0.65,
+  "original_bundle": "artifacts/rna_castillo_bundle_v1/build_agent_run/package/bundle",
+  "pins": {
+    "LICENSES/CastilloHair2024_New_Only_Training_Review_v1.md": "52e94c22b4fe8faa495bc5f781ba30c436e3911421754e720bdb3b44fd940697",
+    "artifacts/rna_castillo_bundle_v1/build_agent_run/package/bundle/manifest.json": "af40833e824a9e1d7d6f6e5fd0f91ef71188194382ce717f428d8fdfc03513e5",
+    "artifacts/rna_castillo_continue_v1/seed11_agent_run/model/report.json": "92a19d14392122d7a3bb98b8cccc46a372a16aa40ddf512aaff41522842db1f2",
+    "artifacts/rna_castillo_continue_v1/seed29_agent_run/model/report.json": "b9c1a4ec02572f46e35098e937f531e47b5d29af5f7b628cf549608fec50ac51",
+    "artifacts/rna_castillo_continue_v1/seed47_agent_run/model/report.json": "15f2a40ce99ccc48176802ef89e427499f9df8152e7d09508da030dfdbb3e1d6",
+    "artifacts/rna_castillo_q8_v1/build_agent_run/package/report.json": "86d3827a879b731bb8723715a08f19bb21dbfd11bf3515190443b7fadbe4db6a",
+    "artifacts/rna_castillo_training_v1/prepare_agent_run/data/report.json": "7735f5e595de1bbdff25c530a7c79089e6209727c7848b675fd1db356a4cea4a",
+    "src/minimol/research_rna_castillo_data.py": "0eb80433d30f0d9052517c360e5ca4479cdca6e8741d86b399f7bd142e4a8cc3",
+    "src/minimol/research_rna_castillo_q8.py": "6618c1dcbd04fc5de82668216c2ebe39e355dd6c54d84d71f817892aeafc0e8d",
+    "src/minimol/research_rna_castillo_storage.py": "6ec971f170ca4afdf8b05df5179f9dce422a453e5f62bfe80b05d02c77bd23b3",
+    "src/minimol/research_rna_castillo_train.py": "a55caf9b97d8183fdd5962f23d4405f715d936ea5d1018071088eb133bb6c071",
+    "src/minimol/rna_castillo_inference.py": "a74a8f8998bfeab6a678990b2b065b144327bd69e7a2e462837153ae91863998",
+    "src/minimol/rna_castillo_q8.py": "888d68448c11c93718685a15b4329418c43bc158ce896642dc1888fc4426a29c",
+    "src/minimol/rna_castillo_storage.py": "1857bf2d42edac6969ad5899a0dbe9e64295baf3ce973ea5a62ee2d92f8ade59"
+  },
+  "reason": "allQ8storagepassedsizeandMAEbutfailedindividualseedpredictiontailgate;retainoriginalfailedstudy;teststillnotused",
+  "recipes": [
+    "fp16",
+    "q8conv_fp16head"
+  ],
+  "schema": "minimol_rna_castillo_storage_protocol_v1",
+  "scope": "storage only,notINT8compute,no new test scoring or HPO",
+  "seeds": [
+    11,
+    29,
+    47
+  ]
+}

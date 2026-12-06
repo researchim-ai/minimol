@@ -1,0 +1,7 @@
+{
+  "schema": "minimol_bbb_assessment_config_v1",
+  "ensemble": "artifacts/bbb_pilot_v1/ensemble_agent_run/ensemble",
+  "ensemble_report_sha256": "e8433fa51e6270fca1849493e9bb716bc1fa575af0ca21d24ed21921d155f08c",
+  "controls": "artifacts/bbb_pilot_v1/controls_agent_run/controls",
+  "controls_report_sha256": "e0688ed9048334e8e2a1b822d20dd01d4df585814a7f10d8e3f988719c8c8fbc"
+}

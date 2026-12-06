@@ -1,0 +1,40 @@
+# Minimol-Reg-Ensemble3.70M, researchv1
+
+ЛокальнаяисследовательскаяверсиязафиксированногосреднегоConstructRegRC и
+ExpandedResidual,50/50. Manifest configs/models/reg_ensemble_research_v1.json
+содержитSHA256обоихcheckpoint,3703733parameters. Обученныекопиихранятся
+вignoredartifacts, автоматическинепубликуются. Этонеодна1.88Mсеть.
+
+Назначение: DNA1–200ACGTN→rawactivitylog2FCтрёхassaysK562/HepG2/SK-N-SH
+вGosaiMPRAreportersetup. Неусекаетдлинныестроки, используетactualinsertlength
+в600bpconstruct. Кодинференсанетребуетexperimentallabels,trainingtablesили
+testlabels. Flanksвосстанавливаютсяизпроверенныхcheckpointbuffers, внешний
+файлboda/constants дляэтогоruntimeнечитается. Paddingвсегда200сrightmask,
+чтобыinputgeometryнеопределяласьсоседямиилиразмеромбольшинстваbatch.
+
+Известныйпубличныйtest62582:MAE0.34057254vsMalinois0.34544031,Spearman0.82721
+vs0.82487. Неуниверсальнаяпобеда:RMSE/Pearson/moderate/strong/cellchoiceхуже;
+runtimeGPU~5.9xмедленнееFP32/128,CPU~3.1xмедленнееbatch1всохранённомзамере.
+Новыйexternalholdoutнепройден. Деталиdocs/Own_Ensemble_Benchmark_Result.md.
+
+Ограничения:rawactivityнеравнаprobability/геннойэкспрессиивлюбомконтексте;
+нетобоснованногопрогнозаoff-targetselectivity, multi-editэпистазаилиclinicalevidence.
+AncestorBassetprior иdataусловияLOCAL_USEсохранены; этотинтерфейсневыдаётновых
+правнаперераспространение/коммерческоеприменение. Публичныйreleaseнеобъявлен.
+
+## Локальныйinference
+
+InputJSONLсодержиттолько`id` и`sequence`. OutputJSONLсодержит`id` и`activity`
+по3assays;отдельныйmetadataJSONсmodel/source/input/outputSHA,units/context.
+Прогнознепомечаетсяизмерением. Примеркомандыизкорнярепозитория:
+
+```bash
+PYTHONPATH=src OMP_NUM_THREADS=2 .venv/bin/python scripts/predict_reg_ensemble.py \
+  --input artifacts/my_sequences.jsonl \
+  --out artifacts/my_ensemble_predictions.jsonl --device cpu
+```
+
+GPU0можноиспользоватьявно`--device cuda:0`послезавершенияобучения.
+DefaultCPU,batch128. Числапредсказанийновыхпоследовательностейнеявляются
+экспериментальныминаблюдениями. Бинарныеweightsзагружаютсятолькоизлокальных
+checkpointпослестрогойпроверкиSHA256изmanifest, не изпроизвольногоURL.

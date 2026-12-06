@@ -1,0 +1,101 @@
+{
+  "schema": "minimol_domain_coverage_v1",
+  "review_date": "2026-11-30",
+  "review_scope": "targeted primary-source review, not exhaustive systematic literature search or proof of novelty",
+  "new_training_runs": false,
+  "domains": [
+    {
+      "domain": "molecular_property_and_multitask",
+      "project_state": "trained development models, four heads; cached22TDC endpoints",
+      "prior_art": [
+        {"name": "TDC ADMET", "url": "https://tdcommons.ai/benchmark/admet_group/overview/", "covers": "22 ADMET tasks and scaffold-based evaluation"},
+        {"name": "Chemprop", "url": "https://chemprop.readthedocs.io/en/latest/multi_task.html", "covers": "multitask molecular prediction; multitask itself is not a new domain"}
+      ],
+      "uncovered_domain_claim": false,
+      "remaining_hypothesis": "quality versus measured CPU latency/size and label/assay budgets, compared with matched strong controls"
+    },
+    {
+      "domain": "regulatory_dna",
+      "project_state": "own Reg models and historical Malinois comparisons",
+      "prior_art": [{"name": "Malinois/CODA", "url": "https://www.nature.com/articles/s41586-024-08070-z", "covers": "cell-type-specific CRE activity prediction and sequence design"}],
+      "uncovered_domain_claim": false,
+      "remaining_hypothesis": "compact resource-bounded transfer and decision utility, not discovery of regulatory prediction as a task"
+    },
+    {
+      "domain": "rna_translation",
+      "project_state": "single unmodified-U eGFP replicate2, directional50nt baseline",
+      "prior_art": [
+        {"name": "Optimus5Prime", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7100133/", "covers": "5UTR translation prediction and design"},
+        {"name": "RiboNN", "url": "https://www.nature.com/articles/s41587-025-02712-x", "covers": "full mRNA translation efficiency; modifying context is not automatically a new topic"}
+      ],
+      "uncovered_domain_claim": false,
+      "remaining_hypothesis": "small models with explicit sequence/chemistry/context shift protocols; benchmark against existing transfer methods"
+    },
+    {
+      "domain": "assay_transfer",
+      "project_state": "single known-target EGFR baseline; general assay transfer not implemented",
+      "prior_art": [{"name": "CARA", "url": "https://www.nature.com/articles/s42004-024-01204-4", "covers": "assay-aware real-world activity evaluation and few/zero-shot settings"}],
+      "uncovered_domain_claim": false,
+      "remaining_hypothesis": "small-model transfer under32/128 measured support labels and explicit context/cost limits"
+    },
+    {
+      "domain": "budgeted_experiment_selection",
+      "project_state": "trained600episode policy, no advantage over frozen greedy at4queries",
+      "prior_art": [
+        {"name": "MolPAL", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8188596/", "covers": "molecular pool-based active learning"},
+        {"name": "BioDiscoveryAgent", "url": "https://arxiv.org/abs/2405.17631", "covers": "agentic genetic perturbation experiment selection"},
+        {"name": "Inference Set Design", "url": "https://arxiv.org/abs/2410.19631", "covers": "confidence-aware data acquisition and stopping"},
+        {"name": "Autonomous Science Bench", "url": "https://github.com/Open-SSI/autonomous-science-bench", "covers": "adjacent2026 project: budgeted replay campaigns with discovery and model-learning gates; not evidence of widespread popularity"}
+      ],
+      "uncovered_domain_claim": false,
+      "remaining_hypothesis": "joint endpoint choice, resource limits, calibrated deferral and external assay shifts; additional prior-art validation required"
+    },
+    {
+      "domain": "molecular_optimization",
+      "project_state": "not a newly completed generator in this stage",
+      "prior_art": [
+        {"name": "PMO", "url": "https://arxiv.org/abs/2206.12411", "covers": "oracle-budgeted molecular optimization"},
+        {"name": "PMO-Dock", "url": "https://arxiv.org/abs/2610.19011", "covers": "2026 docking/specificity/generalization benchmark under oracle budgets"}
+      ],
+      "uncovered_domain_claim": false,
+      "remaining_hypothesis": "do not claim novelty from adding docking, multiple objectives or a budget alone"
+    },
+    {
+      "domain": "rna_small_molecule_interaction",
+      "project_state": "not implemented or imported in current Hub",
+      "prior_art": [
+        {"name": "SMRTnet", "url": "https://www.nature.com/articles/s41587-025-02942-z", "covers": "small-molecule/RNA interaction prediction"},
+        {"name": "GerNA-Bind", "url": "https://www.nature.com/articles/s42256-025-01154-z", "covers": "RNA-ligand binding specificity"}
+      ],
+      "uncovered_domain_claim": false,
+      "remaining_hypothesis": "possible future connector/model family, not a vacant scientific field"
+    }
+  ],
+  "measured_feasibility": {
+    "report": "artifacts/studio_coverage_v1/measured_panels.json",
+    "train_complete_four_endpoint_panels": 2,
+    "validation_complete_four_endpoint_panels": 0,
+    "train_multi_endpoint_molecules": 680,
+    "validation_multi_endpoint_molecules": 27,
+    "complete_four_endpoint_replay_status": "NO_GO_WITH_CURRENT_ASSEMBLY",
+    "reason": "predicted values cannot be treated as measured outcomes for absent endpoints"
+  },
+  "next_priority": {
+    "task": "measured assay-panel triage under a label/compute budget",
+    "novelty_status": "HYPOTHESIS_REQUIRES_DEEPER_COMPARISON",
+    "proposed_sources": ["nih.tox21_panel", "epa.toxcast_panel"],
+    "source_status": "metadata_only REVIEW_REQUIRED, no payload download or use approval",
+    "gates": [
+      "review source rights, exact version, label semantics, original split variants and repeated/concentration-response records",
+      "find a nontrivial subset with enough jointly observed assays; record missing, inconclusive and inactive separately",
+      "fixed global scaffold train/calibration/validation/test protocol without cross-source contamination",
+      "replay only observed measurements; surrogate predictions are never biological ground truth",
+      "candidate+assay actions, explicit costs; synthetic unit costs labelled simulated, never claimed laboratory prices",
+      "evaluate correct assay-profile classification versus measurement count, false acceptance, deferral coverage, walltime and model bytes",
+      "use identical pools/budgets for random, frozen greedy, diversity, cost-aware uncertainty/BO and learned policies",
+      "compare independently fitted predictors including Chemprop; code/weights license review before import",
+      "one short fixed CPU pilot before any long GPU training; no test-based tuning",
+      "do not claim novel method/domain or clinical utility from a working environment alone"
+    ]
+  }
+}

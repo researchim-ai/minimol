@@ -81,6 +81,55 @@ def test_policy_and_temperature_use_only_calibration(tmp_path):
     assert temperature > 0
 
 
+def test_decision_run_config_has_one_default_table():
+    from pathlib import Path
+
+    import yaml
+
+    from minimol.decision_lora import resolve_decision_run
+
+    path = Path('configs/decision_lora/qwen3_0_6b_lora.yaml')
+    resolved = resolve_decision_run(yaml.safe_load(path.read_text()))
+    assert resolved['rank'] == 16 and resolved['alpha'] == 32
+    assert resolved['revision'] is None
+    assert resolve_decision_run({'rank': 8})['alpha'] == 16
+    with pytest.raises(ValueError, match='unknown decision run fields'):
+        resolve_decision_run({'rank': 8, 'mystery': 1})
+    with pytest.raises(ValueError, match='40-character'):
+        resolve_decision_run({'revision': 'main'})
+
+
+def test_public_request_drops_labels_and_checks_question_kinds(tmp_path):
+    from pydantic import ValidationError
+
+    from minimol.decision_lora import InferenceQuestion, InferenceRequest, inference_request
+
+    path = tmp_path / 'data.jsonl'
+    generate_policy_benchmark(path, 40)
+    records = load_records(path)
+    same_state = [record for record in records if record.group_id == records[0].group_id]
+    request = inference_request(same_state)
+    payload = request.model_dump()
+    assert [item.question_id for item in request.questions] == [record.id for record in same_state]
+    assert 'answer' not in payload and 'split' not in payload
+    assert {item.kind for item in request.questions} == {'boolean', 'choice', 'ordinal_score'}
+    with pytest.raises(ValidationError):
+        InferenceRequest.model_validate({**payload, 'answer': 'A', 'split': 'test'})
+    boolean = next(item for item in payload['questions'] if item['kind'] == 'boolean')
+    boolean['options'] = [
+        {'code': 'A', 'value': 'yes', 'description': 'yes'},
+        {'code': 'B', 'value': 'no', 'description': 'no'},
+    ]
+    with pytest.raises(ValidationError):
+        InferenceQuestion.model_validate(boolean)
+    ordinal = next(item for item in payload['questions'] if item['kind'] == 'ordinal_score')
+    ordinal['options'] = list(reversed(ordinal['options']))
+    InferenceQuestion.model_validate(ordinal)
+    ordinal['ordinal_bins'] = ['low', 'high']
+    with pytest.raises(ValidationError):
+        InferenceQuestion.model_validate(ordinal)
+
+
 def test_multitoken_option_scoring_normalizes_without_gold_leak(tmp_path):
     import torch
 

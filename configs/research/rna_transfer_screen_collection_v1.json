@@ -1,0 +1,22 @@
+{
+  "models": {
+    "gated63k": {
+      "11": {
+        "path": "artifacts/rna_pretrained_v1/gated63k_11_agent_run/model",
+        "sha256": "94025cc0b8c6f1ed1837adb3c34b9190891de7de79e1551138cc36a72aaa6138"
+      }
+    },
+    "reference": {
+      "11": {
+        "path": "artifacts/rna_pretrained_v1/reference_11_resume2_agent_run/model",
+        "sha256": "9cfd091ee8fddacd7bf523070f6d124c1b3a4a9f2ebdbb01c7ec6a4b574e12a7"
+      }
+    }
+  },
+  "phase": "screen",
+  "protocol": {
+    "path": "configs/research/rna_pretrained_protocol_v1.json",
+    "sha256": "c6f7fdbe83fe3e2cf2bfffe12cb27cfb16574ea62dd9ce4d42487d53cc038213"
+  },
+  "schema": "minimol_rna_transfer_recipe_collection_v1"
+}

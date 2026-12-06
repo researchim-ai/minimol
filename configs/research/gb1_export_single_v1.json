@@ -1,0 +1,18 @@
+{
+  "schema": "minimol_gb1_export_config_v1",
+  "mode": "single",
+  "members": [
+    {
+      "path": "artifacts/protein_gb1_v1/seed11",
+      "report_sha256": "c0b0b9aadb7886d307ecdd7300f47a98538d4e472b15805aed2304f0e6caa627"
+    },
+    {
+      "path": "artifacts/protein_gb1_v1/seed29",
+      "report_sha256": "4c670fe05f0a1809195e78b6c00e7c77f4b71a9b7381eb2712c821bb649e3029"
+    },
+    {
+      "path": "artifacts/protein_gb1_v1/seed47",
+      "report_sha256": "9f466317bb676a9117acc20745d2ee90410c1a707cc648ef1ac5654df68ec7c1"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "version": "regulatory_source_roadmap_v1",
+  "sources": [
+    {
+      "id": "gosai2024",
+      "status": "implemented_full_public_splits_training",
+      "publication": "https://doi.org/10.1038/s41586-024-08070-z",
+      "tasks": [
+        "cell_specific_activity",
+        "activity_ranking"
+      ],
+      "protocol": "docs/Reg_Full_Author_Split.md"
+    },
+    {
+      "id": "agarwal2025_lentimpra",
+      "status": "downloaded_prepared_tested",
+      "publication": "https://doi.org/10.1038/s41586-024-08430-9",
+      "source_lock": "configs/data/lentimpra_agarwal2025.json",
+      "tasks": [
+        "cell_specific_activity",
+        "paired_orientation_activity",
+        "activity_ranking"
+      ],
+      "protocol": "docs/LentiMPRA_Expansion.md"
+    },
+    {
+      "id": "kircher2019_satmut",
+      "status": "downloaded_prepared_implemented",
+      "publication": "https://doi.org/10.1038/s41467-019-11526-w",
+      "data_portal": "https://kircherlab.bihealth.org/satMutMPRA/",
+      "tasks": [
+        "experimental_variant_coefficient",
+        "variant_effect_direction",
+        "fixed_budget_variant_selection"
+      ],
+      "source_lock": "configs/data/satmut_kircher2019.json",
+      "protocol": "docs/Reg_Measured_Edit_Model.md"
+    },
+    {
+      "id": "sahu2022_random_and_genomic_starr",
+      "status": "next_source_to_integrate",
+      "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8920891/",
+      "accession": "GSE180158",
+      "data_portal": "https://doi.org/10.5281/zenodo.5101420",
+      "tasks": [
+        "measured_synthetic_sequence_activity",
+        "motif_grammar_transfer"
+      ],
+      "required_work": [
+        "pin_processed_CNN_datasets_and_terms",
+        "separate_promoter_enhancer_and_assay_readouts",
+        "support_150_170_and_longer_inserts_without_unmasked_padding",
+        "keep_random_sequences_with_experimental_readouts_distinct_from_pseudolabels"
+      ]
+    },
+    {
+      "id": "sure2019",
+      "status": "next_source_to_integrate",
+      "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6609452/",
+      "accession": "GSE128325",
+      "data_portal": "https://osf.io/w5bzq/",
+      "tasks": [
+        "regulatory_pretraining",
+        "measured_allelic_effect"
+      ],
+      "required_work": [
+        "pin_processed_counts_and_terms",
+        "reconstruct_correct_fragment_or_allele_targets",
+        "support_150_to_500bp_without_truncation",
+        "separate_fragment_count_from_independent_SNP_count"
+      ]
+    }
+  ],
+  "synthetic_policy": "Generated sequence candidates have no experimental activity label; teacher scores are separately identified pseudolabels. Only experimental labels are biological test truth."
+}

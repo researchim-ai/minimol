@@ -1,0 +1,18 @@
+{
+  "schema": "minimol_lipo_export_v1",
+  "kind": "neural",
+  "sources": [
+    {
+      "run": "artifacts/lipo_pilot_v1/seed11_agent_run/model",
+      "report_sha256": "1e34f0b9858581c126ee99b44ca841f116e4445bcf7523877ffcd3f0556477b0"
+    },
+    {
+      "run": "artifacts/lipo_pilot_v1/seed29_agent_run/model",
+      "report_sha256": "0b2ba4aa68e55dba04d1eecf639e70c47634193a576a1a59fa135c798704fb20"
+    },
+    {
+      "run": "artifacts/lipo_pilot_v1/seed47_agent_run/model",
+      "report_sha256": "acce62396b7f347396a06445f5c2221d706412dc09060367b13237e6119b6276"
+    }
+  ]
+}

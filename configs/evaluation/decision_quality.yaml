@@ -1,0 +1,22 @@
+# Proposed policy for future frozen confirmation. Pilot results remain exploratory.
+version: decision_quality_v2
+primary_task: synthetic_policy/constrained_choice
+relative_brier_improvement: 0.02
+min_groups: 128
+min_seeds: 3
+max_accuracy_drop: 0.01
+max_balanced_accuracy_drop: 0.01
+min_consistency: 0.99
+min_consistency_groups: 128
+max_constraint_violation_rate: 0.01
+required_baselines:
+  - initial_adapter
+  - semantic_train_prior
+  - fewshot4
+required_tasks:
+  - synthetic_policy/constrained_choice
+  - synthetic_policy/threshold_boolean
+  - synthetic_policy/ordinal_score
+  - evidence_decision/measured_assay_choice
+  - evidence_decision/measured_threshold_boolean
+  - evidence_decision/measured_ordinal_score

@@ -1,0 +1,170 @@
+{
+  "version": "satmut_element_split_v1",
+  "primary_elements": {
+    "BCL11A": {
+      "family": "BCL11A",
+      "cell": "HEL92.1.7",
+      "condition": "standard",
+      "context": "HEL92.1.7|standard",
+      "split": "train"
+    },
+    "F9": {
+      "family": "F9",
+      "cell": "HepG2",
+      "condition": "standard",
+      "context": "HepG2|standard",
+      "split": "train"
+    },
+    "FOXE1": {
+      "family": "FOXE1",
+      "cell": "HeLa",
+      "condition": "standard",
+      "context": "HeLa|standard",
+      "split": "train"
+    },
+    "GP1BA": {
+      "family": "GP1BA",
+      "cell": "HEL92.1.7",
+      "condition": "standard",
+      "context": "HEL92.1.7|standard",
+      "split": "train"
+    },
+    "HBB": {
+      "family": "HBB",
+      "cell": "HEL92.1.7",
+      "condition": "standard",
+      "context": "HEL92.1.7|standard",
+      "split": "validation"
+    },
+    "HBG1": {
+      "family": "HBG1",
+      "cell": "HEL92.1.7",
+      "condition": "standard",
+      "context": "HEL92.1.7|standard",
+      "split": "test"
+    },
+    "HNF4A": {
+      "family": "HNF4A",
+      "cell": "HEK293T",
+      "condition": "standard",
+      "context": "HEK293T|standard",
+      "split": "validation"
+    },
+    "IRF4": {
+      "family": "IRF4",
+      "cell": "SK-MEL-28",
+      "condition": "standard",
+      "context": "SK-MEL-28|standard",
+      "split": "train"
+    },
+    "IRF6": {
+      "family": "IRF6",
+      "cell": "HaCaT",
+      "condition": "standard",
+      "context": "HaCaT|standard",
+      "split": "train"
+    },
+    "LDLR": {
+      "family": "LDLR",
+      "cell": "HepG2",
+      "condition": "standard",
+      "context": "HepG2|standard",
+      "split": "validation"
+    },
+    "MSMB": {
+      "family": "MSMB",
+      "cell": "HEK293T",
+      "condition": "standard",
+      "context": "HEK293T|standard",
+      "split": "test"
+    },
+    "MYCrs11986220": {
+      "family": "MYCrs11986220",
+      "cell": "LNCaP",
+      "condition": "100nM_DHT",
+      "context": "LNCaP|100nM_DHT",
+      "split": "train"
+    },
+    "MYCrs6983267": {
+      "family": "MYCrs6983267",
+      "cell": "HEK293T",
+      "condition": "20nM_LiCl",
+      "context": "HEK293T|20nM_LiCl",
+      "split": "train"
+    },
+    "PKLR-48h": {
+      "family": "PKLR",
+      "cell": "K562",
+      "condition": "48h",
+      "context": "K562|48h",
+      "split": "train"
+    },
+    "RET": {
+      "family": "RET",
+      "cell": "Neuro-2a",
+      "condition": "standard",
+      "context": "Neuro-2a|standard",
+      "split": "train"
+    },
+    "SORT1": {
+      "family": "SORT1",
+      "cell": "HepG2",
+      "condition": "standard",
+      "context": "HepG2|standard",
+      "split": "test"
+    },
+    "TCF7L2": {
+      "family": "TCF7L2",
+      "cell": "MIN6",
+      "condition": "standard",
+      "context": "MIN6|standard",
+      "split": "train"
+    },
+    "TERT-HEK": {
+      "family": "TERT",
+      "cell": "HEK293T",
+      "condition": "standard",
+      "context": "HEK293T|standard",
+      "split": "train"
+    },
+    "UC88": {
+      "family": "UC88",
+      "cell": "Neuro-2a",
+      "condition": "standard",
+      "context": "Neuro-2a|standard",
+      "split": "train"
+    },
+    "ZFAND3": {
+      "family": "ZFAND3",
+      "cell": "MIN6",
+      "condition": "standard",
+      "context": "MIN6|standard",
+      "split": "train"
+    },
+    "ZRSh-13": {
+      "family": "ZRS",
+      "cell": "NIH3T3",
+      "condition": "HOXD13",
+      "context": "NIH3T3|HOXD13",
+      "split": "train"
+    }
+  },
+  "validation_families": [
+    "HBB",
+    "HNF4A",
+    "LDLR"
+  ],
+  "test_families": [
+    "HBG1",
+    "MSMB",
+    "SORT1"
+  ],
+  "sequence_assembly": "GRCh37",
+  "genome_api_assembly": "hg19",
+  "min_barcodes": 10,
+  "hit_delta_log2": 0.25,
+  "hit_max_pvalue": 0.05,
+  "data_usage": "https://kircherlab.bihealth.org/satMutMPRA/",
+  "metadata_source": "portal regulatory-element table and Kircher2019 paper",
+  "secondary_conditions_policy": "Preserve source files; exclude replicates/flip/additional perturbations from primary21-element benchmark; never split one family across train/validation/test."
+}

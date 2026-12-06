@@ -1,0 +1,6 @@
+{
+  "schema_version": "minimol_research_request_v1",
+  "operation": "rna.encoder.train",
+  "parameters": {"config": "artifacts/rna_sequence_encoder_v1/experiment.json"},
+  "wall_seconds": 180
+}

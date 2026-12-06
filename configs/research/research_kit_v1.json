@@ -1,0 +1,9 @@
+{
+  "schema": "minimol_research_kit_config_v1",
+  "preview_manifest": "artifacts/release_preview_apache_v1/build_agent_run/preview/manifest.json",
+  "preview_manifest_sha256": "b1323cb24957954c76b57bc98f26c8444397c3acae56e4ca828a5b7b05ca1044",
+  "wheel": "artifacts/install_check_v3/wheel/minimol-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "07a9848a8cc1bce3ee52198ad3c8ddda052c3e91bab9d5003a34b1d199315839",
+  "installed_check": "artifacts/install_check_v3/report.json",
+  "installed_check_sha256": "21b2ae33606863bf1213a6ec0836b2c9fd9bac65d91267ae4f329170aca012ea"
+}

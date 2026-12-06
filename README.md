@@ -2,6 +2,8 @@
 
 # Minimol
 
+**English** · [Русский](README.ru.md)
+
 **Compact models. Traceable data. Reproducible research.**
 
 A research environment for molecules and biology — built for researchers and coding agents.

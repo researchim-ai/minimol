@@ -47,6 +47,7 @@ def build(out):
     source.mkdir()
     top = {
         "README.md",
+        "README.ru.md",
         "pyproject.toml",
         "LICENSE",
         "LICENSE-WEIGHTS",

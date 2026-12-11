@@ -1,0 +1,42 @@
+{
+  "schema": "minimol_rna_full_context_pilot_plan_v1",
+  "status": "PLANNED_BACKEND_NOT_IMPLEMENTED",
+  "task": "Sugimoto isoform-resolved full-mRNA MRL; distinct from frozen eGFP UTR model",
+  "source": "rna.sugimoto2022",
+  "input_audit": "artifacts/rna_independent_v1/input_audit/report.json",
+  "target": "target",
+  "target_access_before_partition": false,
+  "public_preview_genes_assign_train": [
+    "DPM1",
+    "SCYL3",
+    "CFH",
+    "FUCA2"
+  ],
+  "representation": "separate masked 5UTR/CDS/3UTR observed regions plus lengths,source context; no truncation invented as full transcript",
+  "split": "connected gene + exact region identities; TRAIN/VAL/TEST hash70/15/15, empty region strings never join all records",
+  "split_seed": 20261207,
+  "training_seeds": [
+    11,
+    29,
+    47
+  ],
+  "primary": "heldout MAE, same source units, paired group-bootstrap2000",
+  "selection": "VAL MAE only; frozen models/predictions before heldout target decoding; no outcome-based row removal",
+  "normalization": "TRAIN-only target/feature statistics",
+  "controls": [
+    "TRAIN median",
+    "fixed Ridge",
+    "fixed ExtraTrees"
+  ],
+  "candidate": "one source-pinned masked region CNN recipe, <=250000 learned parameters, no sequence foundation pretraining",
+  "budget": {
+    "device": "cpu or explicitly selected cuda:0",
+    "cpu_threads": 2,
+    "max_epochs": 30,
+    "max_fit_seconds_per_seed": 120
+  },
+  "test_gate": "at least200 independent heldout groups; numerical schema and source provenance validated before scoring",
+  "existing_model_confirmation": false,
+  "automatic_training": false,
+  "automatic_publication": false
+}

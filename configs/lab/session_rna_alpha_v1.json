@@ -1,0 +1,82 @@
+{
+  "schema_version": "minimol_research_session_v1",
+  "title": "Lab Alpha rna: bounded reproducible study (scripted acceptance, not independent research)",
+  "wall_budget_seconds": 900,
+  "max_attempts_per_job": 2,
+  "jobs": [
+    {
+      "id": "train",
+      "request": {
+        "operation": "rna.mrna.train",
+        "parameters": {
+          "config": "configs/research/mrna_context_v1.json",
+          "seed": "11"
+        },
+        "wall_seconds": 180
+      },
+      "depends_on": [],
+      "bindings": {}
+    },
+    {
+      "id": "training_replay",
+      "request": {
+        "operation": "lab.rna.training.replay",
+        "parameters": {
+          "reference": "artifacts/mrna_context_v1/seed11"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "train"
+      ],
+      "bindings": {
+        "run": "train"
+      }
+    },
+    {
+      "id": "contract",
+      "request": {
+        "operation": "rna.native.inspect",
+        "parameters": {
+          "bundle": "artifacts/mrna_context_v1/package/bundle"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "training_replay"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "predict",
+      "request": {
+        "operation": "rna.mrna.single.predict",
+        "parameters": {
+          "bundle": "artifacts/mrna_context_v1/package/bundle",
+          "input": "artifacts/rna_agent_workflows_v1/inputs/mrna_input.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "contract"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "verify",
+      "request": {
+        "operation": "rna.native.replay",
+        "parameters": {
+          "reference": "artifacts/rna_agent_workflows_v1/inputs/mrna_single.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "predict"
+      ],
+      "bindings": {
+        "predictions": "predict"
+      }
+    }
+  ]
+}

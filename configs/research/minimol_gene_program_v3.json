@@ -1,0 +1,147 @@
+{
+  "schema": "minimol_gene_program_v1",
+  "status": "BINARY_CDS_RESEARCH_CANDIDATE_TRAINED_STRUCTURED_GENE_MODEL_PENDING",
+  "purpose": "Own compact eukaryotic gene models; genuine quality-win goal against Carbon-A within declared scope, no guaranteed improvement",
+  "current_baseline": "artifacts/carbon_gene_pipeline_v2/assessment/report.json",
+  "first_scope": "fungal CDS warmup from published Carbon-A TRAIN windows; original RefSeq/GFF assembly mappings required for structured targets",
+  "initial_parameter_cap": 5000000,
+  "conditional_size_targets": [
+    1000000,
+    20000000
+  ],
+  "initial_training_wall_cap_seconds": 1200,
+  "training_automatic_now": false,
+  "holdout_reuse_for_tuning": false,
+  "actor_or_reinforce_required": false,
+  "automatic_publication": false,
+  "stages": [
+    {
+      "id": "gene-data-contract",
+      "depends_on": [],
+      "acceptance": [
+        "Exact source URLs/paths/revisions/terms for a bounded fungal dataset; declare isoform/partial/pseudogene/phase/noncanonical policies and count all exclusions.",
+        "TRAIN/VAL/reserved assembly/species grouping plus input/homology overlap audit; no scored yeast diagnostic reused as blind test.",
+        "Use actual published Carbon-A Parquet format: signed raw strand labels retained and nonzero binary mapping checked; union masks are not transcript-phase targets."
+      ],
+      "status": "BINARY_PILOT_GENUS_GROUPS_VERIFIED_ASSEMBLY_MAPPING_PENDING"
+    },
+    {
+      "id": "gene-structured-targets",
+      "depends_on": [
+        "gene-data-contract"
+      ],
+      "acceptance": [
+        "Generate strand-aware7state phase labels and4boundary targets only from reference annotations.",
+        "Coordinate/strand/phase roundtrips and interrupted exon fixtures pass; no reference-dependent inference inputs."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "gene-compact-architecture",
+      "depends_on": [
+        "gene-structured-targets"
+      ],
+      "acceptance": [
+        "Implement local base encoder+coarse long-context branch and separate state/boundary heads, at most5M measured parameters.",
+        "Native16\u201398kb context contracts, per-position local normalization, exact coordinate alignment and inference export parity; do not register an untrained model as ready."
+      ],
+      "status": "BINARY_ARCHITECTURE_IMPLEMENTED_STRUCTURED_OUTPUTS_PENDING"
+    },
+    {
+      "id": "gene-own-decoder",
+      "depends_on": [
+        "gene-structured-targets"
+      ],
+      "acceptance": [
+        "Implement own frame/start-stop/splice grammar and Viterbi; independent exact small-sequence brute-force checks.",
+        "Own pipeline has no required Carbon-A learned decoder/confidence weights; any borrowed code/notices explicit."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "gene-fixed-training-backend",
+      "depends_on": [
+        "gene-compact-architecture",
+        "gene-own-decoder"
+      ],
+      "acceptance": [
+        "TRAIN-only objectives/normalization/sampling, validation-only checkpoint selection; supervised baseline before structured-loss ablation.",
+        "Bounded native-GPU profile, then one20minute initial screen; no implicit training launched by this plan."
+      ],
+      "status": "BINARY_BACKEND_EXECUTED_STRUCTURED_TRAINING_PENDING"
+    },
+    {
+      "id": "gene-matched-development",
+      "depends_on": [
+        "gene-fixed-training-backend"
+      ],
+      "acceptance": [
+        "Evaluate our complete pipeline and frozen native Carbon-A on identical complete VAL assemblies with matched labels and output conventions.",
+        "Gene/exon/boundary/base metrics plus confidence-free counts; distinguish pretrained transfer from matched-data adaptation."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "gene-independent-assessment",
+      "depends_on": [
+        "gene-matched-development"
+      ],
+      "acceptance": [
+        "Freeze a reserved source-backed cohort and all weights/thresholds/decoders before final scoring.",
+        "Primary proposed target:positive macro gene-F1 delta with paired genome-level uncertainty; noninferiority bounds for other metrics fixed before fitting; no superiority from consumed yeast examples."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "gene-confirmation-and-package",
+      "depends_on": [
+        "gene-independent-assessment"
+      ],
+      "acceptance": [
+        "Only after promising development:three predeclared seed confirmation within explicit remaining budget.",
+        "Own model/runtime/cards/provenance, actual parameter/time/memory, source notices, Apache2ownweights only when provenance supports it; public upload separate."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    }
+  ],
+  "evidence_done": [
+    "whole yeast chromosome-I native Carbon-A pipeline",
+    "compact native1024bp tiling with same author decoder as negative hybrid",
+    "both default and all-gene threshold scoring, warning retained",
+    "independent nucleotide count replay",
+    "published Carbon-A TRAIN fungal shard downloaded and verified:3176windows",
+    "FineDNA pinned sequence-analysis TRAIN shard downloaded and verified:7561dialogs",
+    "bounded32window raw/binary CDS export and128conversation SFT export preserving371assistantturns/templatekwargs",
+    "actual3.5Mparameter from-scratch binaryCDS candidate,seed11",
+    "genus-separated Histoplasma512TR to Coccidioides32VAL; exact overlap checks,not strict homology",
+    "profiled batches8/16/32/64; initial10epochs+bounded80epoch followup,316.47seconds total",
+    "native Carbon-A98kb reference and negative compact98kb extrapolation recorded",
+    "selected-checkpoint replay exact; safetensors all tensors exact; CPU smoke"
+  ],
+  "not_completed": [
+    "own eukaryotic gene training data/targets",
+    "new trainable structured architecture and own gene decoder",
+    "independent or matched-training superiority",
+    "contig-to-assembly mapping and cross-source overlap audit for packed training windows"
+  ],
+  "training_data_index": "configs/data/carbon_training_sources_v1.json",
+  "training_data_plan": "configs/data/carbon_training_plan_v1.json",
+  "trained_research_candidate": {
+    "parameters": 3497170,
+    "bundle": "artifacts/gene_warmup_v1/bundle",
+    "development_macro_f1": 0.6877661287068315,
+    "development_brier": 0.10147754584272506,
+    "carbon_native_development_macro_f1": 0.9903626668486489,
+    "own_98kb_secondary_f1": 0.32539299558084134,
+    "independent_test": false,
+    "full_gene_model": false,
+    "public_release": false
+  },
+  "evidence": "artifacts/gene_warmup_v1/execution_report.json",
+  "next_priorities": [
+    "Broader TRAIN taxa with assembly provenance; avoid long single-genus sweeps.",
+    "Mixed-context training/admission before98kb inference claims.",
+    "Original GFF phase/boundary labels and own structural decoder remain required.",
+    "New frozen external assessment before any Carbon-A superiority claim."
+  ]
+}

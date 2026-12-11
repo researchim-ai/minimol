@@ -1,0 +1,65 @@
+{
+  "schema": "minimol_rna_stability_v1",
+  "sources": [
+    {
+      "id": "rna.saluki2022.human",
+      "path": "data/raw/rna_stability_v1/rnahl-saluki-human.parquet",
+      "revision": "b2ed8742f21349b293759db554534bf170759251",
+      "sha256": "0801a85464e57574cbd179e7ef1a84a7c09798bd8a673507f49713ba8856a0ed",
+      "bytes": 23599081,
+      "download_url": "https://huggingface.co/datasets/morrislab/rnahl-saluki-human/resolve/b2ed8742f21349b293759db554534bf170759251/rnahl-saluki-human.parquet",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "rna.saluki2022.mouse",
+      "path": "data/raw/rna_stability_v1/rnahl-saluki-mouse.parquet",
+      "revision": "032d07a948794118bdacf282a1d9e075c530f40f",
+      "sha256": "0b91c1d94eb1636c42884f3e893cff657e22ed836ba79a5e423a09746660c100",
+      "bytes": 22482206,
+      "download_url": "https://huggingface.co/datasets/morrislab/rnahl-saluki-mouse/resolve/032d07a948794118bdacf282a1d9e075c530f40f/rnahl-saluki-mouse.parquet",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "contexts": [
+    "saluki_human_pc1",
+    "saluki_mouse_pc1"
+  ],
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "epochs": 30,
+  "batch": 512,
+  "fit_seconds": 120,
+  "cpu_threads": 2,
+  "split": "joint exact nonempty same-role region identities plus casefold gene symbols across both species;hash20261207170/15/15; not comprehensive orthology/homology",
+  "inputs": "whole observed annotated regions; fulltranscript<=25000nt; valid complete codon-start markers and binary splice tracks; no target-based QC",
+  "features": "16bin3mer maps/masks/18scalars +48splice-location rates +64in-frame codon frequencies",
+  "architecture": "shared region CNN embedding64 +annotationMLP32; knownspecies FiLM96 +two outputheads; fresh initialization; no author pretrained weights",
+  "parameters": 24762,
+  "fit": "AdamWlr.001wd.001,clipping5,TRAIN-only per-species inputs/target zscores; equal-species weightedMSE; best completedepoch macro-standardizedVALMAE; all3seeds fixedmean",
+  "comparison": "3jointfits +3human-onlyfits +3mouse-onlyfits of samearchitecture, matchedmedian/Ridgealpha10lsqr200/ET64depth16leaf2sqrtseed11; comparator byVAL perhead from controls and separateNNensemble",
+  "development_gate": "jointmacrostandardizedVALMAE>=1%lowerthanVALselectedper-headcontrols; neitherheadrawVALMAE>1%worse; else no TESTprediction/targetdecode",
+  "test_protocol_if_admitted": "freeze separate assessment config with all trainingreports before predictions; pairedjointgroup bootstrap2000seed202612071 of macroTRAIN-standardizedMAE; primary95%CIupper<0 andgain>=1%; perhead97.5%intervals secondary; no target-based tuning",
+  "scope": "new two-species aggregate stability PC1 prediction; not hours/cell-specific/zero-shotcrossspecies/originalSalukibenchmark/SOTA/MRLtransferconfirmation",
+  "automatic_publication": false,
+  "pins": {
+    "src/minimol/rna_stability_runtime.py": "58cf88ce164b8dcd835528302ef75ecb2f8355336f96c45a3da6c787e53eb968",
+    "src/minimol/research_rna_stability.py": "239654e7a0a8f0bff52e061eb347441a35bee0c1d2839939acc07f34c0088704",
+    "src/minimol/mrna_runtime.py": "7a0daeede49c7a21176586aa584528dd3a0709d38bed5442c4e289a8bd5fed1d",
+    "src/minimol/parquet_sealed.py": "8be991f4f77964fcaffcff2e8671cbd76761f8eaa2be1a34a7cfc6263ea2459e",
+    "src/minimol/rna_cohort.py": "c7797c992f4ef1dd52234090e4d6c50a0033e3e7dd940aec3323267db014ce52",
+    "src/minimol/research_mrna_context.py": "44c0224b74d462c86d05ead363c69dd2d33bc8462e9e1da0a8bd71da6bdecfa5",
+    "src/minimol/research_mrna_transfer.py": "293e72f43c660d852485a082615b9d00450c8b2e1ce7b7004ada596a36a588fb",
+    "src/minimol/lab_runtime.py": "0e671887111c0ffddc9492d2a408c46bf16fb4ad40fd0c78d2e9f90e0dba566f",
+    "tests/unit/test_rna_stability.py": "7dfea48a4345f93d7fd1a2161292004d59bf363ad1f0ae87adae05dd81ea2013",
+    "LICENSES/RNA_Saluki_2022_Source_v1.md": "6942b5b44d5e5ce45fd0cc6c2875a0d05a3494b93baf20c03e6b72f208aa44c1",
+    "artifacts/rna_multitask_v1/input_preflight.json": "10d42cc4fb65fd74151af4c6599f8f9d67da174ae1dce2d5214fe6b7ae09effe",
+    "artifacts/rna_multitask_v1/metadata/zenodo6326409.json": "faf94b201c926a6f747594425f268487a02505aecd8a6c403c9b75082472a66c",
+    "data/raw/rna_stability_v1/rnahl-saluki-human.parquet": "0801a85464e57574cbd179e7ef1a84a7c09798bd8a673507f49713ba8856a0ed",
+    "data/raw/rna_stability_v1/rnahl-saluki-human_README.md": "0e9803de89f1bde8c79d883f1ed01c054bacdde7213ccae3c26ed446a0595a3c",
+    "data/raw/rna_stability_v1/rnahl-saluki-mouse.parquet": "0b91c1d94eb1636c42884f3e893cff657e22ed836ba79a5e423a09746660c100",
+    "data/raw/rna_stability_v1/rnahl-saluki-mouse_README.md": "1df6d38c5841b83a5f078ca5c35f2738c6e5c741cef6a582bffd463e113cdd7e"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "minimol_mrna_context_protocol_v1",
+  "source": "data/raw/rna_external_v1/mrl-sugimoto.parquet",
+  "data": "artifacts/mrna_context_v1/data",
+  "controls": "artifacts/mrna_context_v1/controls",
+  "runs": {
+    "11": "artifacts/mrna_context_v1/seed11",
+    "29": "artifacts/mrna_context_v1/seed29",
+    "47": "artifacts/mrna_context_v1/seed47"
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "bins": 16,
+  "epochs": 30,
+  "fit_seconds": 120,
+  "batch": 512,
+  "optimizer": "AdamW lr.001 weight_decay.001, standard-target MSE, gradclip5, earliest minimum completed-epoch VAL MAE",
+  "architecture": "shared 24-channel dilated gated region CNN on complete relative-position trimer maps; masked mean/max/learned position pooling,234->64->1",
+  "features": "all 3mer starts assigned to16relative bins per observed region; per-region length/composition/ATG counts; no rawsequence cropping",
+  "controls_recipe": "TRAIN median; Ridge alpha10 lsqr tol1e-4 maxiter200; ExtraTrees64 maxdepth16 minleaf2 sqrt seed11,n_jobs2; same full flattened map/mask/numeric inputs",
+  "selection": "nonneural comparator by VAL MAE only; fixed mean11/29/47 primary; allmethods reported",
+  "primary": "TEST MAE; paired2000group bootstrap seed20261207",
+  "quality_gate": "CI95 upper<0 and relativeMAEimprovement>=1%; at least200testgroups",
+  "partition": "gene and same-role exact nonempty region connected components; hash seed20261207 70/15/15; public preview genes forcedTRAIN",
+  "test_label_policy": "Parquet FLOAT pages handled as uint32 symbols; select TRAIN/VAL row symbols before float view; test floats only after all predictions and trainingreport pins persisted; Arrow decoder crosscheck only after prediction",
+  "device": "cpu",
+  "threads": 2,
+  "scope": "new Sugimoto full-observed-context task,gene/identity heldout within study; not external confirmation of old eGFPmodel; public source preview disclosure retained",
+  "automatic_publication": false,
+  "pins": {
+    "data/raw/rna_external_v1/mrl-sugimoto.parquet": "20cbcdb5104bd950e84973a69f003e28a1bf67dc43f36687621d7263b533e1ec",
+    "src/minimol/mrna_runtime.py": "7a0daeede49c7a21176586aa584528dd3a0709d38bed5442c4e289a8bd5fed1d",
+    "src/minimol/research_mrna_context.py": "44c0224b74d462c86d05ead363c69dd2d33bc8462e9e1da0a8bd71da6bdecfa5",
+    "src/minimol/parquet_sealed.py": "8be991f4f77964fcaffcff2e8671cbd76761f8eaa2be1a34a7cfc6263ea2459e",
+    "src/minimol/lab_runtime.py": "0e671887111c0ffddc9492d2a408c46bf16fb4ad40fd0c78d2e9f90e0dba566f",
+    "src/minimol/rna_cohort.py": "c7797c992f4ef1dd52234090e4d6c50a0033e3e7dd940aec3323267db014ce52",
+    "LICENSES/RNA_External_2022_Source_Review_v1.md": "be2c8b93a7ae61f67a4f20178e2a6c1cb59d14a418556e4e7e311ae95b2d5e46",
+    "configs/research/rna_full_context_pilot_v1.json": "79a08269666711404f2513238c6f0117adff4f2bdf7239958a33d56c1e3524aa"
+  }
+}

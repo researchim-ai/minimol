@@ -1,0 +1,83 @@
+{
+  "schema_version": "minimol_research_session_v1",
+  "title": "Lab Alpha dna: bounded reproducible study (scripted acceptance, not independent research)",
+  "wall_budget_seconds": 900,
+  "max_attempts_per_job": 2,
+  "jobs": [
+    {
+      "id": "input",
+      "request": {
+        "operation": "lab.dna.input",
+        "parameters": {
+          "config": "configs/lab/dna_yeast_study_v1.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [],
+      "bindings": {}
+    },
+    {
+      "id": "reference",
+      "request": {
+        "operation": "lab.carbon.reference",
+        "parameters": {
+          "config": "configs/lab/dna_yeast_study_v1.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "input"
+      ],
+      "bindings": {
+        "input": "input"
+      }
+    },
+    {
+      "id": "model",
+      "request": {
+        "operation": "lab.carbon.inspect",
+        "parameters": {
+          "config": "configs/lab/carbon_a_local_v1.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [],
+      "bindings": {}
+    },
+    {
+      "id": "benchmark",
+      "request": {
+        "operation": "lab.carbon.run",
+        "parameters": {
+          "config": "configs/lab/carbon_a_local_v1.json",
+          "scenario": "reference_benchmark",
+          "device": "cuda:0"
+        },
+        "wall_seconds": 180
+      },
+      "depends_on": [
+        "input",
+        "reference",
+        "model"
+      ],
+      "bindings": {
+        "input": "input",
+        "reference": "reference"
+      }
+    },
+    {
+      "id": "verify",
+      "request": {
+        "operation": "lab.carbon.verify",
+        "parameters": {},
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "benchmark"
+      ],
+      "bindings": {
+        "run": "benchmark"
+      }
+    }
+  ]
+}

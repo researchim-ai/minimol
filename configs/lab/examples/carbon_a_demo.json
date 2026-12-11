@@ -1,0 +1,10 @@
+{
+  "description": "Synthetic functional example only; not biological validation or actual TRAIN corpus",
+  "records": [
+    {
+      "id": "synthetic_demo",
+      "sequence": "ACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTACACGTAC",
+      "split": "train"
+    }
+  ]
+}

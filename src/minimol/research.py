@@ -11,10 +11,27 @@ from pathlib import Path
 from pydantic import BaseModel, ConfigDict, Field
 
 from minimol.hub.core import WORKSPACE, cache_destination, digest, read_json, write_json
+from minimol.lab_study_tools import TOOLS as LAB_STUDY_TOOLS
 from minimol.tracking import sha256_file
 
 # Each entry describes an existing CLI, never an arbitrary shell command.
 TOOLS = {
+    'dataset.index': dict(command=['minimol.agent_data', 'index'], required={}, optional={}, output='data.json', implicit_inputs=['configs/data/access_v3.json']),
+    'dataset.available': dict(command=['minimol.agent_data', 'available'], required={}, optional={}, output='data.json', implicit_inputs=['configs/data/access_v3.json']),
+    'dataset.show': dict(command=['minimol.agent_data', 'show'], required={'source': '--source'}, optional={}, output='data.json', implicit_inputs=['configs/data/access_v3.json']),
+    'dataset.verify': dict(command=['minimol.agent_data', 'verify'], required={'source': '--source'}, optional={}, output='data.json', implicit_inputs=['configs/data/access_v3.json']),
+    'dataset.fetch': dict(command=['minimol.agent_data', 'fetch'], required={'source': '--source', 'asset': '--asset'}, optional={}, output='data.json', implicit_inputs=['configs/data/access_v3.json']),
+    'rna.native.inspect': dict(command=['minimol.agent_rna', 'inspect'], required={'bundle': '--bundle'}, optional={}, output='model.json'),
+    'rna.native.replay': dict(command=['minimol.agent_rna', 'replay'], required={'predictions': '--predictions', 'reference': '--reference'}, optional={}, output='replay.json'),
+    'rna.mrna.single.predict': dict(command=['minimol.mrna_runtime', '--single'], required={'bundle': None, 'input': '--input'}, optional={}, output='predictions.json'),
+    'rna.mrna.ensemble.predict': dict(command=['minimol.mrna_runtime'], required={'bundle': None, 'input': '--input'}, optional={}, output='predictions.json'),
+    'rna.stability.single.predict': dict(command=['minimol.rna_stability_inference', '--single'], required={'bundle': None, 'input': '--input'}, optional={}, output='predictions.json'),
+    'rna.stability.ensemble.predict': dict(command=['minimol.rna_stability_inference'], required={'bundle': None, 'input': '--input'}, optional={}, output='predictions.json'),
+    'rna.mrna.data.prepare': dict(command=['minimol.research_mrna_context', 'prepare'], required={'config': None}, optional={}, output='data'),
+    'rna.mrna.controls': dict(command=['minimol.research_mrna_context', 'controls'], required={'config': None}, optional={}, output='controls'),
+    'rna.mrna.train': dict(command=['minimol.research_mrna_context', 'train'], required={'config': None, 'seed': '--seed'}, optional={}, output='training'),
+    'rna.stability.data.prepare': dict(command=['minimol.research_rna_stability', 'prepare'], required={'config': '--config'}, optional={}, output='data'),
+    'rna.stability.train': dict(command=['minimol.research_rna_stability', 'train'], required={'config': '--config', 'run': '--prepared'}, optional={}, output='training'),
     'cyp.bundle.build': dict(command=['minimol.research_cyp_bundle'], required={'config': None}, optional={}, output='package'),
     'cyp.native.predict': dict(command=['minimol.cyp_runtime'], required={'bundle': None,'input':'--input'}, optional={}, output='predictions.json'),
     'cyp.development.verify': dict(command=['minimol.research_cyp_verify'], required={'config': None}, optional={}, output='verification'),
@@ -297,6 +314,10 @@ TOOLS = {
 }
 
 
+# Lab Alpha composes the existing runner/session engine.
+TOOLS.update(LAB_STUDY_TOOLS)
+
+
 class Request(BaseModel):
     model_config = ConfigDict(extra='forbid', strict=True)
     schema_version: str = 'minimol_research_request_v1'
@@ -308,12 +329,14 @@ class Request(BaseModel):
 def capabilities():
     return dict(schema='minimol_research_tools_v1', purpose='agent-led molecular and biological research',
                 tools={key: dict(required=list(v['required']), optional=list(v['optional']),
-                                 output=v['output'], command=['python', '-m', *v['command']]) for key, v in TOOLS.items()},
+                                 output=v['output'], command=['python', '-m', *v['command']],
+                                 implicit_inputs=v.get('implicit_inputs', [])) for key, v in TOOLS.items()},
                 workflows=dict(
-                    datasets='catalog, review, fetch, lock, recipe, assembly and audit via minimol.hub',
+                    datasets='structured dataset.index/available/show/verify/fetch with recorded paths/terms/checksums; catalog, lock, recipe, assembly and audit via minimol.hub',
                     ml='CPU baselines,own molecular/RNA regressors,compact RNA sequence models,GB1 protein-fitness MLPs and real-reference CDS CNNs,censored Davis binding and matched WT/mutant potentials;matched controls,cards and inference',
                     llm='local causal-LM completion-only LoRA:preflight/train/native reload/generation plus measured-task numeric scoring; legacy CPU runner plus explicit GPU0 llm.pilot.* adapter with35%memory cap; QLoRA/DDP not implemented in this backend',
                     vlm='closed-vocabulary BloodMNIST cell image/text retrieval trainer,controls and evaluation; generative/open-vocabulary VLM not implemented',
+                    rna_native='Sugimoto observed-region MRL and human/mouse aggregate stability PC1: bundle/input-schema inspection, explicit-context single/ensemble prediction, native replay; frozen TRAIN/VAL preparation and bounded training; no test assessment operation added by these routes',
                     custom_research='agent edits code and runs research through development tools; no arbitrary-code operation in this runner'),
                 scope='local process orchestration and receipts; not an agent model or a security sandbox',
                 actor_or_reinforce_required=False)
@@ -323,12 +346,16 @@ def prepare(request, out):
     request = Request.model_validate(request)
     if request.schema_version != 'minimol_research_request_v1' or request.operation not in TOOLS:
         raise ValueError('unsupported research request schema/operation')
-    if request.wall_seconds > 300 and request.operation not in {'b3db.screen', 'solv.screen', 'protein.gb1.rank.screen', 'solv.context.screen', 'solv.context.cv', 'mixture.cv', 'mixture.fullpass', 'mixture.descriptor.cv', 'rna.castillo.predict'}:
-        raise ValueError('only bounded B3DB,Solv,Solv-Context and GB1 rank screens support a runner budget over 300 seconds')
+    if request.wall_seconds > 300 and request.operation not in {'rna.stability.train', 'b3db.screen', 'solv.screen', 'protein.gb1.rank.screen', 'solv.context.screen', 'solv.context.cv', 'mixture.cv', 'mixture.fullpass', 'mixture.descriptor.cv', 'rna.castillo.predict'}:
+        raise ValueError('only explicitly bounded training/screen operations, including RNA stability, support a runner budget over 300 seconds')
     spec = TOOLS[request.operation]
     keys = set(request.parameters)
     if not set(spec['required']) <= keys or keys-set(spec['required'])-set(spec['optional']):
         raise ValueError('missing or unknown tool parameters')
+    for name in spec.get('implicit_inputs', []):
+        path = (WORKSPACE/name).resolve()
+        if not path.is_relative_to((WORKSPACE/'configs').resolve()) or not path.is_file():
+            raise ValueError('declared implicit input must exist in local configs')
     argv = [sys.executable, '-m', *spec['command']]
     for key, flag in (spec['required'] | spec['optional']).items():
         if key not in request.parameters:
@@ -366,7 +393,7 @@ def execute(request, out):
     env = os.environ.copy()
     env.update(PYTHONPATH=str(WORKSPACE/'src'), OMP_NUM_THREADS='2', OPENBLAS_NUM_THREADS='2',
                MKL_NUM_THREADS='2', CUDA_VISIBLE_DEVICES='')
-    runner_device = request.parameters.get('device', 'cpu') if request.operation in {'cyp.train', 'rna.castillo.continue', 'rna.castillo.train', 'rna.castillo.predict', 'mixture.descriptor.refit', 'mixture.descriptor.cv', 'mixture.fullpass', 'mixture.cv', 'mixture.neural.screen', 'solv.context.cv.refit', 'solv.context.cv', 'solv.context.screen', 'solv.context.regularized', 'protein.gb1.rank.screen', 'protein.gb1.rank.confirm', 'solv.screen', 'solv.confirm', 'b3db.confirm', 'b3db.screen', 'admet.rank.train', 'admet.continuous.train', 'lipo.train', 'bbb.train', 'retro.train', 'cell.train', 'cell.parity', 'llm.pilot.classify', 'rank.assay.train', 'llm.pilot.train', 'llm.pilot.verify', 'llm.pilot.generate', 'davis.train', 'cds.reference.train', 'protein.gb1.train', 'rna.rank.train', 'rna.dev.train', 'rna.confirm.train', 'rna.masked.train', 'rna.readout.train', 'rna.grouped.train', 'rna.convergence.train', 'rna.pretrained.train'} else 'cpu'
+    runner_device = request.parameters.get('device', 'cpu') if request.operation in {'lab.carbon.run', 'cyp.train', 'rna.castillo.continue', 'rna.castillo.train', 'rna.castillo.predict', 'mixture.descriptor.refit', 'mixture.descriptor.cv', 'mixture.fullpass', 'mixture.cv', 'mixture.neural.screen', 'solv.context.cv.refit', 'solv.context.cv', 'solv.context.screen', 'solv.context.regularized', 'protein.gb1.rank.screen', 'protein.gb1.rank.confirm', 'solv.screen', 'solv.confirm', 'b3db.confirm', 'b3db.screen', 'admet.rank.train', 'admet.continuous.train', 'lipo.train', 'bbb.train', 'retro.train', 'cell.train', 'cell.parity', 'llm.pilot.classify', 'rank.assay.train', 'llm.pilot.train', 'llm.pilot.verify', 'llm.pilot.generate', 'davis.train', 'cds.reference.train', 'protein.gb1.train', 'rna.rank.train', 'rna.dev.train', 'rna.confirm.train', 'rna.masked.train', 'rna.readout.train', 'rna.grouped.train', 'rna.convergence.train', 'rna.pretrained.train'} else 'cpu'
     if runner_device == 'cuda:0':
         env['CUDA_VISIBLE_DEVICES'] = '0'
         env['CUBLAS_WORKSPACE_CONFIG'] = ':4096:8'

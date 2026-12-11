@@ -1,0 +1,56 @@
+{
+  "schema": "minimol_lab_alpha_catalog_v1",
+  "studies": {
+    "molecules": {
+      "plan": "configs/lab/session_molecules_alpha_v1.json",
+      "device": "cpu",
+      "assets": [
+        "artifacts/csv_lab_v2/inputs/cyp3a4_substrate_carbonmangels.csv",
+        "configs/lab/molecule_cyp_study_v1.json"
+      ],
+      "file_pins": {
+        "artifacts/csv_lab_v2/inputs/cyp3a4_substrate_carbonmangels.csv": "3313aaef5a803e8072cf9645e41e6cc80f7fafa593cd45f822470275ef20f4c9",
+        "configs/lab/molecule_cyp_study_v1.json": "eb212eabb17c40a483b4eff0e06435b89f32d31ce8aab89dae43597a310b61f9"
+      },
+      "scope": "Fresh three-control fit, validation selection and exact numeric export reproduction on existing535-row CYP development task"
+    },
+    "rna": {
+      "plan": "configs/lab/session_rna_alpha_v1.json",
+      "device": "cpu",
+      "assets": [
+        "configs/research/mrna_context_v1.json",
+        "data/raw/rna_external_v1/mrl-sugimoto.parquet",
+        "artifacts/mrna_context_v1/data",
+        "artifacts/mrna_context_v1/controls",
+        "artifacts/mrna_context_v1/seed11",
+        "artifacts/mrna_context_v1/package/bundle",
+        "artifacts/rna_agent_workflows_v1/inputs/mrna_input.json",
+        "artifacts/rna_agent_workflows_v1/inputs/mrna_single.json"
+      ],
+      "file_pins": {
+        "configs/research/mrna_context_v1.json": "975f6fc0708772c8cb1fe4b69fee0f5d482d821d1f9c4d01b343b2fb1ed9feec",
+        "data/raw/rna_external_v1/mrl-sugimoto.parquet": "20cbcdb5104bd950e84973a69f003e28a1bf67dc43f36687621d7263b533e1ec",
+        "artifacts/rna_agent_workflows_v1/inputs/mrna_input.json": "cacb6e8f53a204ee22c3995c5cb588ea3fc14cbdafea438bbb7940bf220f2837",
+        "artifacts/rna_agent_workflows_v1/inputs/mrna_single.json": "5e48adf5744829679792fa58d5866aabc4c8b99f59c403da0a90d4cb8c86385d"
+      },
+      "scope": "Frozen seed11 training reproduction, exact tensor/VAL replay, and existing single-model native API prediction replay; no new test access"
+    },
+    "dna": {
+      "plan": "configs/lab/session_dna_alpha_v1.json",
+      "device": "cuda:0",
+      "assets": [
+        "data/raw/carbon_yeast_eval_v1/GCF_000146045.2_R64_genomic.fna",
+        "data/raw/carbon_yeast_eval_v1/genomic.gff",
+        "configs/lab/dna_yeast_study_v1.json",
+        "configs/lab/carbon_a_local_v1.json"
+      ],
+      "file_pins": {
+        "data/raw/carbon_yeast_eval_v1/GCF_000146045.2_R64_genomic.fna": "fe42735d3e6242f8c40b457a232940e34ef15eb4502717e54a34ed118face4c1",
+        "data/raw/carbon_yeast_eval_v1/genomic.gff": "b96a0c177bad15c7d81147178aab28a4ba8535e5ebdca0d7ac04604321645abc",
+        "configs/lab/dna_yeast_study_v1.json": "993f021480e96590ab7e7edf7b704a2ab58d1e1276fbe020da7a5fad19bf0562",
+        "configs/lab/carbon_a_local_v1.json": "81714374a3718aa2474b5072fb5ce0208d458fd6abb51fab5a7fa0c40e5d6eff"
+      },
+      "scope": "Real original yeast FASTA/GFF crop, native Carbon-A benchmark and run integrity; publisher eval/seen, not own DNA training or unseen test"
+    }
+  }
+}

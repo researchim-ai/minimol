@@ -1,0 +1,91 @@
+{
+  "schema": "minimol_unified_release_build_v2",
+  "paths": {
+    "source_stage": "artifacts/release_candidate_v2/source_stage",
+    "wheel": "artifacts/release_candidate_v2/wheel/minimol-0.1.0-py3-none-any.whl",
+    "kit": "artifacts/research_kit_v2/build_agent_run/release/kit",
+    "cyp": "artifacts/cyp_canonical_v1/bundle_agent_run/package/bundle",
+    "mrna": "artifacts/mrna_context_v1/package/bundle",
+    "stability": "artifacts/rna_multitask_v1/package/bundle"
+  },
+  "examples": [
+    {
+      "id": "mrna-single",
+      "family": "mrna",
+      "single": true,
+      "input": "artifacts/rna_agent_workflows_v1/inputs/mrna_input.json",
+      "reference": "artifacts/rna_agent_workflows_v1/inputs/mrna_single.json"
+    },
+    {
+      "id": "mrna-ensemble",
+      "family": "mrna",
+      "single": false,
+      "input": "artifacts/rna_agent_workflows_v1/inputs/mrna_input.json",
+      "reference": "artifacts/rna_agent_workflows_v1/inputs/mrna_ensemble.json"
+    },
+    {
+      "id": "stability-human-single",
+      "family": "stability",
+      "single": true,
+      "input": "artifacts/rna_multitask_v1/package/input0.json",
+      "reference": "artifacts/rna_multitask_v1/package/expected0_seed11.json"
+    },
+    {
+      "id": "stability-human-ensemble",
+      "family": "stability",
+      "single": false,
+      "input": "artifacts/rna_multitask_v1/package/input0.json",
+      "reference": "artifacts/rna_multitask_v1/package/expected0_ensemble.json"
+    },
+    {
+      "id": "stability-mouse-single",
+      "family": "stability",
+      "single": true,
+      "input": "artifacts/rna_multitask_v1/package/input1.json",
+      "reference": "artifacts/rna_multitask_v1/package/expected1_seed11.json"
+    },
+    {
+      "id": "stability-mouse-ensemble",
+      "family": "stability",
+      "single": false,
+      "input": "artifacts/rna_multitask_v1/package/input1.json",
+      "reference": "artifacts/rna_multitask_v1/package/expected1_ensemble.json"
+    }
+  ],
+  "evidence": {
+    "cpu-21-profiles.json": "artifacts/cpu_performance_v1/native/report.json",
+    "mrna-quality.json": "artifacts/mrna_context_v1/assessment/report.json",
+    "mrna-transfer-negative.json": "artifacts/mrna_transfer_v1/assessment/report.json",
+    "stability-quality.json": "artifacts/rna_multitask_v1/assessment/report.json",
+    "agent-workflows.json": "artifacts/rna_agent_workflows_v1/acceptance.json",
+    "git-free-source-hygiene.json": "artifacts/release_candidate_v2/source_stage/source_hygiene.json"
+  },
+  "pins": {
+    "artifacts/cpu_performance_v1/native/report.json": "a8473391a9c94977875a2314aa85ed0dcd1971e458cea4c3a8dde1dfe4a9e763",
+    "artifacts/cyp_canonical_v1/bundle_agent_run/package/bundle/manifest.json": "35414b7daca4337f98f2bdc878e7269eaae4f257c5c9a0c70ffad8ed92939f46",
+    "artifacts/mrna_context_v1/assessment/report.json": "68e1909d7207641a76ba42087830d0ddf35a9addc78b473195f128a24175e677",
+    "artifacts/mrna_context_v1/package/bundle/manifest.json": "f37add7a9003bc76d921b80d669582750da7b11d3e5f87342873a20b377c18e5",
+    "artifacts/mrna_transfer_v1/assessment/report.json": "cef6ce1b64dc1338a8fed1d3f23fa6a0782c36631b6fceb2d9e0049bb226302f",
+    "artifacts/research_kit_v2/build_agent_run/release/kit/kit_manifest.json": "300b863bc9889f5660e8213676b5a7cfb90ed6fc6e0c132565410ecac01ae849",
+    "artifacts/rna_agent_workflows_v1/acceptance.json": "a63374a4d11f890d591478b65ce513c92e2c6259c4a8eea7322868d4457627ef",
+    "artifacts/rna_agent_workflows_v1/inputs/mrna_ensemble.json": "7abb3fe9fc6fe65660713f4895bcd992e4ef8a3da7b9835b7ee76b509cb4222a",
+    "artifacts/rna_agent_workflows_v1/inputs/mrna_input.json": "cacb6e8f53a204ee22c3995c5cb588ea3fc14cbdafea438bbb7940bf220f2837",
+    "artifacts/rna_agent_workflows_v1/inputs/mrna_single.json": "5e48adf5744829679792fa58d5866aabc4c8b99f59c403da0a90d4cb8c86385d",
+    "artifacts/rna_multitask_v1/assessment/report.json": "0cd904ecb759de55c544245c8c5afeb75093f1b6b1f7fa18add603183142926a",
+    "artifacts/rna_multitask_v1/package/bundle/manifest.json": "44973665d4dd8c9aa034b84103034f49bb009f491f0bced10b23c72227d15deb",
+    "artifacts/rna_multitask_v1/package/expected0_ensemble.json": "419e4fd9c6f126cd41b7ebc1a4473f379165265036f5ade83b91e21351a30405",
+    "artifacts/rna_multitask_v1/package/expected0_seed11.json": "988ac0fc327a8b54fb4629b31f12daf625723a688e180730bdd023027adcd88e",
+    "artifacts/rna_multitask_v1/package/expected1_ensemble.json": "bb44b36eddbfc228474521fe5cd4387623ee8658c15361ef469b27c2e040658e",
+    "artifacts/rna_multitask_v1/package/expected1_seed11.json": "11991f6d908b8b1e4196060bf9a678e1797c476de03816ee5406209d7fb9bfe8",
+    "artifacts/rna_multitask_v1/package/input0.json": "67c49a2be85bd20031cba56898e04f34ff856f8ea027463f80a1280e38a1f0ed",
+    "artifacts/rna_multitask_v1/package/input1.json": "98354be834775a7a67a7bb3d58a17318a8b6254517b5bf6168d7ebf5aa6be2e9",
+    "configs/rights/model_weights_v11.json": "f841fc58421cb18757fd2fd132be1d26ea161561edaaaede32f5a4a4d9fbda08",
+    "pyproject.toml": "06621b13763e5769f63375f8f03de7b8da7aba2e6f1f7d2a92ef73b2b9d851bd",
+    "scripts/build_release_candidate_v2.py": "60ef56d607e18d1f2d67ba838eb645eb6548a393ab9cbb73989e1252ff043995",
+    "scripts/check_release_source_v2.py": "7b9584a20e3735db19c4110f0247cf437f1aa108e52dfda54dfd4cb6e06dceb7",
+    "scripts/verify_release_v2.py": "1075a7d921f4334ce21c5a00eda0d2a979c142b277bdf98e10627e542ef53ad5",
+    "src/minimol/release_demo.py": "e995b4cb8b0b97b9476ccd46ed603318761b130205d9d4d6477ace0b1837ecf1",
+    "tests/unit/test_unified_release.py": "a6052e41fda0495fac42cf329316d680739365e37a97381e729c48e56f6ad399"
+  },
+  "publication": false
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "minimol_data_access_v1",
+  "sources": [
+    {
+      "id": "carbon.yeast_gene_eval_seen",
+      "title": "Carbon-A documented RefSeq yeast gene-level evaluation files",
+      "domain": "sequence",
+      "version": "GCF_000146045.2",
+      "source_url": "https://huggingface.co/HuggingFaceBio/Carbon-A-1.2B",
+      "citation": "NCBI RefSeq Saccharomyces cerevisiae S288C GCF_000146045.2, Carbon-A documented eval/seen example",
+      "terms": {
+        "license": "Dataset-specific license not stated in model README; retain upstream RefSeq attribution, do not extend model Apache-2.0 to reference data",
+        "recorded_status": "LOCAL_BENCHMARK_SNAPSHOT_NO_DATA_REDISTRIBUTION",
+        "evidence": "configs/data/carbon_yeast_eval_v1.json and raw download receipts"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/carbon_yeast_eval_v1/GCF_000146045.2_R64_genomic.fna",
+          "role": "raw_sequence",
+          "sha256": "fe42735d3e6242f8c40b457a232940e34ef15eb4502717e54a34ed118face4c1",
+          "bytes": 12310392,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/eval/seen/GCF_000146045.2/GCF_000146045.2_R64_genomic.fna"
+        },
+        {
+          "key": "file2",
+          "path": "data/raw/carbon_yeast_eval_v1/genomic.gff",
+          "role": "reference_annotation",
+          "sha256": "b96a0c177bad15c7d81147178aab28a4ba8535e5ebdca0d7ac04604321645abc",
+          "bytes": 12437498,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/eval/seen/GCF_000146045.2/genomic.gff"
+        },
+        {
+          "key": "file3",
+          "path": "data/raw/carbon_yeast_gene_eval_v1/cds_from_genomic.fna",
+          "role": "reference_annotation",
+          "sha256": "aeddec6b17664a18f59802f286c11be83ed873120cbda40f6c390800a5cc17de",
+          "bytes": 10217356,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/eval/seen/GCF_000146045.2/cds_from_genomic.fna"
+        },
+        {
+          "key": "file4",
+          "path": "data/raw/carbon_yeast_gene_eval_v1/sequence_report.jsonl",
+          "role": "reference_annotation",
+          "sha256": "92e05f8b589c1a8603b65639a269bbbb960f2b822376bf692941b7852c0c1f34",
+          "bytes": 5474,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/eval/seen/GCF_000146045.2/sequence_report.jsonl"
+        }
+      ]
+    }
+  ]
+}

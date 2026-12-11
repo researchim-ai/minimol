@@ -1,0 +1,101 @@
+{
+  "schema": "minimol_data_access_v1",
+  "sources": [
+    {
+      "id": "carbon_a.expansion_train_1",
+      "title": "Carbon-A TRAIN source: Trichoderma, Clavispora",
+      "domain": "sequence",
+      "version": "545009ce090fa66175e72c1e5c3c140566a67b5cff7cc273e9840128e088a54b",
+      "source_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data",
+      "citation": "HuggingFaceBio Carbon-A RefSeq-derived training corpus",
+      "terms": {
+        "license": "Apache-2.0 publisher training bucket declaration",
+        "recorded_status": "PUBLISHER_TERMS_RECORDED_TRAIN_ONLY",
+        "evidence": "LICENSES/Carbon_Training_Data_v1.md"
+      },
+      "upstream_split": "train",
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/gene_expansion_v4/seq_fungi_part29_sub16.parquet",
+          "role": "train",
+          "sha256": "366bd99a7d81a458d0f8aacc3c0f0d7edd3834f058ecd69dd1689f53adc86f92",
+          "bytes": 424542326,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/train/fungi/seq_fungi_part29_sub16.parquet"
+        }
+      ]
+    },
+    {
+      "id": "carbon_a.expansion_train_2",
+      "title": "Carbon-A TRAIN source: Ilyonectria",
+      "domain": "sequence",
+      "version": "285784934a51779ccbc118a7893875ba2a746a4ce940adcb349a969bb6bbfb07",
+      "source_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data",
+      "citation": "HuggingFaceBio Carbon-A RefSeq-derived training corpus",
+      "terms": {
+        "license": "Apache-2.0 publisher training bucket declaration",
+        "recorded_status": "PUBLISHER_TERMS_RECORDED_TRAIN_ONLY",
+        "evidence": "LICENSES/Carbon_Training_Data_v1.md"
+      },
+      "upstream_split": "train",
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/gene_expansion_v4/seq_fungi_part13_sub17.parquet",
+          "role": "train",
+          "sha256": "254d3a2b9ecbd5c0f269df29fe085284ab1eae31f522f263818a9a5f4be026dd",
+          "bytes": 347232407,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/train/fungi/seq_fungi_part13_sub17.parquet"
+        }
+      ]
+    },
+    {
+      "id": "carbon_a.expansion_train_3",
+      "title": "Carbon-A TRAIN source: Nematocida, Gilbertella",
+      "domain": "sequence",
+      "version": "46ade8260e07e4b7323af6da9d0485ae425064c6c8f20e48d5a51af204c9045c",
+      "source_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data",
+      "citation": "HuggingFaceBio Carbon-A RefSeq-derived training corpus",
+      "terms": {
+        "license": "Apache-2.0 publisher training bucket declaration",
+        "recorded_status": "PUBLISHER_TERMS_RECORDED_TRAIN_ONLY",
+        "evidence": "LICENSES/Carbon_Training_Data_v1.md"
+      },
+      "upstream_split": "train",
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/gene_expansion_v4/seq_fungi_part17_sub10.parquet",
+          "role": "train",
+          "sha256": "f5c445dfe225b19073ef75d49d812b2fb3298d1ede461cefbb1baf999aeaac0c",
+          "bytes": 184334322,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/train/fungi/seq_fungi_part17_sub10.parquet"
+        }
+      ]
+    },
+    {
+      "id": "carbon_a.expansion_train_4",
+      "title": "Carbon-A TRAIN source: Suillus",
+      "domain": "sequence",
+      "version": "01c201b3e51f8df9a7362b1d5955f59ced15ab9f89a106a38904f7d98e812942",
+      "source_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data",
+      "citation": "HuggingFaceBio Carbon-A RefSeq-derived training corpus",
+      "terms": {
+        "license": "Apache-2.0 publisher training bucket declaration",
+        "recorded_status": "PUBLISHER_TERMS_RECORDED_TRAIN_ONLY",
+        "evidence": "LICENSES/Carbon_Training_Data_v1.md"
+      },
+      "upstream_split": "train",
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/gene_expansion_v4/seq_fungi_part10_sub12.parquet",
+          "role": "train",
+          "sha256": "6bb2bca251df0af9bf63bc95f4ec249ce0b4cf12d0989194d12e62294ff7bb5a",
+          "bytes": 292156627,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/train/fungi/seq_fungi_part10_sub12.parquet"
+        }
+      ]
+    }
+  ]
+}

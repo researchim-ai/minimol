@@ -1,0 +1,137 @@
+{
+  "schema": "minimol_own_model_series_v1",
+  "priority": "Own compact models for endpoints outside Carbon-A native DNA CDS annotation",
+  "carbon_a_role": "Optional third-party lab instrument; not a required teacher, dependency or primary release comparison for this series",
+  "historical_cds_branch": {
+    "preserve_weights_and_evidence": true,
+    "default_new_training": false,
+    "reason": "User redirected own-series priorities to non-overlapping tasks; existing CDS studies remain research history"
+  },
+  "families": [
+    {
+      "id": "rna_translation",
+      "priority": 1,
+      "endpoint": "Measured MRL within explicit experimental context",
+      "status": "TRAINED_LOCAL_BUNDLES",
+      "parameters_single_observed_region": 20633,
+      "evidence": "docs/Full_Context_RNA_v1.md",
+      "next": "Package the observed-region and synthetic eGFP tasks separately; verify input context, group splits, all-seed inference and a clean-install example",
+      "limitations": "Not universal translation prediction; cross-study transfer is not established"
+    },
+    {
+      "id": "rna_stability",
+      "priority": 1,
+      "endpoint": "Human/mouse species-specific aggregate stability PC1",
+      "status": "TRAINED_LOCAL_BUNDLE_WITH_PRIMARY_COMPARISON",
+      "parameters_single": 24762,
+      "evidence": "docs/RNA_Stability_v1.md",
+      "next": "Release the fixed shared model and ensemble with true splice-input validation, units and per-species quality limits",
+      "limitations": "Output is aggregate PC1, not half-life in hours; secondary mouse gain is inconclusive"
+    },
+    {
+      "id": "molecular_cyp",
+      "priority": 1,
+      "endpoint": "Six separate CYP2C9/2D6/3A4 substrate or inhibitor tasks",
+      "status": "TRAINED_LOCAL_BUNDLES_WITH_CONSUMED_TEST_ASSESSMENT",
+      "parameters_single_per_endpoint": 207217,
+      "evidence": "docs/CYP_Canonical_Models_v1.md",
+      "next": "Package each endpoint with fixed preprocessing and source notices; preserve consumed-test results and prohibit further test-based tuning",
+      "limitations": "No all-endpoint superiority, clinical or general ADMET claim"
+    },
+    {
+      "id": "molecular_properties",
+      "priority": 2,
+      "endpoint": "Solubility, BBB/logBB and lipophilicity under their separate task contracts",
+      "status": "MIXED_TRAINED_BUNDLES_AND_RESEARCH_RECIPES",
+      "evidence": "docs/Research_Kit_v2.md",
+      "next": "Select release candidates by existing evidence and supported context; unify inference examples, units and applicability checks",
+      "limitations": "Properties, solvents, units and model readiness are task-specific"
+    },
+    {
+      "id": "protein_fitness",
+      "priority": 2,
+      "endpoint": "Measured GB1 four-position variant fitness/ranking",
+      "status": "TRAINED_LOCAL_SINGLE_ASSAY_BUNDLE",
+      "parameters_single": 19073,
+      "evidence": "docs/Protein_and_CDS_Models_v1.md",
+      "next": "Keep the current assay-specific release; prepare a separately preregistered multi-assay extension with per-assay source terms and protein/family split checks",
+      "limitations": "Current model is not a universal protein or pathogenicity predictor"
+    },
+    {
+      "id": "regulatory_activity",
+      "priority": 2,
+      "endpoint": "Measured MPRA/lentiMPRA regulatory activity and supported edit effects",
+      "status": "EXISTING_RESEARCH_BRANCH",
+      "evidence": "docs/Reg_Tiny_Inference.md",
+      "next": "Audit existing own-model candidates and release only supported assay/cell-context profiles; compare to activity baselines rather than CDS annotation",
+      "limitations": "DNA input alone does not make this a Carbon-A CDS task; measured regulatory labels are required"
+    },
+    {
+      "id": "retrosynthesis_ranking",
+      "priority": 3,
+      "endpoint": "Reaction or route ranking within a defined candidate/search protocol",
+      "status": "TRAINED_RANKER_PILOT",
+      "evidence": "docs/RetroRank_Trained_Pilot_v1.md",
+      "next": "Validate ranking and route-search metrics separately before promoting this pilot to the main release",
+      "limitations": "Not an established general synthesis planner or experimental synthesis guarantee"
+    }
+  ],
+  "release_gates": [
+    "Own trained weights, exact endpoint/context and valid native inference example",
+    "Recorded data paths, source terms, attribution and split provenance",
+    "Fixed selection recipe, retained controls, honest quality and consumed-test limits",
+    "Measured parameter count, payload bytes and hardware-specific runtime",
+    "Reproducible installation and model retrieval; local-only bundles must be marked",
+    "Apache-2.0 for eligible own weights, separate original-source notices"
+  ],
+  "next_execution_order": [
+    "Complete fresh dependency bootstrap and local asset installation before public release; current installed-wheel tests reuse existing dependencies.",
+    "Preregister a measured multi-assay protein fitness extension with per-assay source terms, protein/family splits and source QA before any new fitting.",
+    "Use the panel and RNA workflows for reproducible task-specific research; retain all native invalid/fallback, units, context and consumed-test restrictions."
+  ],
+  "automatic_publication": false,
+  "independent_lab_confirmation": false,
+  "latest_runtime": "docs/Own_Series_Extended_v2.md",
+  "latest_execution": "artifacts/own_series_v2/execution_report.json",
+  "packaged_release_candidates": {
+    "families": [
+      "rna_translation",
+      "rna_stability",
+      "molecular_cyp"
+    ],
+    "task_contexts": 9,
+    "inference_profiles": 18,
+    "stored_seed_models": 24,
+    "stored_parameters": 3866091,
+    "local_package": "artifacts/own_series_v1/package",
+    "archive": "artifacts/own_series_v1/minimol-own-rna-cyp-v1.tar.gz",
+    "installed_runtime_check": "PASS_EXISTING_DEPENDENCIES",
+    "carbon_required": false,
+    "new_training": false,
+    "public_upload": false
+  },
+  "extended_package": {
+    "families": 6,
+    "task_contracts": 12,
+    "inference_profiles": 23,
+    "local_package": "artifacts/own_series_v2/package",
+    "archive": "artifacts/own_series_v2/minimol-own-extended-v2.tar.gz",
+    "added_profiles": [
+      "solv-single",
+      "solv-ensemble",
+      "bbb-single",
+      "gb1-single",
+      "gb1-ensemble"
+    ],
+    "new_workflows": [
+      "molecule property panel",
+      "within-assay GB1 variant ranking"
+    ],
+    "bbb_default": false,
+    "bbb_primary_gain_confirmed": false,
+    "new_training": false,
+    "new_quality_assessment": false,
+    "carbon_required": false,
+    "public_upload": false
+  }
+}

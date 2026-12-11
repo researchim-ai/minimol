@@ -1,0 +1,12 @@
+{
+  "schema": "minimol_lab_dna_crop_v1",
+  "fasta": "data/raw/carbon_yeast_eval_v1/GCF_000146045.2_R64_genomic.fna",
+  "gff": "data/raw/carbon_yeast_eval_v1/genomic.gff",
+  "fasta_sha256": "fe42735d3e6242f8c40b457a232940e34ef15eb4502717e54a34ed118face4c1",
+  "gff_sha256": "b96a0c177bad15c7d81147178aab28a4ba8535e5ebdca0d7ac04604321645abc",
+  "reference_id": "NC_001133.9",
+  "start0": 98304,
+  "length": 2040,
+  "source_role": "publisher eval/seen, development only",
+  "source_manifest": "configs/data/carbon_yeast_gene_eval_v1.json"
+}

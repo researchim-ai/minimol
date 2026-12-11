@@ -1,0 +1,77 @@
+{
+  "schema": "minimol_data_access_v1",
+  "sources": [
+    {
+      "id": "carbon_a.basidio_v7_train_1",
+      "title": "Mixed TRAIN shard with metadata-selected Agaricomycetes rows",
+      "domain": "sequence",
+      "version": "3a5fdc4cba4fd23034b0bd0095a5a47916044751c9a7cccf5cd250b0d0dd7aeb",
+      "source_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data",
+      "citation": "HuggingFaceBio Carbon-A RefSeq-derived training corpus",
+      "terms": {
+        "license": "Apache-2.0 publisher packed-training release",
+        "recorded_status": "SOURCE_TERMS_RECORDED_TRAIN_ONLY_ROW_FILTERED",
+        "evidence": "LICENSES/Basidio_Training_v7.md"
+      },
+      "upstream_split": "train",
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/gene_basidio_v7/seq_fungi_part25_sub9.parquet",
+          "role": "raw_train_mixed_source",
+          "sha256": "755d434f269c749dbecec13659f9a37949d0229d667f0b18e7554820c58753fb",
+          "bytes": 458915724,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/train/fungi/seq_fungi_part25_sub9.parquet"
+        }
+      ]
+    },
+    {
+      "id": "carbon_a.basidio_v7_train_2",
+      "title": "Mixed TRAIN shard with metadata-selected Agaricomycetes rows",
+      "domain": "sequence",
+      "version": "f24316f22ec8e6a74e22f41b8e4465c7a5be17a7a54988cc19dad29eb1231f85",
+      "source_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data",
+      "citation": "HuggingFaceBio Carbon-A RefSeq-derived training corpus",
+      "terms": {
+        "license": "Apache-2.0 publisher packed-training release",
+        "recorded_status": "SOURCE_TERMS_RECORDED_TRAIN_ONLY_ROW_FILTERED",
+        "evidence": "LICENSES/Basidio_Training_v7.md"
+      },
+      "upstream_split": "train",
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/gene_basidio_v7/seq_fungi_part2_sub8.parquet",
+          "role": "raw_train_mixed_source",
+          "sha256": "0cdafc16ffb1cb03c0353729f49e3f4ae2a37bc3c28b68054bfb50be64b4361e",
+          "bytes": 454987115,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/train/fungi/seq_fungi_part2_sub8.parquet"
+        }
+      ]
+    },
+    {
+      "id": "carbon_a.basidio_v7_train_3",
+      "title": "Mixed TRAIN shard with metadata-selected Agaricomycetes rows",
+      "domain": "sequence",
+      "version": "fba8b407f1dd68bb173fbd838402236dda1beb719bec8cb1341f3fa07d25955e",
+      "source_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data",
+      "citation": "HuggingFaceBio Carbon-A RefSeq-derived training corpus",
+      "terms": {
+        "license": "Apache-2.0 publisher packed-training release",
+        "recorded_status": "SOURCE_TERMS_RECORDED_TRAIN_ONLY_ROW_FILTERED",
+        "evidence": "LICENSES/Basidio_Training_v7.md"
+      },
+      "upstream_split": "train",
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/gene_basidio_v7/seq_fungi_part15_sub5.parquet",
+          "role": "raw_train_mixed_source",
+          "sha256": "1e97bdaf3aa1cbba317af603161e3fc9920ef5212e3c9b52ffe93d2a7111a59e",
+          "bytes": 459860295,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/train/fungi/seq_fungi_part15_sub5.parquet"
+        }
+      ]
+    }
+  ]
+}

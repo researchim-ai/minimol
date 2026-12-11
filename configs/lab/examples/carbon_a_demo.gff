@@ -1,0 +1,4 @@
+##gff-version 3
+# Synthetic illustrative labels, not a biological reference
+synthetic_demo	MinimolToy	CDS	1	48	.	+	0	ID=toy_plus
+synthetic_demo	MinimolToy	CDS	91	150	.	-	0	ID=toy_minus

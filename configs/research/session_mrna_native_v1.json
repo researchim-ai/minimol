@@ -1,0 +1,110 @@
+{
+  "schema_version": "minimol_research_session_v1",
+  "title": "Sugimoto observed-region MRL: source verification -> bundle contract -> native inference -> golden replay",
+  "wall_budget_seconds": 420,
+  "max_attempts_per_job": 2,
+  "jobs": [
+    {
+      "id": "source",
+      "request": {
+        "operation": "dataset.show",
+        "parameters": {
+          "source": "rna.sugimoto2022"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [],
+      "bindings": {}
+    },
+    {
+      "id": "verify",
+      "request": {
+        "operation": "dataset.verify",
+        "parameters": {
+          "source": "rna.sugimoto2022"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "source"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "inspect",
+      "request": {
+        "operation": "rna.native.inspect",
+        "parameters": {
+          "bundle": "artifacts/mrna_context_v1/package/bundle"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [],
+      "bindings": {}
+    },
+    {
+      "id": "mrna_single",
+      "request": {
+        "operation": "rna.mrna.single.predict",
+        "parameters": {
+          "bundle": "artifacts/mrna_context_v1/package/bundle",
+          "input": "artifacts/rna_agent_workflows_v1/inputs/mrna_input.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "verify",
+        "inspect"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "mrna_single_replay",
+      "request": {
+        "operation": "rna.native.replay",
+        "parameters": {
+          "reference": "artifacts/rna_agent_workflows_v1/inputs/mrna_single.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "mrna_single"
+      ],
+      "bindings": {
+        "predictions": "mrna_single"
+      }
+    },
+    {
+      "id": "mrna_ensemble",
+      "request": {
+        "operation": "rna.mrna.ensemble.predict",
+        "parameters": {
+          "bundle": "artifacts/mrna_context_v1/package/bundle",
+          "input": "artifacts/rna_agent_workflows_v1/inputs/mrna_input.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "verify",
+        "inspect"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "mrna_ensemble_replay",
+      "request": {
+        "operation": "rna.native.replay",
+        "parameters": {
+          "reference": "artifacts/rna_agent_workflows_v1/inputs/mrna_ensemble.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "mrna_ensemble"
+      ],
+      "bindings": {
+        "predictions": "mrna_ensemble"
+      }
+    }
+  ]
+}

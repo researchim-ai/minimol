@@ -1,0 +1,117 @@
+{
+  "schema": "minimol_gene_program_v1",
+  "status": "PLANNED_TRAINING_NOT_READY",
+  "purpose": "Own compact eukaryotic gene models; genuine quality-win goal against Carbon-A within declared scope, no guaranteed improvement",
+  "current_baseline": "artifacts/carbon_gene_pipeline_v2/assessment/report.json",
+  "first_scope": "bounded fungal clade; additional annotated assemblies required",
+  "initial_parameter_cap": 5000000,
+  "conditional_size_targets": [
+    1000000,
+    20000000
+  ],
+  "initial_training_wall_cap_seconds": 1200,
+  "training_automatic_now": false,
+  "holdout_reuse_for_tuning": false,
+  "actor_or_reinforce_required": false,
+  "automatic_publication": false,
+  "stages": [
+    {
+      "id": "gene-data-contract",
+      "depends_on": [],
+      "acceptance": [
+        "Exact source URLs/paths/revisions/terms for a bounded fungal dataset; declare isoform/partial/pseudogene/phase/noncanonical policies and count all exclusions.",
+        "TRAIN/VAL/reserved assembly/species grouping plus input/homology overlap audit; no scored yeast diagnostic reused as blind test."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "gene-structured-targets",
+      "depends_on": [
+        "gene-data-contract"
+      ],
+      "acceptance": [
+        "Generate strand-aware7state phase labels and4boundary targets only from reference annotations.",
+        "Coordinate/strand/phase roundtrips and interrupted exon fixtures pass; no reference-dependent inference inputs."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "gene-compact-architecture",
+      "depends_on": [
+        "gene-structured-targets"
+      ],
+      "acceptance": [
+        "Implement local base encoder+coarse long-context branch and separate state/boundary heads, at most5M measured parameters.",
+        "Native16\u201398kb context contracts, per-position local normalization, exact coordinate alignment and inference export parity; do not register an untrained model as ready."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "gene-own-decoder",
+      "depends_on": [
+        "gene-structured-targets"
+      ],
+      "acceptance": [
+        "Implement own frame/start-stop/splice grammar and Viterbi; independent exact small-sequence brute-force checks.",
+        "Own pipeline has no required Carbon-A learned decoder/confidence weights; any borrowed code/notices explicit."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "gene-fixed-training-backend",
+      "depends_on": [
+        "gene-compact-architecture",
+        "gene-own-decoder"
+      ],
+      "acceptance": [
+        "TRAIN-only objectives/normalization/sampling, validation-only checkpoint selection; supervised baseline before structured-loss ablation.",
+        "Bounded native-GPU profile, then one20minute initial screen; no implicit training launched by this plan."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "gene-matched-development",
+      "depends_on": [
+        "gene-fixed-training-backend"
+      ],
+      "acceptance": [
+        "Evaluate our complete pipeline and frozen native Carbon-A on identical complete VAL assemblies with matched labels and output conventions.",
+        "Gene/exon/boundary/base metrics plus confidence-free counts; distinguish pretrained transfer from matched-data adaptation."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "gene-independent-assessment",
+      "depends_on": [
+        "gene-matched-development"
+      ],
+      "acceptance": [
+        "Freeze a reserved source-backed cohort and all weights/thresholds/decoders before final scoring.",
+        "Primary proposed target:positive macro gene-F1 delta with paired genome-level uncertainty; noninferiority bounds for other metrics fixed before fitting; no superiority from consumed yeast examples."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "gene-confirmation-and-package",
+      "depends_on": [
+        "gene-independent-assessment"
+      ],
+      "acceptance": [
+        "Only after promising development:three predeclared seed confirmation within explicit remaining budget.",
+        "Own model/runtime/cards/provenance, actual parameter/time/memory, source notices, Apache2ownweights only when provenance supports it; public upload separate."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    }
+  ],
+  "evidence_done": [
+    "whole yeast chromosome-I native Carbon-A pipeline",
+    "compact native1024bp tiling with same author decoder as negative hybrid",
+    "both default and all-gene threshold scoring, warning retained",
+    "independent nucleotide count replay"
+  ],
+  "not_completed": [
+    "own eukaryotic gene training data/targets",
+    "new trainable structured architecture and own gene decoder",
+    "independent or matched-training superiority"
+  ]
+}

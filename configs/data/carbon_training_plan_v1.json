@@ -1,0 +1,102 @@
+{
+  "schema": "minimol_carbon_training_plan_v1",
+  "status": "TWO_TRAIN_PILOTS_VERIFIED_STRUCTURED_GENE_TRAINING_NOT_READY",
+  "index": "configs/data/carbon_training_sources_v1.json",
+  "carbon_a": {
+    "publisher_train_shards": 4561,
+    "listed_fungi_objects": 450,
+    "listing_snapshot": "data/raw/carbon_training_catalog_v1/carbon_a_fungi.json",
+    "selected_train_file": "data/raw/carbon_training_pilot_v1/carbon_a_fungi.parquet",
+    "local_rows": 3176,
+    "binary_cds_warmup": true,
+    "full_transcript_phase_targets": false,
+    "assembly_mapping_still_required": true,
+    "holdout_reuse": false
+  },
+  "carbon_x": {
+    "dataset": "HuggingFaceBio/FineDNA",
+    "revision": "e918c3649ffc614684d10e46e1eb5ba41170e7f9",
+    "local_sequence_analysis_rows": 7561,
+    "available_sft_files": [
+      {
+        "path": "sft/biology_qa/train-00000-of-00001.parquet",
+        "bytes": 13004423,
+        "sha256": "a3e8083eba11d0b25a7bb130861375d09d0ee07ed9ab7a1f690d853d6c029f7d",
+        "download_url": "https://huggingface.co/datasets/HuggingFaceBio/FineDNA/resolve/e918c3649ffc614684d10e46e1eb5ba41170e7f9/sft/biology_qa/train-00000-of-00001.parquet"
+      },
+      {
+        "path": "sft/chat/train-00000-of-00001.parquet",
+        "bytes": 9184779,
+        "sha256": "1c118f0aff751f95c9e3996e1fadd7ab51a18ba6a74f56467603ca6af78038b8",
+        "download_url": "https://huggingface.co/datasets/HuggingFaceBio/FineDNA/resolve/e918c3649ffc614684d10e46e1eb5ba41170e7f9/sft/chat/train-00000-of-00001.parquet"
+      },
+      {
+        "path": "sft/dna_computation/train-00000-of-00001.parquet",
+        "bytes": 80288711,
+        "sha256": "7b10af0d2ede9891435322dfb6e3a959909cef7ce7689b0a1d1f3234e9980a4a",
+        "download_url": "https://huggingface.co/datasets/HuggingFaceBio/FineDNA/resolve/e918c3649ffc614684d10e46e1eb5ba41170e7f9/sft/dna_computation/train-00000-of-00001.parquet"
+      },
+      {
+        "path": "sft/instruction_following/train-00000-of-00001.parquet",
+        "bytes": 15613170,
+        "sha256": "596127398975e4ab8d7792881874252137049098353645ebbc263b9e63aeb0c3",
+        "download_url": "https://huggingface.co/datasets/HuggingFaceBio/FineDNA/resolve/e918c3649ffc614684d10e46e1eb5ba41170e7f9/sft/instruction_following/train-00000-of-00001.parquet"
+      },
+      {
+        "path": "sft/mix/train-00000-of-00003.parquet",
+        "bytes": 423599995,
+        "sha256": "26b00d8ac48b737e529a5abf29c62abe04e4f160c907698639f6d0ebe312a7bd",
+        "download_url": "https://huggingface.co/datasets/HuggingFaceBio/FineDNA/resolve/e918c3649ffc614684d10e46e1eb5ba41170e7f9/sft/mix/train-00000-of-00003.parquet"
+      },
+      {
+        "path": "sft/mix/train-00001-of-00003.parquet",
+        "bytes": 421229397,
+        "sha256": "3caf35e5058c3f9bd00425128b8edfd0d98f408b193d9509b9f69c13d0e4b09e",
+        "download_url": "https://huggingface.co/datasets/HuggingFaceBio/FineDNA/resolve/e918c3649ffc614684d10e46e1eb5ba41170e7f9/sft/mix/train-00001-of-00003.parquet"
+      },
+      {
+        "path": "sft/mix/train-00002-of-00003.parquet",
+        "bytes": 423220055,
+        "sha256": "f816c2d2ff4d6df22a526d5369d345925c206df61745d82f5e345985c0734efc",
+        "download_url": "https://huggingface.co/datasets/HuggingFaceBio/FineDNA/resolve/e918c3649ffc614684d10e46e1eb5ba41170e7f9/sft/mix/train-00002-of-00003.parquet"
+      },
+      {
+        "path": "sft/sequence_analysis/train-00000-of-00001.parquet",
+        "bytes": 35922821,
+        "sha256": "9647f4f4b369cea2521f6528ad1799b2294c4bc2e061b763ca3f91365583f041",
+        "download_url": "https://huggingface.co/datasets/HuggingFaceBio/FineDNA/resolve/e918c3649ffc614684d10e46e1eb5ba41170e7f9/sft/sequence_analysis/train-00000-of-00001.parquet"
+      },
+      {
+        "path": "sft/sequence_classification/train-00000-of-00001.parquet",
+        "bytes": 69335402,
+        "sha256": "e9f7d1eaad08db44b3416030661897833df38ff1a676b8261daeb2e3a91bdf7c",
+        "download_url": "https://huggingface.co/datasets/HuggingFaceBio/FineDNA/resolve/e918c3649ffc614684d10e46e1eb5ba41170e7f9/sft/sequence_classification/train-00000-of-00001.parquet"
+      },
+      {
+        "path": "sft/sequence_continuation/train-00000-of-00001.parquet",
+        "bytes": 372574710,
+        "sha256": "888828c7cc60c530ffedb8b856f4fd80e47f405782c46c65774df3a60ada6499",
+        "download_url": "https://huggingface.co/datasets/HuggingFaceBio/FineDNA/resolve/e918c3649ffc614684d10e46e1eb5ba41170e7f9/sft/sequence_continuation/train-00000-of-00001.parquet"
+      },
+      {
+        "path": "sft/variant_effect_prediction/train-00000-of-00001.parquet",
+        "bytes": 672132949,
+        "sha256": "91650e3cce644cbc1dc7013f07ce2cd8dc3034b07ebae50bd8b6532f86efee20",
+        "download_url": "https://huggingface.co/datasets/HuggingFaceBio/FineDNA/resolve/e918c3649ffc614684d10e46e1eb5ba41170e7f9/sft/variant_effect_prediction/train-00000-of-00001.parquet"
+      }
+    ],
+    "selected_train_file": "data/raw/carbon_training_pilot_v1/finedna_sequence_analysis.parquet",
+    "keep_complete_conversations": true,
+    "keep_chat_template_kwargs": true,
+    "rl_training_requested": false
+  },
+  "next": [
+    "Use Carbon-A TRAIN-only binary labels for admitted CDS warmup; keep signed raw codes and validate nonzero normalization.",
+    "Recover source RefSeq assembly/GFF mappings for true phase/boundary/gene targets and assembly-level separation.",
+    "Use FineDNA sequence-analysis SFT for a separate bounded completion-only adaptation track; verify tokenizer settings and train-group deduplication.",
+    "Keep source eval splits, old yeast diagnostics and external future benchmarks outside train/model selection."
+  ],
+  "training_launched": false,
+  "automatic_full_corpus_download": false,
+  "publication": false
+}

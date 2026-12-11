@@ -1,0 +1,36 @@
+{
+  "schema": "minimol_gene_expansion_training_v4",
+  "variant": "recurrent",
+  "data": "artifacts/gene_expansion_v4/data2",
+  "data_report_sha256": "b72b67211797aeb2094a41089d01947dbc4f4a26f57009c1613a1b91989b2e63",
+  "parent": "artifacts/gene_context_v3/recurrent",
+  "parent_checkpoint_sha256": "121de98fca28325db792e6c682695b66f3b2b64e37d0f7f1c11139adf395e4db",
+  "seed": 53,
+  "lr": 0.0001,
+  "branch_lr": 0.0001,
+  "max_steps": 400,
+  "eval_every": 40,
+  "wall_cap_seconds": 240,
+  "minimum_free_bytes": 19327352832,
+  "batch_by_length": {
+    "16384": 48,
+    "32768": 24
+  },
+  "code_sha256": {
+    "scripts/train_gene_expansion_v4.py": "710c1f0aa8163a39438d2e9321eddf2dd2139d198eea4ebca53cea162b080066",
+    "scripts/prepare_gene_expansion_v4.py": "b96de60ac7ea09bfaf38f7e4812e8419d91352e687894fc130622c8068c73226",
+    "scripts/acquire_gene_expansion_v4.py": "c41eb6b92064c340862fbe4f1229a82f007bc08db95ee8d007142593e57b119e",
+    "scripts/probe_gene_expansion_v4.py": "4576300849435dc8097387a1e9fdbff5fbbaa2db6a6063e6e74b5d94de70ffb9",
+    "scripts/prepare_gene_warmup_v1.py": "242aa913f4217c8b02362c79090610bd31292a5075f8e58ab885db247965b047",
+    "scripts/train_gene_warmup_v1.py": "714941a75148fd3783069dea3c834a1711a3e25c3e46fa3de7aceb26063b5959",
+    "src/minimol/gene_context_model.py": "7dd65c914416cb675ea60f39ff36b052bee14fd8a00e648121daa5b693ba710c",
+    "src/minimol/gene_warmup_model.py": "e920d161d1b6a6d3737ca35d0ca9b47ff2a52aef600cc2cf5d3ab9d5f28a5d19",
+    "src/minimol/carbon_training_data.py": "b9a7668902241fa6ddcea2f91e9ff20e4f4dcd69d8c878168d71075190b73dec",
+    "tests/unit/test_gene_expansion.py": "efa61a7037103b7e04e278b830959d5d4de6d0569eb13036805100c8cf45d526"
+  },
+  "criterion": "maximum development16kb F1 at0.5; tie lowerBrier; retain full parent checkpoint if no improvement",
+  "secondary": "32kb on identical16kb cores, and fixed RC averaging later; not checkpoint selection",
+  "independent_test": false,
+  "causal_ablation": false,
+  "reserved_sources_labels_read": false
+}

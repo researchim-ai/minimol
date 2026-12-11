@@ -1,0 +1,51 @@
+{
+  "schema": "minimol_gene_multigenus_sources_v2",
+  "publisher_terms": "LICENSES/Carbon_Training_Data_v1.md",
+  "upstream_split": "train",
+  "sources": [
+    {
+      "path": "data/raw/gene_multigenus_v2/seq_fungi_part27_sub11.parquet",
+      "url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/train/fungi/seq_fungi_part27_sub11.parquet",
+      "sha256": "b20004a389d8a796bc836ce7559e1e80cb47a187786926a08a0de5b3a0058b77",
+      "bytes": 147766992,
+      "upstream_xet": "87da36e5c5ebc63e24a57f1d0f9fe69964f24f01ab47a050649ea23d67e8255f",
+      "taxonomy": [
+        [
+          "Eukaryota",
+          "Fungi",
+          "Dikarya",
+          "Ascomycota",
+          "Pezizomycotina",
+          "Eurotiomycetes",
+          "Chaetothyriomycetidae",
+          "Chaetothyriales",
+          "Herpotrichiellaceae",
+          "Fonsecaea"
+        ]
+      ],
+      "upstream_split": "train"
+    },
+    {
+      "path": "data/raw/gene_multigenus_v2/seq_fungi_part28_sub20.parquet",
+      "url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/train/fungi/seq_fungi_part28_sub20.parquet",
+      "sha256": "67ba681df1493026d486216cfe12dae1321acb7f69bd0f546b226514b459fd57",
+      "bytes": 149541814,
+      "upstream_xet": "c8ac20f20edfb76e2a207735c3046787a64c1535e8cc3dcdadea8d20f9aaba3e",
+      "taxonomy": [
+        [
+          "Eukaryota",
+          "Fungi",
+          "Dikarya",
+          "Ascomycota",
+          "Pezizomycotina",
+          "Eurotiomycetes",
+          "Chaetothyriomycetidae",
+          "Chaetothyriales",
+          "Trichomeriaceae",
+          "Knufia"
+        ]
+      ],
+      "upstream_split": "train"
+    }
+  ]
+}

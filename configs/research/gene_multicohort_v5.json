@@ -1,0 +1,44 @@
+{
+  "schema": "minimol_gene_multicohort_training_v5",
+  "train_data": "artifacts/gene_expansion_v4/data2",
+  "cohorts": {
+    "coccidioides": "artifacts/gene_warmup_v1/data",
+    "mycena": "artifacts/mycena_development_v1/data"
+  },
+  "data_report_sha256": {
+    "train": "b72b67211797aeb2094a41089d01947dbc4f4a26f57009c1613a1b91989b2e63",
+    "coccidioides": "4c28110e0e3b6122b63405530fd814c5178cf2c3b5376fe05180893c40333db2",
+    "mycena": "452187282ef3c32cb6aa4bce7600beaa50fcf19e7f83b8f4a719e511436e2d7a"
+  },
+  "parent": "artifacts/gene_context_v3/recurrent/best.pt",
+  "parent_sha256": "121de98fca28325db792e6c682695b66f3b2b64e37d0f7f1c11139adf395e4db",
+  "parent_predictions": {
+    "coccidioides": "artifacts/gene_context_v3/recurrent/validation_predictions.npz",
+    "mycena": "artifacts/mycena_development_v1/benchmark/recurrent_16384_native.npz"
+  },
+  "microbatch_by_length": {
+    "16384": 4,
+    "32768": 2
+  },
+  "accumulation": 6,
+  "seed": 53,
+  "lr": 0.0001,
+  "max_steps": 240,
+  "eval_every": 40,
+  "wall_cap_seconds": 240,
+  "minimum_free_bytes": 2684354560,
+  "code_sha256": {
+    "scripts/train_gene_multicohort_v5.py": "b7889d5c603e4ba9748f38300e04eb47354b9db2200e3d1f860433b7ecd43cf5",
+    "scripts/train_gene_context_v3.py": "2d784f1c83d5678dc862017fafa56668f1edcd3812a99600e28e52b01f33f0d2",
+    "scripts/train_gene_warmup_v1.py": "714941a75148fd3783069dea3c834a1711a3e25c3e46fa3de7aceb26063b5959",
+    "scripts/assess_gene_context_v3.py": "fd56222cf9fcb90ed920ec476b7a3e7653eca89dfb0d7bcbce362cd36c9c59e2",
+    "src/minimol/gene_context_model.py": "7dd65c914416cb675ea60f39ff36b052bee14fd8a00e648121daa5b693ba710c",
+    "src/minimol/gene_warmup_model.py": "e920d161d1b6a6d3737ca35d0ca9b47ff2a52aef600cc2cf5d3ab9d5f28a5d19"
+  },
+  "loss": "mean per-microbatch BCE+0.25Dice, not exact full-batch globalDice",
+  "criterion": "mean native16kb F1 over two development genera; tie mean Brier; parent fallback",
+  "independent_test": false,
+  "mycena_used_for_gradient": false,
+  "reserved_assessment_opened": false,
+  "last_and_best_weights_required": true
+}

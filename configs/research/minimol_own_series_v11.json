@@ -1,0 +1,314 @@
+{
+  "schema": "minimol_own_model_series_v1",
+  "priority": "Own compact models for endpoints outside Carbon-A native DNA CDS annotation",
+  "carbon_a_role": "Optional third-party lab instrument; not a required teacher, dependency or primary release comparison for this series",
+  "historical_cds_branch": {
+    "preserve_weights_and_evidence": true,
+    "default_new_training": false,
+    "reason": "User redirected own-series priorities to non-overlapping tasks; existing CDS studies remain research history"
+  },
+  "families": [
+    {
+      "id": "rna_translation",
+      "priority": 1,
+      "endpoint": "Measured MRL within explicit experimental context",
+      "status": "TRAINED_LOCAL_BUNDLES",
+      "parameters_single_observed_region": 20633,
+      "evidence": "docs/Full_Context_RNA_v1.md",
+      "next": "Package the observed-region and synthetic eGFP tasks separately; verify input context, group splits, all-seed inference and a clean-install example",
+      "limitations": "Not universal translation prediction; cross-study transfer is not established"
+    },
+    {
+      "id": "rna_stability",
+      "priority": 1,
+      "endpoint": "Human/mouse species-specific aggregate stability PC1",
+      "status": "TRAINED_LOCAL_BUNDLE_WITH_PRIMARY_COMPARISON",
+      "parameters_single": 24762,
+      "evidence": "docs/RNA_Stability_v1.md",
+      "next": "Release the fixed shared model and ensemble with true splice-input validation, units and per-species quality limits",
+      "limitations": "Output is aggregate PC1, not half-life in hours; secondary mouse gain is inconclusive"
+    },
+    {
+      "id": "molecular_cyp",
+      "priority": 1,
+      "endpoint": "Six separate CYP2C9/2D6/3A4 substrate or inhibitor tasks",
+      "status": "TRAINED_LOCAL_BUNDLES_WITH_CONSUMED_TEST_ASSESSMENT",
+      "parameters_single_per_endpoint": 207217,
+      "evidence": "docs/CYP_Canonical_Models_v1.md",
+      "next": "Package each endpoint with fixed preprocessing and source notices; preserve consumed-test results and prohibit further test-based tuning",
+      "limitations": "No all-endpoint superiority, clinical or general ADMET claim"
+    },
+    {
+      "id": "molecular_properties",
+      "priority": 2,
+      "endpoint": "Solubility, BBB/logBB and lipophilicity under their separate task contracts",
+      "status": "MIXED_TRAINED_BUNDLES_AND_RESEARCH_RECIPES",
+      "evidence": "docs/Research_Kit_v2.md",
+      "next": "Select release candidates by existing evidence and supported context; unify inference examples, units and applicability checks",
+      "limitations": "Properties, solvents, units and model readiness are task-specific"
+    },
+    {
+      "id": "protein_fitness",
+      "priority": 2,
+      "endpoint": "Measured GB1 four-position variant fitness/ranking",
+      "status": "TRAINED_LOCAL_SINGLE_ASSAY_BUNDLE",
+      "parameters_single": 19073,
+      "evidence": "docs/Protein_and_CDS_Models_v1.md",
+      "next": "Keep the current assay-specific release; prepare a separately preregistered multi-assay extension with per-assay source terms and protein/family split checks",
+      "limitations": "Current model is not a universal protein or pathogenicity predictor"
+    },
+    {
+      "id": "regulatory_activity",
+      "priority": 2,
+      "endpoint": "Measured MPRA/lentiMPRA regulatory activity and supported edit effects",
+      "status": "EXISTING_RESEARCH_BRANCH",
+      "evidence": "docs/Reg_Tiny_Inference.md",
+      "next": "Audit existing own-model candidates and release only supported assay/cell-context profiles; compare to activity baselines rather than CDS annotation",
+      "limitations": "DNA input alone does not make this a Carbon-A CDS task; measured regulatory labels are required"
+    },
+    {
+      "id": "retrosynthesis_ranking",
+      "priority": 3,
+      "endpoint": "Reaction or route ranking within a defined candidate/search protocol",
+      "status": "TRAINED_RANKER_PILOT",
+      "evidence": "docs/RetroRank_Trained_Pilot_v1.md",
+      "next": "Validate ranking and route-search metrics separately before promoting this pilot to the main release",
+      "limitations": "Not an established general synthesis planner or experimental synthesis guarantee"
+    },
+    {
+      "id": "protein_stability",
+      "priority": 2,
+      "endpoint": "Measured short-domain substitution folding-stability score, higher is more stable",
+      "status": "LOCAL_EVALUATED_RESEARCH_CANDIDATE_TEST_CONSUMED",
+      "parameters_single": 85377,
+      "parameters_three_seed_mean": 256131,
+      "evidence": "docs/Protein_Stability_Holdout_v1.md",
+      "next": "Agent-facing integration and clean installation; new data/new holdout before further scientific selection",
+      "limitations": "37\u201372AA training-domain scope; no calibrated thermodynamic, family-transfer or independent-lab claim",
+      "parameters_router_total": 95837
+    }
+  ],
+  "release_gates": [
+    "Own trained weights, exact endpoint/context and valid native inference example",
+    "Recorded data paths, source terms, attribution and split provenance",
+    "Fixed selection recipe, retained controls, honest quality and consumed-test limits",
+    "Measured parameter count, payload bytes and hardware-specific runtime",
+    "Reproducible installation and model retrieval; local-only bundles must be marked",
+    "Apache-2.0 for eligible own weights, separate original-source notices"
+  ],
+  "next_execution_order": [
+    "Preserve consumed old12protein TEST and sealed NEW14protein TEST; do not conflate cohorts.",
+    "Preregister fresh TRAIN219reference Ridge/compact model fits with rawcontinuous ddG and reference/cluster macro evaluation; choose only on new10reference validation.",
+    "Freeze allcandidate payloads/comparisons BEFORE one NEWTESTassessment; clean-dependency install remains separate."
+  ],
+  "automatic_publication": false,
+  "independent_lab_confirmation": false,
+  "latest_runtime": "docs/Stability_Portable_Runtime_v1.md",
+  "latest_execution": "artifacts/megascale_expansion_v1/execution_report.json",
+  "packaged_release_candidates": {
+    "families": [
+      "rna_translation",
+      "rna_stability",
+      "molecular_cyp"
+    ],
+    "task_contexts": 9,
+    "inference_profiles": 18,
+    "stored_seed_models": 24,
+    "stored_parameters": 3866091,
+    "local_package": "artifacts/own_series_v1/package",
+    "archive": "artifacts/own_series_v1/minimol-own-rna-cyp-v1.tar.gz",
+    "installed_runtime_check": "PASS_EXISTING_DEPENDENCIES",
+    "carbon_required": false,
+    "new_training": false,
+    "public_upload": false
+  },
+  "extended_package": {
+    "families": 6,
+    "task_contracts": 12,
+    "inference_profiles": 23,
+    "local_package": "artifacts/own_series_v2/package",
+    "archive": "artifacts/own_series_v2/minimol-own-extended-v2.tar.gz",
+    "added_profiles": [
+      "solv-single",
+      "solv-ensemble",
+      "bbb-single",
+      "gb1-single",
+      "gb1-ensemble"
+    ],
+    "new_workflows": [
+      "molecule property panel",
+      "within-assay GB1 variant ranking"
+    ],
+    "bbb_default": false,
+    "bbb_primary_gain_confirmed": false,
+    "new_training": false,
+    "new_quality_assessment": false,
+    "carbon_required": false,
+    "public_upload": false
+  },
+  "latest_scientific_experiment": "configs/research/stability_holdout_v1.json",
+  "latest_scientific_documentation": "docs/Protein_Stability_Holdout_v1.md",
+  "fluoro_prototype": {
+    "status": "TRAINED_RESEARCH_PROTOTYPE_NOT_CONFIRMED_TRANSFER_GAIN",
+    "parameters": 85377,
+    "train_rows": 50400,
+    "validation_rows": 5516,
+    "cold_rows": 33510,
+    "train_proteins": 2,
+    "cold_proteins": 1,
+    "updates": 600,
+    "seed": 11,
+    "inner_validation_macro_spearman": 0.8665105211412257,
+    "cold_spearman": 0.3368658268737271,
+    "cold_extra_trees_spearman": 0.3402866501662629,
+    "cold_used_for_selection": false,
+    "cold_now_consumed": true,
+    "heldout_family": false,
+    "independent_study": false,
+    "bundle": "artifacts/fluoro_transfer_v1/run/bundle",
+    "default_series_promoted": false
+  },
+  "latest_scientific_execution": "artifacts/fluoro_protein_cv_v2/execution_report.json",
+  "fluoro_external": {
+    "status": "NO_CONFIRMED_EXTERNAL_TRANSFER_GAIN",
+    "assay": "GFP_AEQVI_Sarkisyan_2016",
+    "rows": 51713,
+    "excluded_prior_cold_rows": 1,
+    "global_spearman": {
+      "negative_mutation_count": 0.5464873161108688,
+      "neural": 0.40453673779799604,
+      "ridge": 0.49178793340837196,
+      "extra_trees": 0.5632940779472
+    },
+    "within_count_macro_spearman": {
+      "negative_mutation_count": null,
+      "neural": 0.0966228016864067,
+      "ridge": 0.12317793386175224,
+      "extra_trees": 0.09814829419990902
+    },
+    "new_training": false,
+    "used_for_selection": false,
+    "now_consumed": true,
+    "heldout_family": false,
+    "independent_lab": false,
+    "default_series_promoted": false
+  },
+  "fluoro_train_only_protein_cv": {
+    "status": "DEVELOPMENT_NORMALIZATION_FIX_NO_CONTROL_SUPERIORITY",
+    "train_rows": 50400,
+    "protein_folds": 2,
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "neural_fits": 24,
+    "parameters_per_model": 85377,
+    "neural_mean_spearman": {
+      "train_zscore": -0.11992185931952688,
+      "physical": 0.28939520406849834,
+      "physical_no_reference": 0.28826942572226194,
+      "train_zscore_f64": 0.22612562497389163
+    },
+    "controls_mean_spearman": {
+      "ridge": 0.2780038228586582,
+      "extra_trees": 0.4233476527372797,
+      "negative_mutation_count": 0.3786945369279122
+    },
+    "selected_neural_projection": "physical",
+    "new_external_assessment": false,
+    "prior_inner_validation_read": false,
+    "default_series_promoted": false
+  },
+  "protein_stability_pilot": {
+    "status": "DEVELOPMENT_ONLY_TEST_UNASSESSED",
+    "train_proteins": 40,
+    "validation_proteins": 12,
+    "test_proteins": 12,
+    "parameters_single": 85377,
+    "parameters_mean": 256131,
+    "macro_spearman_mean": 0.5786836560278487,
+    "macro_spearman_ridge": 0.5717038562255777,
+    "macro_spearman_extra_trees": 0.4868378236279957,
+    "test_labels_requested": false,
+    "default_series_promoted": false,
+    "evidence": "artifacts/protein_stability_v1/execution_report.json"
+  },
+  "stability_candidate_screen": {
+    "status": "NO_PRIMARY_CANDIDATE_ADVANCED",
+    "neural_fits": 6,
+    "evidence": "artifacts/stability_candidates_v1/execution_report.json"
+  },
+  "stability_exploratory_router": {
+    "status": "EXPLORATORY_DEVELOPMENT_ONLY",
+    "parameters": 95837,
+    "bytes": 408258,
+    "macro_mae": 0.6885038331102521,
+    "macro_spearman": 0.5855821977627789,
+    "post_outcome_hypothesis": true,
+    "test_assessed": false,
+    "default_series_promoted": false,
+    "evidence": "artifacts/stability_router_v1/execution_report.json"
+  },
+  "stability_reserved_test": {
+    "status": "ASSESSED_COHORT_CONSUMED",
+    "proteins": 12,
+    "rows": 23067,
+    "parameters": 95837,
+    "router_mae": 0.820592579379457,
+    "router_spearman": 0.6142322329697992,
+    "ridge_mae": 0.8315183221949803,
+    "extra_trees_mae": 0.8073991067821984,
+    "observed_gate_passed": true,
+    "mae_vs_ridge_bootstrap_interval_includes_zero": true,
+    "all_baseline_superiority": false,
+    "evidence": "artifacts/stability_holdout_v1/execution_report.json",
+    "local_package": "artifacts/stability_evaluated_v1/package",
+    "default_series_promoted": false,
+    "public_upload": false
+  },
+  "stability_portable_runtime": {
+    "status": "INSTALLED_WHEEL_REPLAY_PASS_EXISTING_DEPENDENCIES",
+    "parameters": 95837,
+    "cli": [
+      "minimol-stability",
+      "minimol-lab stability"
+    ],
+    "actions": [
+      "inspect",
+      "verify",
+      "examples",
+      "predict",
+      "rank"
+    ],
+    "local_package": "artifacts/stability_portable_v1/package",
+    "frozen_predictions_replayed": 23067,
+    "max_abs_error": 0.0,
+    "checkpoint_bytes_unchanged": true,
+    "raw_labels_read": false,
+    "training_fits": 0,
+    "public_upload": false,
+    "default_series_promoted": false,
+    "fresh_dependency_install": false
+  },
+  "latest_data_expansion": "docs/MegaScale_Expansion_v1.md",
+  "megascale_expansion": {
+    "status": "PREPARED_FRESH_CLUSTER_BLOCKED_COHORT_TEST_SEALED",
+    "source": "configs/data/megascale_expansion_v1.json",
+    "protocol": "configs/research/megascale_expansion_v1.json",
+    "training_references": 219,
+    "training_rows": 223085,
+    "validation_references": 10,
+    "validation_rows": 14651,
+    "new_test_references": 14,
+    "new_test_input_rows": 22281,
+    "new_test_targets_requested": false,
+    "prior_references_checked": 64,
+    "quarantined_references": 161,
+    "fresh_components": 59,
+    "training_fits": 0,
+    "same_study": true,
+    "public_upload": false,
+    "evidence": "artifacts/megascale_expansion_v1/execution_report.json"
+  }
+}

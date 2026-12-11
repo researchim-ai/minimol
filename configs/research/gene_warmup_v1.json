@@ -1,0 +1,33 @@
+{
+  "schema": "minimol_gene_binary_warmup_protocol_v1",
+  "data": "artifacts/gene_warmup_v1/data",
+  "data_report_sha256": "4c28110e0e3b6122b63405530fd814c5178cf2c3b5376fe05180893c40333db2",
+  "code_sha256": {
+    "src/minimol/gene_warmup_model.py": "e920d161d1b6a6d3737ca35d0ca9b47ff2a52aef600cc2cf5d3ab9d5f28a5d19",
+    "scripts/prepare_gene_warmup_v1.py": "242aa913f4217c8b02362c79090610bd31292a5075f8e58ab885db247965b047",
+    "scripts/train_gene_warmup_v1.py": "714941a75148fd3783069dea3c834a1711a3e25c3e46fa3de7aceb26063b5959",
+    "tests/unit/test_gene_warmup.py": "32f0e100f20629444d498ac83f234b98b79df089d334b560a8c986a5aa90897e",
+    "src/minimol/carbon_training_data.py": "b9a7668902241fa6ddcea2f91e9ff20e4f4dcd69d8c878168d71075190b73dec"
+  },
+  "seed": 11,
+  "parameter_cap": 5000000,
+  "epochs": 10,
+  "lr": 0.001,
+  "profile_batches": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "wall_cap_seconds": 1200,
+  "train_length": 16384,
+  "native_architecture_limit": 98304,
+  "unknown_base_loss_mask": true,
+  "edge_mask_bp": 256,
+  "objective": "unweightedBCE+.25softDice",
+  "augmentation": "TRAIN randomcrop and reverse-complement with strand swap",
+  "selection": "max validation macroF1 at0.5,tie lowerBrier,earlier epoch",
+  "scope": "Histoplasma TRAIN to Coccidioides development, publisher TRAIN for Carbon-A; no independent quality or gene-structure claim",
+  "full_gene_model": false,
+  "automatic_publication": false
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "minimol_carbon_native_followup_v1",
+  "status": "FULL_CHROMOSOME_GENE_COMPARISON_COMPLETE_OWN_EUKARYOTIC_MODEL_REQUIRED",
+  "completed": [
+    "eight bacterial validation windows: domain-mismatched Carbon-A diagnostic",
+    "eight nuclear yeast midpoint windows from author eval/seen example: short-context diagnostic",
+    "host GPU visibility verified; GPU0 used, GPU1 untouched",
+    "same8yeast cores: Carbon-A98kb head and native1024bp compact comparison",
+    "same-GPU short controls separate context from CPU/CUDA effects",
+    "wholechromosomeI Carbon-A annotation and gene/exon/nucleotide assessment",
+    "native1024bp compact tiling with same author decoder produced negative hybrid; warning retained",
+    "bothdefaultconfidenceandallgenes scored; independent nucleotide count replay exact"
+  ],
+  "evidence": "artifacts/full_gene_comparison_07dec/execution_report.json",
+  "next": [
+    {
+      "id": "carbon-a-native-pipeline",
+      "requires": "host-capable CUDA execution on an admitted free GPU and separately frozen wall/memory budget",
+      "task": "onechromosome author pipeline completed; broader frozen assembly/species comparisons remain open"
+    },
+    {
+      "id": "broader-matched-comparison",
+      "task": "freeze more assemblies/organisms and input contexts before fitting; document pretraining overlap; separate adapted matched-training track from frozen transfer"
+    },
+    {
+      "id": "carbon-x-native-tasks",
+      "task": "fixed DNA question schemas and prompts on source-backed variant/sequence tasks; score generation and conditional options separately; retain all failures"
+    },
+    {
+      "id": "external-agent-track",
+      "task": "supervised independent agent runs of the14artifact tasks with transcripts and usage receipts; Carbon-A alone is not a chat/coding agent"
+    }
+  ],
+  "new_training_this_stage": false,
+  "scored_cohorts_for_hpo": false,
+  "automatic_publication": false,
+  "own_model_work_order": "configs/research/minimol_gene_program_v1.json"
+}

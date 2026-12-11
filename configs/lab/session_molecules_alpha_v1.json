@@ -1,0 +1,53 @@
+{
+  "schema_version": "minimol_research_session_v1",
+  "title": "Lab Alpha molecules: bounded reproducible study (scripted acceptance, not independent research)",
+  "wall_budget_seconds": 900,
+  "max_attempts_per_job": 2,
+  "jobs": [
+    {
+      "id": "fit",
+      "request": {
+        "operation": "lab.molecule.train",
+        "parameters": {
+          "input": "artifacts/csv_lab_v2/inputs/cyp3a4_substrate_carbonmangels.csv",
+          "config": "configs/lab/molecule_cyp_study_v1.json"
+        },
+        "wall_seconds": 90
+      },
+      "depends_on": [],
+      "bindings": {}
+    },
+    {
+      "id": "repeat",
+      "request": {
+        "operation": "lab.molecule.reproduce",
+        "parameters": {
+          "input": "artifacts/csv_lab_v2/inputs/cyp3a4_substrate_carbonmangels.csv"
+        },
+        "wall_seconds": 90
+      },
+      "depends_on": [
+        "fit"
+      ],
+      "bindings": {
+        "run": "fit"
+      }
+    },
+    {
+      "id": "verify",
+      "request": {
+        "operation": "lab.molecule.compare",
+        "parameters": {},
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "fit",
+        "repeat"
+      ],
+      "bindings": {
+        "run": "fit",
+        "reference": "repeat"
+      }
+    }
+  ]
+}

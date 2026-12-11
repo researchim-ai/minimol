@@ -1,0 +1,45 @@
+{
+  "schema": "minimol_fluoro_protein_cv_v2",
+  "inputs": {
+    "features": "artifacts/fluoro_transfer_v1/data/train_features.npy",
+    "raw_targets": "artifacts/fluoro_transfer_v1/data/train_raw_targets.npy",
+    "assays": "artifacts/fluoro_transfer_v1/data/train_assays.npy"
+  },
+  "pins": {
+    "artifacts/fluoro_transfer_v1/data/train_features.npy": "4423ec84c075009018b0e0ef6dc3b80e89f79a649cc77affb92425da1f4d306b",
+    "artifacts/fluoro_transfer_v1/data/train_raw_targets.npy": "842019bacc242d202c2e95f2f8ae457244913b4d4747375e22afbdde1bdc3284",
+    "artifacts/fluoro_transfer_v1/data/train_assays.npy": "c569bf667e618d2d2d95e6f9e90c866b180668e1ed322b17076c02207bd7bbde",
+    "src/minimol/fluoro_model.py": "c631f9ee38354402936f674e1ff0dc2a52d8eb51b64644b21fd808742ecb78ef",
+    "src/minimol/fluoro_projection.py": "781e5bd9fab7870f7ba9ae0d1bbc359a48fc5bc0f4690ed1c343c53222855940",
+    "src/minimol/fluoro_projection_v2.py": "72183dde84ce350b2365459ce97af3d2b970e2932c07b5e2e0b3211b01687e9d",
+    "scripts/train_fluoro_protein_cv_v2.py": "9dfd902ebf5acc879f6941ce44cbc0f72846303073c45d555edaae2b256d770f",
+    "artifacts/fluoro_protein_cv_v1/heldout_0/controls.npz": "c277c624cbd63ac397395b721187f4bf25d4f5f8ed7590345696ba116d574641",
+    "artifacts/fluoro_protein_cv_v1/heldout_0/controls.json": "d9816233040ac288ffd3d948a18a1ccc6aee4e33284334c008d5eb50ed593cb1",
+    "artifacts/fluoro_protein_cv_v1/heldout_1/controls.npz": "4c969abf7b6778d95c9e873451cf4af9706d337ce1ce7cc15530797c978207ba",
+    "artifacts/fluoro_protein_cv_v1/heldout_1/controls.json": "af0d3c076170837a57df196666a70d12246cfca01b9cb6d319692086d77694e0"
+  },
+  "variants": [
+    "train_zscore_f64"
+  ],
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "updates": 600,
+  "batch": 2048,
+  "fit_seconds": 30,
+  "total_wall_seconds": 300,
+  "out": "artifacts/fluoro_protein_cv_v2/run",
+  "selection": "maximum mean Spearman across two protein-heldout folds and three fixed seeds, original variant order breaks ties; last fixed-update weights only",
+  "excluded_data": [
+    "prior inner validation",
+    "Q8WTC7 cold",
+    "Sarkisyan external"
+  ],
+  "independent_test": false,
+  "external_claim": false,
+  "automatic_publication": false,
+  "controls_from": "artifacts/fluoro_protein_cv_v1",
+  "reason": "TRAIN-only numerical audit: exact constant features have spurious float32 std above1e-6 floor; add stable-statistics arm before reading its scores"
+}

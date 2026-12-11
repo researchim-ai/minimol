@@ -1,0 +1,69 @@
+{
+  "schema": "minimol_carbon_a_snapshot_v1",
+  "model_path": "/home/user/workspace/models/Carbon-A-1.2B",
+  "upstream_repository": "HuggingFaceBio/Carbon-A-1.2B",
+  "license": "Apache-2.0",
+  "local_source_provenance": {
+    "source_repository": "GenerTeam/GENERanno-eukaryote-1.2b-cds-annotator-preview",
+    "source_revision": "b0483c23b6b63787b61a6d3a204a9b517d6ba345",
+    "preserved_source_files": {
+      "config.json": {
+        "sha256": "3e6f553726cfee2449296a124620cd2aa1213d937c5162d464bffb46c2ffef71",
+        "bytes": 1264
+      },
+      "configuration_generanno.py": {
+        "sha256": "7a979aed9842232514880ffcf6d62192119ed94fde2cb53b9f9c9c5cb3b5b83b",
+        "bytes": 10670
+      },
+      "model.safetensors": {
+        "sha256": "5e0a58184ac94be5c729b3d94464bb5fd400340c6ab4d2c63f4a3b97a850f71c",
+        "bytes": 4614654504
+      },
+      "tokenizer.py": {
+        "sha256": "211b26c254b872671c5387806a8c71820a26d2139c9a8221f6310486032f88ae",
+        "bytes": 5898
+      },
+      "tokenizer_config.json": {
+        "sha256": "e3545bbe1896de15730cde4c7a355af89fb61b713cd4444cf11a07100588cc35",
+        "bytes": 1311
+      },
+      "special_tokens_map.json": {
+        "sha256": "4844a00974957de4445830bfc5892cb342f8a8dfaa50fe305a22875523c5a0f7",
+        "bytes": 122
+      },
+      "vocab.txt": {
+        "sha256": "068e0d76ca42ac672ade448afb2462ce4bd800a1fc1ad863d0b65992d90cf881",
+        "bytes": 48399
+      }
+    },
+    "omitted_source_files": [
+      "fsdp_config.json"
+    ],
+    "additional_files": [
+      "README.md",
+      "requirements.txt",
+      "annotation_pipeline/"
+    ],
+    "modified_source_files": {
+      "modeling_generanno.py": {
+        "source_sha256": "55433fb07920df4a18ba393f7276eba7859faca605deda97ac2dc8087f53a2b2",
+        "source_bytes": 54670,
+        "sha256": "d4ee34258c1a3bdad43ea3c3d687e4f210c758790859e0d671033b181809e0ef",
+        "bytes": 56240,
+        "change": "Transformers 5.x compatibility: default RoPE parameters and initialization of non-persistent RoPE buffers."
+      }
+    }
+  },
+  "files": {
+    "config.json": "3e6f553726cfee2449296a124620cd2aa1213d937c5162d464bffb46c2ffef71",
+    "configuration_generanno.py": "7a979aed9842232514880ffcf6d62192119ed94fde2cb53b9f9c9c5cb3b5b83b",
+    "modeling_generanno.py": "d4ee34258c1a3bdad43ea3c3d687e4f210c758790859e0d671033b181809e0ef",
+    "tokenizer.py": "211b26c254b872671c5387806a8c71820a26d2139c9a8221f6310486032f88ae",
+    "tokenizer_config.json": "e3545bbe1896de15730cde4c7a355af89fb61b713cd4444cf11a07100588cc35",
+    "special_tokens_map.json": "4844a00974957de4445830bfc5892cb342f8a8dfaa50fe305a22875523c5a0f7",
+    "vocab.txt": "068e0d76ca42ac672ade448afb2462ce4bd800a1fc1ad863d0b65992d90cf881",
+    "model.safetensors": "5e0a58184ac94be5c729b3d94464bb5fd400340c6ab4d2c63f4a3b97a850f71c",
+    "provenance.json": "86d8791556d22801662da297d87a7a22ffc2ff98b685b8ee23ef5703947694b2"
+  },
+  "note": "Existing local snapshot includes documented Transformers5 compatibility patch; not asserted identical to current HuggingFace main. Native per-base two-strand logits, not repeated token logits. Local custom source has already been used in project benchmarks."
+}

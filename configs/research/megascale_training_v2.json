@@ -1,0 +1,50 @@
+{
+  "schema": "minimol_megascale_training_recipe_v1",
+  "train": "artifacts/megascale_expansion_v1/prepared/train.parquet",
+  "validation": "artifacts/megascale_expansion_v1/prepared/validation.parquet",
+  "split_lock": "artifacts/megascale_expansion_v1/prepared/split_lock.json",
+  "data_verification": "artifacts/megascale_expansion_v1/verification.json",
+  "out": "artifacts/megascale_training_v2/run",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "updates": 2000,
+  "batch": 4096,
+  "learning_rate": 0.001,
+  "wall_seconds": 300,
+  "pins": {
+    "scripts/train_megascale_v1.py": "69407323f420945acb008100b94478722589d50b583e7b462472158ee4df7c6d",
+    "src/minimol/megascale_training.py": "773396c02d5134ccdbc72abf252847e493c669c6743f291a432047f6142478ce",
+    "src/minimol/protein_stability.py": "c165e40c12ba90c8a3766eee46617e0ac1747f5ebef6615c2a4421a0a8c5d7b4",
+    "src/minimol/stability_candidates.py": "39e90933289275226a1e829fb8f164f29c947f0bb6911a7472ed6abf6157a237",
+    "src/minimol/fluoro_model.py": "c631f9ee38354402936f674e1ff0dc2a52d8eb51b64644b21fd808742ecb78ef",
+    "src/minimol/fluoro_projection.py": "781e5bd9fab7870f7ba9ae0d1bbc359a48fc5bc0f4690ed1c343c53222855940",
+    "src/minimol/lab_runtime.py": "0e671887111c0ffddc9492d2a408c46bf16fb4ad40fd0c78d2e9f90e0dba566f",
+    "src/minimol/agent_rna.py": "ef0e3d0b0376cc0a9035e60b87eadd253f07c33f61fef1d6cee405983083225a",
+    "src/minimol/carbon_lab.py": "931f46060719dd844afdbeea69f2f70a7bff1c17b7e9aae0ebf301885ee9fe52",
+    "LICENSES/MegaScale_Expansion_v1.md": "cd7620d12a00966677520471982e2bc3798f9e5a167af82fd368d8d5a31d4c65",
+    "configs/research/megascale_expansion_v1.json": "2af9120236cd69a7e292953c8d473725cff3eb3c3e64ff4173de99a0f63acd84",
+    "artifacts/megascale_expansion_v1/verification.json": "bd1854b792ca4231050315cfd0fbd3f888f30331ae83c902e3dcde713f16c18c",
+    "artifacts/megascale_expansion_v1/prepared/train.parquet": "588281b63f246779c774a59bfc8229d5da50602649fb067776c534e4a6a19fb5",
+    "artifacts/megascale_expansion_v1/prepared/validation.parquet": "0c660ee0523b9f05dd1d749a8a2045007a9fed7fdbeea14efc0ff1119e3aefea",
+    "artifacts/megascale_expansion_v1/prepared/split_lock.json": "73c20c73e954c492391459abf682f2cf290b6fe3baef68b9ae8f73764e324cf7",
+    "artifacts/megascale_expansion_v1/prepared/manifest.json": "4eb29484a754a9993e3c1bf7c60bd086de2e10ee62aa5019f2a686cabb807b90",
+    "artifacts/megascale_expansion_v1/prepared/prepared.json": "c85d1e1a96abdc34367267a7c1a4b214862d664f990d8bdf725688b0b13362a2",
+    "scripts/train_megascale_v2.py": "62d0a91c4f3d8f3efedf143e43b0ef351b5a2c784fe359233bf5c52d3e7a237b"
+  },
+  "neural": "Fixed shared additive182\u2192128\u219264\u21921 with dropout0.1;31745params/seed. Allweights from scratch. No oldweights/teacher.",
+  "loss": "MSE, equal components/equal references within component/equal rows within reference. Positive TRAIN-only weighted std; no centering to retain WTzero architecture.",
+  "controls": "Ridge alpha10; ExtraTrees64,maxdepth12,leaf8,maxfeatures0.5,CPU2; exact same row weights.",
+  "candidate_methods": [
+    "additive_mean",
+    "router(single\u2192additive_mean,double\u2192Ridge)"
+  ],
+  "selection": "Minimum component macroMAE of fixed candidates, strictly better than BOTH Ridge/ET componentMAE; rho>=bestMAEcontrol-0.01; referenceMAE<=bestMAEcontrol*1.01. Otherwise NO-GO. Per-seed scores secondary, no checkpoint/seed search.",
+  "metrics": "Compute per-reference Spearman/MAE then equal-reference mean within components then equal-component mean. Also report reference macro and mutation-count breakdown.",
+  "test_policy": "Only newTRAIN/newvalidation prepared files loaded. No raw shard or newTEST numeric reads. Old12proteinTEST consumed; new14proteinTEST sealed.",
+  "automatic_publication": false,
+  "original_recipe_sha256": "2b93c4509d365ddbfaf810cfcf90ba943a19633a5f6df4e472dd4fcab1ee5e9b",
+  "execution_change": "Sequential controls then neural fits; v1 suspected threadpool stall aborted with0completed neural/control fits. Same statistical recipe; no HPO or outcome-based change."
+}

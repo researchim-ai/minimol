@@ -1,0 +1,17 @@
+{
+  "task": "binary",
+  "target": "Y",
+  "units": "as_provided",
+  "endpoint": "cyp3a4_substrate_carbonmangels",
+  "input": {
+    "mode": "molecule",
+    "smiles": "Drug"
+  },
+  "group_column": "group",
+  "split_column": "role",
+  "primary_metric": "auroc",
+  "direction": "maximize",
+  "split_seed": 11,
+  "model_seed": 11,
+  "validation_fraction": 0.2
+}

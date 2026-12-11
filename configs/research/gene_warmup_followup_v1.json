@@ -1,0 +1,19 @@
+{
+  "schema": "minimol_gene_warmup_convergence_v1",
+  "parent": "artifacts/gene_warmup_v1/run",
+  "parent_report_sha256": "ea3a844e2f7d65f2149b8704807b0f11168a8fd13b616d39ea4461de07934c4d",
+  "data": "artifacts/gene_warmup_v1/data",
+  "code_sha256": {
+    "src/minimol/gene_warmup_model.py": "e920d161d1b6a6d3737ca35d0ca9b47ff2a52aef600cc2cf5d3ab9d5f28a5d19",
+    "scripts/train_gene_warmup_v1.py": "714941a75148fd3783069dea3c834a1711a3e25c3e46fa3de7aceb26063b5959",
+    "scripts/train_gene_warmup_followup_v1.py": "3dc96f8819fb72b86ac9dc2063179d8131006b6962c6071fbe30734745dadaa6"
+  },
+  "epochs": 80,
+  "lr": 0.0003,
+  "additional_wall_cap_seconds": 540,
+  "minimum_free_bytes": 22500000000,
+  "selection": "same validation macroF1 at0.5,tie lowerBrier; retain initial checkpoint if no improvement",
+  "reason": "first80steps kept improving; bounded convergence followup,not a new architecture or independent cohort",
+  "independent_test": false,
+  "publication": false
+}

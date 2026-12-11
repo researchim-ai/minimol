@@ -1,0 +1,61 @@
+{
+  "schema": "minimol_data_access_v1",
+  "sources": [
+    {
+      "id": "protein.fluoro_somermeyer2022",
+      "title": "Three measured GFP brightness assays for transfer pilot",
+      "domain": "protein",
+      "version": "1ea2aa10a328cc085b64328e790c54755fe32b10",
+      "source_url": "https://huggingface.co/datasets/OATML-Markslab/ProteinGym_v1",
+      "citation": "Gonzalez Somermeyer et al.eLife2022;11:e75842;ProteinGym distribution",
+      "terms": {
+        "license": "MIT ProteinGym processed distribution; CC-BY original article; linked author repository separately GPL-3.0",
+        "recorded_status": "SOURCE_TERMS_RECORDED_SELECTED_THREE_ASSAYS_LOCAL_PILOT",
+        "evidence": "LICENSES/Fluoro_Transfer_v1.md"
+      },
+      "upstream_split": "train (publisher storage only; own roles frozen separately)",
+      "assets": [
+        {
+          "key": "shard0",
+          "path": "data/raw/protein_multitask_v1/parts/train-00000-of-00005.parquet",
+          "role": "raw_mixed_DMS_source_only_selected_three_assays_used",
+          "sha256": "878ebe8029ead3ad76e0a5d082a67d32fa504128354c306983c79035576c9ba1",
+          "bytes": 16127122,
+          "download_url": "https://huggingface.co/datasets/OATML-Markslab/ProteinGym_v1/resolve/1ea2aa10a328cc085b64328e790c54755fe32b10/DMS_substitutions/train-00000-of-00005.parquet"
+        },
+        {
+          "key": "shard1",
+          "path": "data/raw/protein_multitask_v1/parts/train-00001-of-00005.parquet",
+          "role": "raw_mixed_DMS_source_only_selected_three_assays_used",
+          "sha256": "62e6ffb6f99400361c2a056ed3e88d8dfe7adcc4aa96f745cb5f89e73a4e19dc",
+          "bytes": 24129923,
+          "download_url": "https://huggingface.co/datasets/OATML-Markslab/ProteinGym_v1/resolve/1ea2aa10a328cc085b64328e790c54755fe32b10/DMS_substitutions/train-00001-of-00005.parquet"
+        },
+        {
+          "key": "shard2",
+          "path": "data/raw/protein_multitask_v1/parts/train-00002-of-00005.parquet",
+          "role": "raw_mixed_DMS_source_only_selected_three_assays_used",
+          "sha256": "a6ab95532f613aeab7db71f6264646c77d12f37dcda131dd5dd0b8b18abca4f2",
+          "bytes": 22074654,
+          "download_url": "https://huggingface.co/datasets/OATML-Markslab/ProteinGym_v1/resolve/1ea2aa10a328cc085b64328e790c54755fe32b10/DMS_substitutions/train-00002-of-00005.parquet"
+        },
+        {
+          "key": "shard3",
+          "path": "data/raw/protein_multitask_v1/parts/train-00003-of-00005.parquet",
+          "role": "raw_mixed_DMS_source_only_selected_three_assays_used",
+          "sha256": "cec079f4dc3f40efc1e7b87b5157f03ebd34a6b4193fc59532c7aa4f27c75e65",
+          "bytes": 25405784,
+          "download_url": "https://huggingface.co/datasets/OATML-Markslab/ProteinGym_v1/resolve/1ea2aa10a328cc085b64328e790c54755fe32b10/DMS_substitutions/train-00003-of-00005.parquet"
+        },
+        {
+          "key": "shard4",
+          "path": "data/raw/protein_multitask_v1/parts/train-00004-of-00005.parquet",
+          "role": "raw_mixed_DMS_source_only_selected_three_assays_used",
+          "sha256": "aba5c14a7a9b2abdf90ced45ea5aa9140e5726237ef47825294d08e7b7bc2cef",
+          "bytes": 22805360,
+          "download_url": "https://huggingface.co/datasets/OATML-Markslab/ProteinGym_v1/resolve/1ea2aa10a328cc085b64328e790c54755fe32b10/DMS_substitutions/train-00004-of-00005.parquet"
+        }
+      ]
+    }
+  ]
+}

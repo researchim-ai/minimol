@@ -1,0 +1,35 @@
+{
+  "schema": "minimol_gene_context_pair_v3",
+  "data": "artifacts/gene_multigenus_v2/data",
+  "data_report_sha256": "e3a1472ae946b7f897f240513fbc683ae414dfa32066d282941a4da14fe58659",
+  "parent": "artifacts/gene_multigenus_v2/run2",
+  "parent_checkpoint_sha256": "ae625d4d4385e0e3973f81a45d86e239872aca8eab8d3d0f6a2b571b057fac65",
+  "seed": 41,
+  "lr": 0.0001,
+  "branch_lr": 0.001,
+  "max_steps": 300,
+  "eval_every": 30,
+  "wall_cap_seconds": 240,
+  "minimum_free_bytes": 19327352832,
+  "batch_by_length": {
+    "16384": 48,
+    "32768": 24
+  },
+  "profile_sha256": "0be14857a86d96b2b556bd25c52c0b343b75bb701b81e3c6a5587cbb219f103e",
+  "code_sha256": {
+    "scripts/train_gene_context_v3.py": "2d784f1c83d5678dc862017fafa56668f1edcd3812a99600e28e52b01f33f0d2",
+    "scripts/profile_gene_context_v3.py": "38689ec1cdabff5e77bee7d8ccfb33b589c30f0ad10552b1bddd1967e9bdb9be",
+    "scripts/train_gene_warmup_v1.py": "714941a75148fd3783069dea3c834a1711a3e25c3e46fa3de7aceb26063b5959",
+    "src/minimol/gene_context_model.py": "7dd65c914416cb675ea60f39ff36b052bee14fd8a00e648121daa5b693ba710c",
+    "src/minimol/gene_warmup_model.py": "e920d161d1b6a6d3737ca35d0ca9b47ff2a52aef600cc2cf5d3ab9d5f28a5d19",
+    "tests/unit/test_gene_context.py": "d7d118d4871d010a2958e966af196e5ca2bbff4dfebef5710933b54c1407b806"
+  },
+  "criterion": "maximum development16kb macro-F1 at0.5; tie lowerBrier; retain parent if no improvement",
+  "secondary": "32kb on identical16kb target cores; not checkpoint selection",
+  "comparison": "fixed data/crops/seed/baseLR/steps; extra branch has predeclared higherLR, recipe-level not architecture-only comparison",
+  "independent_test": false,
+  "training_seed_confirmation": false,
+  "variant": "recurrent",
+  "profile_path": "artifacts/gene_context_v3/shared_profile.json",
+  "admission_change": "64/32 rejected before any fit after external GPU occupancy; both recipes fixed to profiled48/24 before training"
+}

@@ -6,8 +6,8 @@
 и биологии для внешнего агента: данные, ML, LLM/VLM adaptation, эксперименты
 и оценка. Actor/REINFORCE не требуются; acquisition-пилоты сохранены как история,
 не продолжать их автоматически. Серия собственных моделей — часть платформы.
-R1 molecule/RNA contracts и первый R2 chat export/scorer реализованы; ближайшая очередь:
-R3 backend interfaces → R4 agent research sessions. Исторический Decision/Reg
+Контракты данных, первые training/evaluation backends и возобновляемые typed sessions
+реализованы; актуальные результаты и ближайшая очередь указаны ниже. Исторический Decision/Reg
 план docs/AGENT_EXECUTION_PLAN.md больше не определяет основную очередь.
 
 Не считать synthetic benchmark подтверждением biological quality; не выбирать
@@ -22,6 +22,657 @@ R3 backend interfaces → R4 agent research sessions. Исторический D
 Этот файл — точка входа в задание, не новые постоянные правила для репозитория.
 
 ## Перед продолжением
+
+<!-- LOCAL_AGENT_CLEAN_BENCHMARK_V1 -->
+CURRENT: docs/Agent_Local_Clean_Run_v1.md; program minimol_own_series_v18.json.
+Local current-chat agent14/14 public tasks,49.41s participantwall after preparation.
+No external/subagent comparison; fullcheckout/gradercode available, NOT isolated
+or blinded. Explicit local_agent kind, independent_agent_evaluated=False, costnull.
+Clean35wheelCPUenv restored offline. Operator newreference fit BEFORE start;
+2participant train/reproduce runs +6nativeRNA inference commands,8executionreceipts.
+535CYPdevelopment rows387TRAIN/148VAL, exact3control arrays/splits/predictions/
+parenthash verified. No relaxed grading; matched dependency/source publicbinding.
+Evidence/units/contracts answers from public files; negativewrongunits13/14.
+Publicexport34files689118bytes contains no evaluator/operatorreference/submissions.
+38testsPASS. Artifacts/agent_local_clean_v1 score,logs,disclosure,executionreport.
+Old wheel/models unchanged; benchmarkaddition runs from current source operator.
+No newbiology fits/rawTESTqueries/publicupload; both stabilityTESTs consumed.
+Next: independently supervised agentrun with actual restrictedmounts and usage,
+plus final per-family release readiness. Local14/14 is useful workflow evidence,
+not modelquality/SOTA or proof against contamination. Earlier next/status historic.
+
+<!-- OWN_CLEAN_DEPENDENCY_INSTALL_V1 -->
+CURRENT: docs/Own_Clean_Installation_v1.md; program minimol_own_series_v17.json.
+35dependencies installed in isolated Python3.12/LinuxCPU venv, all distributions
+inside venv; systemsite=False, Torch2.7.0+cpu. Firstcleanrun failed: PyArrow26.0.1
+requires NumPy2 despite successful pipcheck. Pin23.0.0 in new releasev2 fixes
+NumPy1.26.4 compatibility; firstfailure preserved, corrected online25profilesPASS.
+Then SECONDNEWcleanvenv installed35wheels via --no-index --require-hashes with
+network audit blocked, pipcheck +25profilesPASS, 23goldenoutputs EXACT.
+All dependency versions equal across both envs; no inherited working dependencies.
+Wheelhouse351645502bytes ignored; exact SHA lock. Includes setuptools vendored
+metadata handling. Current bundle artifacts/own_install_release_v2/release,
+script scripts/replay_clean_offline_v1.py accepts release+lock+wheelhouse+newout.
+Evidence artifacts/own_clean_install_v1/{online_verified,offline_verified,lock};
+execution_report.json.36relevanttestsPASS. No fits/targets/scientific changes.
+Local-only; no defaultpromotion. BBB gain unconfirmed. Both stabilityTESTs consumed.
+Next: independent external-agent benchmark and final per-family release readiness.
+Older clean-install-pending sections below are historical creation snapshots.
+
+<!-- OWN_UNIFIED_INSTALL_RELEASE_V1 -->
+CURRENT: docs/Own_Release_Acceptance_v1.md; program minimol_own_series_v16.json.
+Local7asset set artifacts/own_install_release_v1/release, stdlib installer,
+current verified wheel + unchanged ownseriesv2/MegaScale archives/notices.
+25profiles installed+replayed successfully in new venv outside checkout:
+23series goldenexamples+2MegaScale smoke. BBB gain still unconfirmed.
+Explicit --system-site-packages reuses caller-venv/base dependencies; NOT clean
+installation. Default clean mode exists but unverified; direct constraints,
+not full transitive/hash lock. RDKit inheritance + bytecode preflight issues
+fixed, failedattempt receipts preserved. Runtime origins from installedwheel.
+31relevanttestsPASS. No fits/targetqueries/qualitychanges/public/defaultpromotion.
+Next: clean dependency install+resolved lock, independent external-agent benchmark.
+Both stabilityTESTs consumed. Scientific improvement needs new cohort.
+Older CURRENT/installation-pending sections below are historical snapshots.
+
+<!-- MEGASCALE_INSTALLED_LAB_RUNTIME_V1 -->
+CURRENT integration: docs/MegaScale_Installed_Runtime_v1.md;
+program configs/research/minimol_own_series_v15.json. Scientific results unchanged.
+New minimol-megascale and minimol-lab megascale inspect/verify/examples/predict;
+explicit candidate42077 or Ridge602 profiles. Old stability96k CLI unchanged.
+Installed wheel + relocated unchanged evaluated archive replayed all22281inputs:
+candidate error0, Ridge8.88e-16. Python-I/source/config/data/oldartifact reads,
+network/research imports blocked. Ridge first replay with Torch import blocked.
+No targets read, no fits or reassessment. Existing system dependencies reused;
+NOT a clean dependency installation. Local-only; no default-series promotion.
+Evidence artifacts/megascale_installed_v1/verification.json and execution_report.json.
+Next: unified install + clean dependencies, external-agent benchmark, release-family
+readiness; new scientific improvement needs new cohort. Both TESTs CONSUMED.
+Older CURRENT/SEALED/installation-pending sections below are historical snapshots.
+
+<!-- MEGASCALE_NEW_TEST42K_EVALUATED_V1 -->
+CURRENT: docs/MegaScale_Holdout_v1.md; program minimol_own_series_v14.json.
+IMPORTANT: BOTH stability holdouts are NOW CONSUMED: old12ProteinGym contexts
+and new14MegaScale references/8components. Older SEALED/unassessed entries are
+historical creation snapshots. No newHPO/routing/strength selection on either TEST.
+Frozen42kresidual0.5 candidate +Ridge/ET/additive3mean predictions persisted
+BEFORE explicit newTEST ddG_ML query. Same firstraw occurrence dedup. All22281
+finite targets,14refs/8components preserved. Oneattempt marker forbids repeats.
+Observed strictgate PASS. Component MAE/rho:candidate0.646296/0.616950,
+Ridge0.653952/0.622689,ET0.726963/0.553566,prior95kNN0.680058/0.588282.
+CandidateMAE−1.17%vsRidge,6/8components+10/14refs better, but rankslightlyLOWER.
+MAEdeltaCIvsRidge[-0.020441,+0.002436] includeszero; no statistically established
+Ridge superiority/formalnoninferiority/SOTA/independentlab claim. AllsameTsuboyama
+study. vs95kNNMAE−4.96%,2.26xfewerparams on SAME newcohort (not old96kTEST).
+Independent4method/hierarchy/QC/bootstrap/control+84native record replayPASS;
+maxerror4.77e-7. No newtraining or recipechanges. Numeric rereplay usescachedtargets.
+Local evaluated package artifacts/megascale_evaluated_v1/package,186209bytearchive.
+Same preTESTweights, addedqualityreceipt/currentAPI; innercandidate creationstatus
+unchanged. python -m minimol.megascale_evaluated predict --profile candidate|ridge.
+Defaultcandidate42077params, pre-registeredbaselineRidge602profile available as
+explicit alternative; no test-based switching of primary model. Ridgeprofile
+runs withTorch import blocked. Bothprofiles archive84recordreplay EXACT.
+Installedwheel/cleandependency check for42k notdone; old96kproofdoesnottransfer.
+No publicupload/defaultseries promotion. Scope37–72AA,1–2substitutions,noWT,
+rawddGregression,not established experimental calibration/clinical uncertainty.
+Next: integrate/check installation ofthisevaluated42kpackage, preservequality
+tradeoffs; newscientific selection needs newcontexts/newfrozenholdout,preferably
+anotherstudy. Do not equate packaging with a new biological improvement.
+
+<!-- MEGASCALE_TRAIN_CV_RESIDUAL_CANDIDATE_V1 -->
+CURRENT: docs/MegaScale_Train_CV_v1.md; program minimol_own_series_v13.json.
+Preregistered5component-fold CV ONLY inside219TRAINrefs/43components/223085rows.
+Grid:Ridgealpha1/10/100; alpha10+zerohead residual13825params/seeds11/29/47,
+strength0.1/0.25/0.5.2000updates/batch4096,lr0.0003,dropout0.2,wd0.01.
+Same hierarchyweights; foldTRAIN Ridge residualstd only; no checkpoint/seedsearch.
+15CVRidgefits+15CVneuralfits; selectedresidual0.5 improvedMAE5/5folds.
+OOFcomponentMAE/rho:Ridge10 0.727813/0.544482,selected0.720070/0.553088.
+OOF usedforselection, not unbiased confirmation. FoldTRAIN sets overlap.
+Selection persisted then3NEWfullTRAIN residualfits +cachedfullTRAINRidge10,
+weights/model_lock BEFORE loadingvalidation.18neuralfits+15Ridgecompleted total.
+ONEchosenmethod VALcomponentMAE/rho0.650541/0.599231 vsRidge0.654247/0.589654,
+ET0.740945/0.469317. ObservedadvancementgatePASS, MAE−0.57%,5/8componentsbetter.
+DescriptiveMAEdeltaCI[-0.018114,+0.008762] includeszero. PriorVALwasalreadyseen;
+not a fresh/blind/independentconfirmation, NOT a newTESTvictory.
+Candidate42077parameters=602sharedRidge+3x13825residual. Data-free research package
+artifacts/megascale_cv_v1/package; python -m minimol.megascale_candidate predict.
+Scope37–72AA,1–2substitutions,WTunsupported;rawddGscore,notcalibrateduncertainty.
+Independent6methodOOF/hierarchy/30foldmodel replay+64finalrecords PASS,
+maxerror2.09e-7. Native96VALrecords replay4.48e-8. Installedwheelcheck forTHIS
+candidate notdone; old96kportableproof doesnot transfer. No public/defaultpromotion.
+OLD12proteinTEST remainsCONSUMED; NEW14proteinTEST remainsSEALED. No rawqueries.
+Next: freeze selected42kcandidate+controls/metrics BEFORE oneNEWTESTassessment;
+no gridextension or routingchanges onseenVAL. Keep negative outcomes/history.
+
+<!-- MEGASCALE_TRAINED_DEVELOPMENT_V1 -->
+CURRENT fit: docs/MegaScale_Training_v1.md; program minimol_own_series_v12.json.
+Fresh219TRAINrefs/43components/223085variants,10VALrefs/8components/14651variants.
+3de novo31745parameter additive fits,2000updates/batch4096;Ridge+ET64controls.
+Hierarchical equalcomponent/equalref/equalrowweights; TRAINweighted targetstd only.
+Predefined componentMAE vsBOTHcontrols/rho-.01/referenceMAEguard gate FAILED.
+Componentmacro MAE/rho: Ridge0.654247/0.589654,ET0.740945/0.469317,
+neuralmean0.705732/0.558588,router0.707061/0.549918. No selectedcandidate/release.
+Reference macroMAE:Ridge0.679449,mean0.727334,router0.728397. Router0/10refMAEwins.
+Singles neuralworseRidge; doubles neuralbetter but only3refs/3components. Do not
+posthoc reverse router and call it a new validated win. Differentcohort/lossweights
+than previous study, no causal conclusion about moredata or architecture alone.
+Initial concurrency runner stalled, no completedcheckpoint/control; exactownPID
+terminated224s, logs/abortreceipt retained. Suspectedthreadpoolconflict, stackread
+notpermitted, causeunproven. Sequentialv2 same recipe completed:RAMprep12.83s,
+suite146.33s (controls140.24s, neural3fits≈6s). No statisticaloutcome-based amendment.
+Independent8method/hierarchy/control/3checkpoint replayPASS;39neural records
+within4.77e-7 CPU/GPU.95relevanttests pass. No newrawqueries/TESTtargetreads.
+OLD12proteinTEST remainsCONSUMED; NEW14proteinTEST remainsSEALED. Old portable96k
+weights/quality unchanged, no defaultpromotion/publicupload. Currentartifacts
+artifacts/megascale_training_v2/run +verification/execution reports.
+Next: component-group folds insideTRAIN219 refs to validate regularization/residual
+strength/single-double stability; preserve fixedcontrols cache when data/weights
+unchanged. No more unlabelled VAL routing/architecture sweep, no premature TEST.
+
+<!-- MEGASCALE_FRESH_DATA_EXPANSION_V1 -->
+CURRENT data: docs/MegaScale_Expansion_v1.md; program minimol_own_series_v11.json.
+Curated RosettaCommons/MegaScale dataset3 pinnedrevision f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508,
+CC-BY4 terms/paths/SHA in configs/data/megascale_expansion_v1.json and source notice.
+One233585731byte Parquet acquired; no authorcode/structures/weights. SameTsuboyama
+study, not independentlab/private contaminationfree benchmark.
+Input-only607839rows/412WT_name/130WT_cluster inspected;404scope-consistent refs.
+Strict37–72AA,1–2canonical nonsynonymous substitutions,min50inputvariants/ref;
+first rawrow dedup per(ref,variant),4071duplicate rows removed BEFORE targets.
+Graph unions publisherWT_cluster +globaledit similarity>=0.5. Entire components
+connected toANY prior64reference quarantined:161refs/261337variants excluded.
+Fresh243refs/59components:TRAIN219refs/43components/223085variants,
+VAL10refs/8components/14651variants, NEWTEST14refs/8components/22281INPUTS ONLY.
+Allroles persisted before explicit TRAIN/VAL ddG_ML projection;237736finite targets.
+NO NEWTESTtarget query/file/assessment, no newmodel fits. Old12proteinTEST remains
+CONSUMED. New14proteinTEST is a DIFFERENT cohort, now SEALED. Do not mix statuses.
+Independent521354input reconstructions,237736targetreplays,reference/cluster/exact
+variant overlap checks pass. TRAIN-only annotation sanity:Stabilizing_mut is NOT
+simply ddG>0; keep continuous endpoint, do not invent binary labels.
+Prepared artifacts/megascale_expansion_v1/prepared/{train,validation}.parquet;
+references/roles in split_lock.json,test_inputs.parquet hasNOtargets.
+Source/prepare/verify scripts provided. Existing portable96kweights/quality untouched.
+Next: preregister freshTRAIN-only Ridge+compact model fits, explicit reference/
+cluster macro metrics and targetscale; choose onnewVAL, freeze BEFORE newTEST.
+No oldTESTHPO. No publicupload, raw/preparedtables ignored byGit.
+
+<!-- STABILITY_PORTABLE_LAB_RUNTIME_V1 -->
+CURRENT integration: docs/Stability_Portable_Runtime_v1.md;
+program configs/research/minimol_own_series_v10.json. Same scientific96kmodel,
+no newfits/HPO/rawlabels/TESTassessment.12TEST proteins remain CONSUMED.
+Historical evaluated package pinned checkout paths; preserved unmodified.
+New portable package copies all4trainedpayloads byte-for-byte, pins modules by
+installed module.__file__, includes unchanged quality/verification and notices.
+Native minimol-stability and minimol-lab stability: inspect/verify/examples/predict/rank.
+Rank requires one reference, stableties/inputindex; predict preservesIDs, rejects
+out-of-scope37–72AA/max2substitution inputs and alteredpayloads. No defaultseriespromotion.
+Wheel installed into separate target; archive relocated to/tmp; isolatedPython-I
+with source/config/data/oldartifact opens/network/research-Carbon imports blocked.
+All23067frozen router predictions replay EXACTLY(maxerror0); no target reads.
+Dedicated runtime imports onlyNumPy/Torch plus purefeature helpers; no pandas,
+sklearn,pyarrow,Transformers,RDKit loaded. LabCLI uses normalbase dependencies.
+Existing systemdependencies reused, NOT fresh-machine dependency install.
+New local artifacts: artifacts/stability_portable_v1/{package,dist,installed};
+archive and SHA/size in package_receipt.json. Nothing uploaded/committed.
+Next: broadermeasured protein contexts plus reference-overlap audit/newholdout;
+separate clean-dependency install when feasible. No HPO on consumed12proteinTEST.
+
+<!-- STABILITY_TRAIN_CV_AND_RESERVED_TEST_V1 -->
+CURRENT: docs/Protein_Stability_Holdout_v1.md; program minimol_own_series_v9.json.
+IMPORTANT: the12stability TEST proteins are NOW CONSUMED. Older sealed/unassessed
+entries below describe historical snapshots; no further TEST-based HPO/selection.
+TRAIN-only5foldCV on40proteins/69969rows:15new31745parameter neuralfits+5Ridgefits.
+Each fold refits branches without heldout proteins; no fullTRAIN checkpoint reused.
+Router OOF MAE0.694345/rho0.547502 vsRidge0.711217/0.551878; MAE wins5/5folds,
+passes preregistered MAE/rho tolerance0.01/majority gate. Development, not external confirmation.
+Then froze configs/research/stability_holdout_v1.json and all5method predictions
+BEFORE explicit numeric TEST query. No new fits or recipe changes before TEST.
+12reservedproteins/23067rows: router95837params MAE0.820593/rho0.614232;
+Ridge0.831518/0.599581; ET0.807399/0.575705; prior3MLPmean0.913235/0.570381;
+priorfixedseed11MLP0.922168/0.562228. Observed gate passes; MAE gain1.31%vsRidge,
+8/12proteinsbetter. Paired bootstrap MAE deltaCI[-0.02643,+0.00299] includeszero;
+no statistically established Ridge superiority or all-baseline/SOTA claim.
+Oldneuralmean MAE improves10.14%, parametercount shrinks2.67x. Same-study,
+shortdomain37–72AA max2mutations; not family/lab/clinical or calibratedkcal/mol claim.
+Independent5method/12protein metrics and128native TEST records replay exactly.
+Original TEST manifest caught finalstdout before completion; onlythatlog changed,
+source/evaluation untouched. Append-only finalization verified exact JSON log,
+originalmanifest retained, finalmanifest audited. No labelreread or refit.
+Local evaluated package artifacts/stability_evaluated_v1/package and377006byte
+archive; no publicupload/defaultseries promotion. Native python -m
+minimol.stability_evaluated predict returns currenttestconsumed quality receipt;
+inner historicalmodel creationstatus remains unchanged. Existing-dependency
+archive extraction/native replay exact; clean-dependency install unverified.
+Next: agent-facing integration/installation checks, broadermeasured proteins with
+reference overlap audit and genuinely new frozenholdout. Retain all scientific
+negative results. No more tuning on this12protein TEST.
+
+<!-- STABILITY_CANDIDATES_AND_EXPLORATORY_ROUTER_V1 -->
+Latest development: docs/Protein_Stability_Candidates_v1.md; current program
+configs/research/minimol_own_series_v8.json.6newfits(2arms×3seeds),1000updates,
+2048batch, same40TRAIN/12VAL proteins.12TEST proteins remain sealed.
+Frozen Ridge-residual85k and additive-site31.7k means both failed MAE/rho gate:
+residual0.740928/0.574086;additive0.780872/0.528058;Ridge0.717410/0.571704.
+Preserve original NO-GO. TRAIN diagnostic2560rows suggests fit/generalization gap,
+not proof of one causal defect. No further unlabelled architecture sweep.
+POST-OUTCOME discovery: additive singlesMAE0.687103 vsRidge0.724783; doubles worse.
+Separate preregistered exploratory router (no newfits/mixingcoefficients):
+one substitution→additive3mean;two→Ridge;WT→0. SameVAL aggregate0.688504MAE,
+0.585582rho; MAE−4.03% vsRidge,8/12proteinsbetter. Posthoc/exploratory, notTESTwin.
+Bundle artifacts/stability_router_v1/bundle408258bytes,95837totalparameters
+(3×31745 +602sharedRidge); not one31knetwork. researchonly/no defaultpromotion.
+Native python -m minimol.stability_router predict preservesIDs/routing, scope37–72AA,
+max2substitutions.96recordCPUreplay within1.20e-7;37tests/Ruff pass.
+Original data/weights/source pins untouched. No raw shard/TESTtarget reads or downloads.
+Next: protein-group TRAIN-internal development to check router specialization,
+freeze finalrecipe/comparisons BEFORE oneTESTassessment; broadermeasured proteins
+with reference-overlap checks. Do not frame consumedVAL as confirmation.
+
+<!-- PROTEIN_STABILITY_PILOT_V1 -->
+Latest NEW own-model task: docs/Protein_Stability_Pilot_v1.md, scientific protocol
+configs/research/protein_stability_v1.json, current program minimol_own_series_v7.json.
+64Tsuboyama measured stability assays reuse pinned cached DMS shards; no newdownload.
+CC-BY4 original Zenodo data + MIT processed ProteinGym notice recorded separately.
+Not GFP fluorescence: do not mix LOV/phototropin and GFP brightness implicitly.
+Grouped references split40TRAIN/12VAL/12TEST;69969/24775/23067variants. SameUniProt
+or edit-similarity>=0.5 components; not a family-heldout or independentlab claim.
+All publisher counts/reconstructions exact; no exact variant sequence crosses roles.
+TEST targets not requested/persisted; Arrow mixed-shard byte isolation not guaranteed.
+3de novo85377parameter MLPs,1000updates,2048batch,601physical features, assay-balanced
+MSE; no GFP weights/labels reused. Three-seed mean256131parameters: VAL macro
+Spearman0.578684/MAE0.752598; ET0.486838/0.733613; Ridge0.571704/0.717410.
+Fixedseed11 rho0.584055, others0.571987/0.553537. Mean beats ET11/12proteins but
+Ridge6/12, no broad superiority or default promotion.12TEST proteins remain sealed.
+7methods independently replay;48nativeCPU records matchGPU within2.39e-7;
+23relevant tests pass. Local inference python -m minimol.protein_stability_inference.
+Original runner completed fits/report then exclusive status.json write failed;
+source/protocol/logs preserved. Separate finalizer appended completion/manifest,
+NO refit; corrected train_protein_stability_v2 +execution amendment ready, unexecuted.
+Treat run/completion.json as terminal; initial status.json is historical RUNNING.
+Next: development-only offset/error/single-double diagnosis, one matched bounded
+Ridge-residual/context candidate, then freeze BEFORE one TEST assessment.
+
+<!-- FLUORO_TRAIN_ONLY_PROTEIN_CV_V1 -->
+Latest development: docs/Fluoro_Protein_Validation_v1.md, protocols
+fluoro_protein_cv_v1/v2.json, current program minimol_own_series_v6.json.
+Only prior50,400TRAIN rows used: two full-protein development folds,3seeds,
+600updates each;24new85,377parameter fits across4projection arms. NO oldinnerVAL,
+Q8WTC7 or Sarkisyan arrays read. All fits from scratch, no old checkpoint init.
+Mean Spearman: oldfloat32zscore-0.119922; stablefloat64stats0.226126;
+physical0.289395; no_reference0.288269. ET0.423348/count0.378695/Ridge0.278004.
+Physical selected among neural arms but no control superiority/release promotion.
+TRAIN numerical audit found20–21exact constant features/fold with falsefloat32
+std above1e-6 (up to0.000437). New versioned float64-statistics helper fixes it;
+legacy code/weights untouched. The extra6fits were preregistered after that
+TRAIN-only numerical finding. Not a blind four-arm test or independent study.
+24cached metric/checkpoint replays pass. New-projection CPU/CUDA error<=3.58e-7;
+legacy zscore abs1.22e-4 on scores up to328 needs documented relative tolerance.
+Initial absolute-check failure retained.16relevant tests/Ruff passed. Total
+measured runtime≈24.7s+4.7s, not an external throughput guarantee. No external
+reassessment/new data/upload. Next: more measured training proteins and genuinely
+new holdout, protein-level development and within-count ranking; no consumed-test HPO.
+
+<!-- FLUORO_EXTERNAL_FROZEN_ASSESSMENT_V1 -->
+Latest science: docs/Fluoro_External_Assessment_v1.md, executed protocol
+configs/research/fluoro_external_v2.json, current program minimol_own_series_v5.json.
+Frozen85,377parameter model/controls evaluated on GFP_AEQVI_Sarkisyan_2016.
+Initial input-only v1 freeze rejected1exact full-sequence match to oldcoldQ8WTC7;
+0TRAIN/innerVAL matches. Before labels, v2 excluded ALL exact prior-role sequences:
+51,713scored from51,714publisher mutants. Initial protocol/runner/audit retained.
+All-method predictions pinned before external numeric targets. NO new fits or
+model selection. Spearman: neural0.404537,ET0.563294,Ridge0.491788,count0.546487.
+Within-count macro:neural0.096623,ET0.098148,Ridge0.123178,countundefined. Do not
+promote universal fluorescence: no external transfer advantage. Samefamily/shared
+authors, differentpublication, not independentlab/private contaminationfree test.
+Both Q8WTC7 and Sarkisyan2016 now consumed: no further tuning framed as fresh test.
+Input-only shift audit: reference-composition60%values outsideTRAINrange, allrows;
+rare substitution standardized|z|up to224.5. Descriptive, not causal proof. No
+clipping/adaptation performed.10relevant tests and independent metric replay pass.
+CLI minimol-lab fluoro-external freeze/predict/assess; immutable locks refuse
+protocol/runtime/payload changes and repeat assessment. Cached DMS sources reused,
+no clinical/teacher/author code downloads, no public upload. Prior archives intact.
+Next: new measured proteins/study and fresh frozen holdout, protein-level development
+folds plus count-stratified ranking; retain default RNA/CYP/Solv/GB1 series.
+
+<!-- FLUORO85K_SCIENTIFIC_PILOT_V1 -->
+Latest NEW own-model training: docs/Fluoro_Transfer_Pilot_v1.md,
+configs/research/fluoro_transfer_v1.json; current program minimol_own_series_v4.json.
+85,377parameter shared GFP rank MLP trained from scratch,600steps,seed11,
+50,400TRAIN/5,516innerVAL from2Somermeyer GFPs; thirdwhole protein33,510cold rows.
+All89,426mutant/reference reconstructions exact; position-set hash splits and
+exact fullsequence roles disjoint. No protein-ID head, MSA, pretrained/teacher.
+InnerVAL macroSpearman0.866511 vsET0.717773, Ridge0.685114, count0.375020.
+Cold neural0.336866 vsET0.340287, Ridge0.290161,count0.247830: no transfer superiority.
+Third protein now consumed, not a future fresh test. Same-study homologs, not
+heldout-family/lab evidence. Do not select follow-up hyperparameters on cold.
+Native API minimol-lab fluoro inspect/predict exposes explicit3reference contexts;
+uncalibrated rank score, not absolute fluorescence/probability. Kept separate
+from default own-series v2 as research prototype. Native CPU/CUDA replay error
+2.38e-7; independent cached metrics and exact numerical control exports verified.
+Controls refit only for deterministic technical verification, not new selection.
+Source URLs/hash/size/conditions: configs/data/fluoro_transfer_v1.json and
+LICENSES/Fluoro_Transfer_v1.md. Reproducible fetch scripts/fetch_fluoro_v2.py;
+failed range probes archived locally, bounded five DMS shards acquired (~111MB),
+no clinical shards or author GPL code/weights. Original repository/article/data
+conditions recorded separately, raw data stay ignored. Arrow row filtering is
+not a byte-level mixed-shard label-isolation guarantee; cold not used in fit.
+Next: new measured assays/study and genuinely new frozen holdout, source QA,
+then a justified transfer-representation study. No automatic CDS/Carbon chase.
+
+<!-- OWN_SERIES_EXTENDED_V2 -->
+Latest own-series infrastructure: docs/Own_Series_Extended_v2.md,
+configs/research/minimol_own_series_v3.json, configs/models/own_series_v2.json.
+minimol-lab series now defaults to extended v2; explicit v1 root preserves v1.
+Six task families/12task contracts/23inference profiles; not23architectures.
+Core RNA/CYP package remains nested intact. Added existing Solv381,634single/
+1,144,902ensemble, optional unconfirmed BBB/logBB1,175,491, GB1fitness19,073/
+57,219. No new fits or quality assessment. BBB primary gain unconfirmed, excluded
+from default molecule panel; explicit --include-bbb-screen, preserve nulls.
+New panel predicts Solv+6CYP with per-endpoint native values/units/invalid flags;
+--ensemble optional, no automatic drug-suitability ranking. GB1 rank-variants
+sorts exact Wu2016 four-site predictions with stable ties and WT/uncertainty flags.
+All23profiles passed source and installed-wheel CPU replay at0error;35relevant
+tests passed. Real single/ensemble+BBB panels and GB1 ranking executed. Source/
+config/rawdata reads blocked in installed acceptance, not clean deps installation.
+Archive/wheel local only; old v1 archive and original release preserved. No Carbon
+required. Next scientific work: preregistered multi-assay protein fitness with
+protein/family split and recorded source terms, not automatic CDS training or
+consumed-test HPO. Do not equate packaging/replay with new biological quality.
+
+<!-- OWN_SERIES_RUNTIME_V1 -->
+Latest own-series implementation: docs/Own_Series_Runtime_v1.md,
+configs/research/minimol_own_series_v2.json, configs/models/own_series_v1.json.
+minimol-lab series list/inspect/verify/predict/examples uses native frozen runtimes.
+Local package artifacts/own_series_v1/package:3families,9task/context endpoints,
+18single/ensemble profiles reusing24stored seed networks (3,866,091total stored
+parameters). MRL20,633single; stability24,762shared single; sixCYP207,217single.
+Not18architectures; human/mouse stability share weights. No Carbon required.
+Archive and wheel prepared locally, no upload.46relevant tests; all18profiles
+passed source and installed-wheel CPU replay with0max error. Installed origins
+verified, checkout source/config/rawdata and Carbon/Transformers/research imports
+blocked in that check. Dependencies from existing venv, not clean-machine proof.
+No new training or test assessment. Notice/source cards and invalid-SMILES fixed
+TRAIN-prior fallback retained. Do not equate example replay with biological quality.
+Next: clean dependency bootstrap, then optional molecular-properties/GB1 package
+or preregistered new protein/regulatory study. Earlier CDS queue stays nondefault.
+Changing runtime source invalidates old research_sessions by design; create new
+sessions rather than silently bypassing runtime identity checks.
+
+<!-- OWN_SERIES_OUTSIDE_CARBON_A_V1 -->
+LATEST USER STEERING: prioritize OWN compact models on tasks outside Carbon-A
+native DNA/CDS annotation. See docs/Own_Model_Series_v1.md and
+configs/research/minimol_own_series_v1.json. This overrides earlier automatic
+next-step instructions to train CDS/phase heads or chase Carbon-A superiority.
+Do not delete historical checkpoints or disable the optional Carbon lab tool.
+First own-series release candidates: observed-context RNA translation, shared
+human/mouse stability PC1, and six molecular CYP endpoints; these already have
+trained local bundles. Next: inventory/own-series index, native task examples,
+package/bootstrap/clean-install checks. Do not equate packaging with new training
+or claim local bundles publicly downloadable. Further families: supported
+molecular properties, assay-specific protein fitness, measured regulatory
+activity, then validated retrosynthesis ranking. Regulatory DNA activity has a
+different endpoint from CDS even though both consume DNA. Preserve consumed
+TEST restrictions and task-specific source notices. No new CDS training by default.
+
+<!-- LAB_ALPHA_THREE_STUDIES_V1_08DEC -->
+Latest infrastructure: docs/Lab_Alpha_v1.md, configs/lab/alpha_v1.json.
+minimol-lab alpha list/doctor/create/run/resume/verify/status/cancel composes
+existing research_sessions, not a second scheduler. Nine new typed operations,
+304total. Three real studies completed13jobs: molecules fresh fit/reproduce/
+exact portable array verification; RNA seed11 fresh30epoch/390update fit with
+exact tensor/VAL replay plus native API replay; DNA original yeast2040bp crop,
+GFF CDS-union/native Carbon reference benchmark/payload verification onGPU0.
+READY_INPUTS means existing checked assets, not executed or biologically validated.
+RNA inference uses existing bundle after equality proof; no three-seed rebuild.
+DNA route does not train own model, yeast is publisher eval/seen; its tiny F1=1
+is not broad quality. Resume verified no extra attempts.55relevant tests passed.
+Relocated source-checkout molecule run passed using existing venv dependencies;
+not a fresh-machine/wheel-only installation. Weights/data remain local, no upload.
+Source/asset/runtime identity locks reject changes on resume. New-code changes
+require new sessions. External-agent protocol prepared, NOT executed. Keep
+independent_agent_evaluated=false; no provider costs without usage receipts.
+Next release blockers: portable asset bootstrap and clean environment installation,
+then supervised independent agent study. Own DNA scientific next step remains
+verified TRAIN-GFF/phase/boundary labels before bounded structured-head experiment.
+
+<!-- CARBON_A_LAB_V1_08DEC -->
+Carbon-A is now a local lab instrument, not just historical benchmark scripts:
+minimol-lab carbon / minimol-carbon / python -m minimol.carbon_lab.
+See docs/Carbon_A_Lab_v1.md and configs/lab/carbon_a_tasks_v1.json.
+Seven implemented scenarios: cds_tracks/reference_benchmark/rc_consistency/
+context_sensitivity/substitution_scan/pseudo_labels/hard_examples. Separate
+prepare-reference GFF→binary-CDS exporter and verify run integrity command.
+Pin local snapshot configs/lab/carbon_a_local_v1.json; local Transformers5 patch
+recorded, no claim identical to current upstream main. Native per-base logits,
+not token repetition. Do not silently use older teachers/carbon_a.py's synthetic
+coordinate smoke as model output. Full gene decoding/evaluation/BUSCO use upstream
+pipeline templates, not newly validated general backends. LoRA remains planned;
+pseudo-target availability is not a completed distillation training run.
+Mycena/Coccidioides stay development; Pseudomassariella/Desarmillaria unopened.
+TRAIN artifacts require explicit JSON split=train; teacher confidence not truth.
+Masked whole6mer N/tail positions; use valid_mask and rc_valid_mask appropriately.
+New CLI reference metrics pool strands per record, unlike previous macro-strand
+screen metrics: no direct apples-to-apples numerical substitution.
+Own compact model next: verified TRAIN assembly/GFF and phase/boundary labels,
+then one bounded structured pilot; do not launch broad new architecture sweeps.
+
+<!-- GENE_BASIDIO_DATA_AND_CAPACITY_V7_08DEC -->
+Latest docs/Gene_Basidio_Data_and_Capacity_v7.md; current program v8.
+Three matched GPU0 arms completed300updates each. NewTRAIN5120windows/13groups,
+Basidiomycota40% vs14.3%; original3584rows preserved. Mycena/Coccidioides remain
+validation only. All786selected±2occurrences checked inside original AgaricusCDS;
+new adapter raw!=0, original strict adapter unchanged. Desarmillaria and
+Pseudomassariella labels unopened; exact64development-core matches absent in
+TRAIN both orientations, but homology/assembly leakage not audited.
+Compact3.855M new-data nativeF1 Cocc0.750974/Mycena0.446639 vs matched old-data
+0.718892/0.387622. RC32F1 0.766313/0.454670. MycenaBrier slightly worse than
+old-data control: do not claim all-metric win. ExtraFFN5.957M meanBrier0.089278
+vs compact0.089362 (-0.095%), meanF1 lower. Keep compact as practical candidate;
+expanded is formal meanBrier winner, retained separately. No Carbon victory.
+Best/last preserved, standalone Apache2 research bundles exported, no upload.
+Next: original TRAIN accession/assembly/GFF mapping, verified partial-aware
+phase/boundary labels, then one bounded binary-vs-structured pilot. Do not use
+Mycena phase labels as TRAIN. No further size sweeps without new evidence.
+One seed/reused development/fixed updates are not convergence or unseen quality.
+
+Historical v6 diagnosis and objective study follow; v7 data/capacity is newer.
+
+<!-- GENE_DIAGNOSIS_AND_OBJECTIVE_PAIR_V6_08DEC -->
+Latest docs/Gene_Diagnosis_and_Recipe_v6.md, current program v7.
+User asked whether model/code/capacity is broken. No gross learning failure found
+on the checked path: nine fixed metadata-selected TRAIN crops (one/genus) reached
+trainF1.991240/Brier.003839 in100updates/12.75s with BCE and attention dropout off.
+This is memorization only, not validation or proof4M suffices for broad genomics.
+Probe-only weights are not promoted. Fixed probe objective source snapshot retained.
+
+New error audit: v5-best Mycena labels8.90%positive vs predictions22.33%, AUROC.806,
+AUPRC.214; v5-last AUROC.826/AUPRC.232. Posthoc threshold grid does not fix lowF1;
+no thresholds adopted.95.6%Mycena-best FP farther128bp from binaryCDSswitches;
+these are union-mask boundaries, not true gene/splice sites. Source coverage is
+uneven: Clavispora16rows,Nematocida19,only Suillus512represents Basidiomycota14.3%.
+Do not treat9genera or overlapping windows as9wellrepresented independent domains.
+
+New reusable src/minimol/gene_objectives.py, old frozen losses unchanged. Proper-score
+selection requires each-genus Brier no worse than initial and F1>=initial-0.01;
+then minimum mean16kbBrier, parent fallback. Toy gradient test shows Dice changes
+the constant Bernoulli probability optimum; not a universal proof Dice is bad.
+Matched recipes configs/research/gene_recipe_bce_v6.json and bce_dice_v6.json:
+same v5-last parent, nine-genusTRAIN, two dev cohorts,seed97,LR2e-4,batches64/32,
+accum1,300updates,one GPU1 sequential,240s per arm. Only loss coefficient differs.
+Both300updates complete~146.69/147.09s,peak~19.92GB. Bothbeststep300, CUDAreplay0.
+BCE native16: CoccF1.693157/Brier.091252,Mycena.387023/.100903,meanBrier.096077.
+Dice native16: Cocc.702596/.091737,Mycena.389754/.110688,meanBrier.101212.
+BCE5.07%lower matched meanBrier but meanF1.006084lower; no uniform winner.
+MycenaAUPRC.281447/.278870 vs parentlast.232336: extra training/newrecipe benefits
+both arms, not solely removal of Dice. New classifier architecture remains3,855,006params.
+Secondary32kbRC BCE CoccF1.703095/Mycena.415655; Dice.728537/.411665.
+Keep old v5-best CoccRC.735046; no single newmodel best at every metric/mode.
+CarbonA native references Cocc.990363/Mycena.981103, NOT beaten; unequal pretraining.
+Both own inference bundles under artifacts/gene_diagnosis_v6/{bce,bce_dice}/bundle,
+Apache2, tensor/sourceCPU parity exact. Probability-candidate choice BCE follows
+predeclared criterion; Dice and older F1 candidates retained separately.
+
+Next: improve TRAIN clade/assembly coverage (especially Basidiomycota), resolve
+original TRAIN GFF and phase masks, convergence/representation assessment. Capacity
+4M→6–8M needs a matched experiment; neither the tiny fit test nor one seed settles it.
+Mycena/Coccidioides consumed development only; Pseudomassariella still unopened.
+Old releases/registry unchanged, no uploads or own live training jobs.
+Evidence artifacts/gene_diagnosis_v6/execution_report.json and assessment.json.
+
+<!-- MYCENA_AND_TWO_COHORT_TRAINING_V5_08DEC -->
+Latest report: docs/Mycena_Development_and_Multicohort_v5.md; current program v6.
+Mycena development is now CONSUMED, not blind assessment. Thirty-two nonoverlapping
+16kb scoring cores were frozen from input-only metadata across17accession prefixes;
+checkpoints/code/threshold/modes frozen before labels. Exact forward/RC core
+substrings absent anywhere in3584TRAIN windows, including unaligned starts.
+No homology audit. Source is publisher TRAIN for Carbon-A, unequal pretraining.
+Frozen v3 models transfer poorly: recurrent native16F1.281525, native32.299597,
+RC32.287526; TRAIN-prior Brier.107649 better than recurrent RC32.143100.
+Carbon-A native98kb F1.981103/Brier.002762 on same cores. No Carbon win.
+
+All17prefixes and32fullwindows verified against one original RefSeq assembly
+GCF_014461135.1, Mycena indigotica; not17independent genomes. Original FASTA and
+packed source have0sequence mismatches; GFF unionCDS and packed labels have0
+mismatched strand-bases across6291456labels. MD5/SHA receipts preserved.
+Source paths/URLs/notices: configs/data/mycena_development_v1.json and
+LICENSES/Mycena_Development_v1.md. Pseudomassariella remains metadata-only.
+Local4state coding-phase development targets exported in reference_audit_v2:
+0nonCDS,1/2/3codon positions along translation,255ignore; partial mask separate.
+13735phase-consistent chains,13718mRNApartial. Strict first audit excluded partial
+and retained17chains; v2 retains LOCAL phases of partial chains, not full-gene paths.
+These targets are Mycena validation only, not phase training or7state decoder.
+
+One new low-memory fit: configs/research/gene_multicohort_v5.json, same9genusTRAIN,
+parent full recurrentv3,3,855,006params,seed53,freshAdamW1e-4. GPU1 had4GBfree;
+physicalmicro4/2,accum6,effectivebatch24/12; meanmicroDice differs from globalDice.
+240updates/1440microsteps completed106.25s,peak1.348GBallocated. Primaryselection now
+mean native16kb F1 over Coccidioides+Mycena, tie meanBrier, parent fallback.
+Bestupdate120: meanF1.495666→.526567,Cocc.709806→.710028,Mycena.281525→.343106.
+Mycena nativeBrier WORSENED .149101→.154759; do not claim uniform improvement.
+Secondary32kb RC F1Cocc.735046/Mycena.351729; native32Mycena.357616.
+Best AND last weights/predictions saved; no full optimizer-resume snapshot.
+Own inference bundle artifacts/gene_multicohort_v5/bundle,Apache2,export/sourceCPU
+parity exact. Core model architecture unchanged; no phase heads trained.
+Evidence artifacts/mycena_development_v1/execution_report.json plus training report.
+
+Next: resolve TRAIN assemblies/GFF with the verified source mapping pattern; add
+more Basidiomycota TRAIN diversity without merging Mycena intoTRAIN. Before a new
+fit, predeclare F1 plus proper-score criteria; preserve best/last and both dev groups.
+Then phase-aware TRAIN heads, partial-aware paths/intron-boundary targets and own
+decoder. Reserved Pseudomassariella only after pipeline freeze. Old releases and
+model registry unchanged; no public upload or remaining own training job.
+
+<!-- GENE_CONTEXT_V3_AND_EXPANSION_V4_08DEC -->
+Latest docs/Gene_Context_v3.md, docs/Gene_Expansion_v4.md and program v5.
+Own residual sixmer64/BiGRU96x2/12-logit branch added without Carbon weights/code:
+3,855,006 params. Zero-head starts exactly at full parent logits; base parameters preserved.
+Frozen v3 pair: identical TRAIN1536, VAL32, seed41, crops, baseLR1e-4, 300steps,
+batch48x16kb/24x32kb after GPU occupancy changed and64/32 admission failed BEFORE fit.
+New branch LR1e-3: recipe-level comparison, not architecture-only. Control primary16kb
+F1.707810/Brier.093718; recurrent .709806/.091754. Native32kb control.717659 > recurrent.712836.
+Both beststep270, TRAIN diagnostic30 F1.799369/.800894; small architecture gain only.
+Secondary fixed RC average on same weights/two passes: recurrent16kb .720115,
+32kb .723037/Brier.085003; not independent test or selection criterion. Zero-branch
+posttraining diagnostic16kb .702408,32kb .713534. Keep native/RC metrics distinct.
+v3 GPU runtimes162.40/108.94s depend on external occupancy, no speed-win claim.
+Bundles control_bundle/recurrent_bundle own safetensors+standalone code+Apache2,
+tensor export and standalone CPU replay exact; CUDA checkpoint replay exact.
+All under artifacts/gene_context_v3; old frozen v1/v2 sources unchanged.
+
+v4 metadata-only bounded Range probes six source parts,878102bytes total; roles fixed
+before labels: Pseudomassariella reserved_assessment_candidate, Mycena new_development_candidate;
+four TRAIN shards add Trichoderma/Clavispora/Ilyonectria/Nematocida/Gilbertella/Suillus.
+Only four TRAIN downloaded1248265682bytes; pointers/hashes/terms standalone manifest
+configs/data/gene_expansion_downloads_v4.json works with minimol-data --manifest.
+Reserved two files remain metadata-only; not independent-test-ready until assembly/homology audit.
+All publisher TRAIN for Carbon-A, not unseen/matched pretraining. New ownTRAIN3584windows/9genera,
+prepared data2; original1536 unchanged. Metadata/prefix/aligned16kb disjoint from oldVAL.
+Sparse selection exposed old frozen v2 Arrow helper failure on empty index list;
+v4 own helper skips empty batches, regression test; failed preparer snapshot/receipt kept,
+only own partial arrays removed after hash/size receipt. Do not silently modify v2 recipe source.
+v4 full-checkpoint continuation400steps,seed53,allLR1e-4,144.82s: best updated VALF1.694830
+< parent.709806, selected beststep0. All selected tensors exact parent; no new model promoted.
+Last unselected weights not saved; cannot assess their new-genus transfer retroactively.
+v4 selected TRAIN diagnostic is parent on a new9genus cohort, not old3genus-comparable.
+Independent cached metrics/code/data checks pass; no repeat RC inference or duplicate bundle
+for identical fallback. Evidence artifacts/gene_expansion_v4/execution_report.json.
+Next BEFORE more trials: new Mycena development with frozen crop coordinates; do not open
+Pseudomassariella reserved assessment. Map assemblies/GFF, audit homology; save last+best
+on next run and evaluate broader groups. Structured phase targets/own decoder still pending.
+Carbon-A reference .990363, NOT beaten. Registry/old release unchanged, no uploads/live jobs.
+
+<!-- GENE_MULTIGENUS_V2_08DEC -->
+Current docs/Gene_Multigenus_v2.md and configs/research/minimol_gene_program_v4.json.
+Own 3,497,170-parameter v1 checkpoint continued with fresh AdamW on 1536 metadata-selected
+TRAIN windows (512 each Histoplasma/Fonsecaea/Knufia), unchanged 32 Coccidioides VAL.
+Full taxonomy/accession prefixes and aligned 16kb chunks disjoint; no assembly/homology
+holdout claim. All publisher TRAIN for Carbon-A. Source URLs/size/SHA/Xet/terms pinned in
+configs/data/gene_multigenus_v2.json; raw downloads ignored. Mixed 16/32kb (batch32/16),
+300 steps, seed23, lr2e-4, six-minute ceiling, actual109.73s on GPU1 with other jobs intact;
+peak9.43GB allocated. Primary16kb F1.706091/Brier.096564 vs parent.687766/.101478;
+secondary32kb same cores F1.713093/Brier.092053 vs parent32kb.669134/.100644.
+Best step240 chosen by16kb VAL F1. Carbon-A98kb still.990363/.003608, not rerun or beaten.
+Not causal ablation: extra learning, diversity and context jointly changed. BinaryCDS,
+not full genes. First run failed exclusive progress writer at step48; corrected with test,
+original config/source/logs retained, run2 restarted unchanged parent. Successful run2 report
+and exact CUDA checkpoint replay plus independent sklearn cached metrics in
+artifacts/gene_multigenus_v2. Own inference bundle safetensors/Apache2/export exact/CPU smoke.
+121 selected checks pass, Ruff/hygiene index+worktree PASS, history not checked;
+old release hash unchanged. No uploads, new public registry entries or live jobs.
+Next: assembly/GFF provenance, broader pre-reserved validation/test, structured gene targets
+and own decoder; no repeated tuning on consumed yeast or claims from overlapping windows.
+
+<!-- GENE_WARMUP_ACTUAL_TRAINED_08DEC -->
+Latest docs/Gene_Warmup_v1.md,programminimol_gene_program_v3.json. Real fromscratch3,497,170parameter binaryCDS model trained,notfullgene predictor. Local/dilated positionLayerNorm stem+4coarse256wide rotaryattention blocks+localrefinement,16384bp trainedcontext. Publisher TRAIN shards:512Histoplasma selectedTRwindows vs32Coccidioides developmentwindows;taxonomygroups and conservativeaccessionprefixesdisjoint,exactfullwindows/aligned16kbchunksdisjoint,notstrictgenefamily/assemblyindependentholdout. Bothsourcecorpora wereTRAINforCarbonA,notmatchedpretrainingexposure. CriticalrecordIDerratum: .166/.167 windowIDs overlap94208bp at4096stride;oldadapterdistinct_contigs32 meantdistinctrawrecordIDs,notindependentcontigs. Neverrowsplit these augmentations.
+Actualinitial10epochs/80steps,seed11,profilebatches8/16/32/64 selected64(~18.76GBprofileallocated);F1.48266/Brier.13904,38.59s. Samearchitectureconvergencefollowup80epochs/freshAdamW3e-4,best75,F1.687766/Brier.101478;277.88s,total316.47within1200s originaltrainingcap. Samefixed0.5threshold/VALcriterion,no newtest. InitialGPU0thenitbecamebusy;onefollowupadmissionfailedbeforefit,logsretained;freeGPU1usedforfollowup/reference,otherjobsuntouched. No remaininglivejobaftercompletion. Bothcheckpoint predictionreplays exact0. Matched-source7merBrier.17572;nativeCarbonA98kb onidenticalcores F1.99036/Brier.003608;compact98kb extension F1.32539,notrecommendednativequality. ScopebinaryCDSnotgenemetrics,nonewsuperiority. Bundle artifacts/gene_warmup_v1/bundle ownsafetensors+source/card/Apache2,alltensorsexact,CPUproofseparate,noexactcrossdeviceclaim. Originalfrozenmodels/releases/registryunchanged,nopublicupload. Configsgene_warmup_v1/followup_v1 pinmodel/trainingcode;donoteditfrozenfilesfornewexperiments. Newrawvalidation source configs/data/gene_warmup_v1.json,explicitpaths/terms. NextmoreTRAINgenera+assemblymapping,mixed-context training,thenGFF/phaseheads/ownstructureddecoder. Evidence artifacts/gene_warmup_v1/execution_report.json.
+
+<!-- CARBON_PUBLIC_TRAINING_DATA_07DEC -->
+Latest docs/Carbon_Training_Data_v1.md; work order minimol_gene_program_v2.json. User explicitly reminded CarbonA/X training corpora. Actual public metadata verified: CarbonA currentbucket Parquet(notstale HDF5 descriptions), publisher Apache2;450fungitrainobjects listed in snapshot. DownloadedoneTRAINfungishard138529139bytes/3176windows, SHA25e56e6f10b562b09618fe0010e026a52c3c32568a14558240433391f5199911. CarbonXFineDNA pinned e918c3649ffc614684d10e46e1eb5ba41170e7f9, publisherApache2 withthird-partymidtermsretained; downloadedsequence_analysis SFT35922821bytes/7561dialogs,LFSsha exact. Standaloneexplicitindex configs/data/carbon_training_sources_v1.json workswith existingminimol-data --manifest; defaultaccessv3/catalogcounts/rightsweights unchanged.
+New python -m minimol.carbon_training_data boundedTRAIN-only adapters verify receipt/hash/schema. Actual32fullwindowNPZ+metadata and128completeconversationJSONL(371assistantturns,templatekwargsretained) exports under artifacts/carbon_training_data_v1. SignedCDS[-1,0,1] kept raw; binary!=0 not>0/notignore-1,checkedagainstsourcegene_ratio. CurrentParquet hasrecord_id/taxaonomy/start/end,butnoassemblyID/fulltranscriptphasepaths;unionisoforms cannotbecome7statetargets. No randomoverlapwindowsplit;needcontig→assembly/provenance+RefSeqGFFforstructuredtraining. Oldyeast/evalnevermergedintoTRAIN. NoRLactoradded,newtrainingnotlaunched,no modelregistered/no publicupload. NewGeneprogramstatus TWO_PUBLIC_TRAIN_PILOTS_VERIFIED_STRUCTURED_GENE_TRAINING_NOT_READY; next realassemblygrouping/structuredtargets,thenarchitecture/profile/one20minscreen. Evidence artifacts/carbon_training_data_v1/execution_report.json. Rawcorpora/cards/metadataexportsignored; sourceURLs/noticesalreadyrecorded,no manualuserlicenseapprovalworkflow.
+
+<!-- FULL_CHROMOSOME_GENE_COMPARISON_07DEC -->
+Latest docs/Carbon_Gene_Pipeline_and_Compact_Model_Plan_v1.md; work order configs/research/minimol_gene_program_v1.json is PLANNED_TRAINING_NOT_READY, no trainednewGene model. Completed wholechrI NC_001133.9(230218bp,94referencegenes) authorCarbon-A pipeline and native1024bp compact tiling(301windows) fedthroughsameauthor transition/NumbaViterbi/confidence decoder. This is a hybrid,notownend-to-end. Carbon default0.1threshold geneF1.91803/exon.89796/base.98821; allgenes geneF1.90909. Hybrid gene/exonF1zero evenunfiltered,base.70497,authorlow-confidencewarningretained/nativegatefailed. Do not infer differentnucleargeneticcode; no tuning. IndependentGFFnucleotideTP/FP/FNreplayexact. Originalwrapperv1failedrelativepathafterCarboncompleted; v2reusesCarbonoutputs/retains600sseriesbudget,thenwarnedonhybrid. Separateassessor scoresflaggedoutputswithoutclearinggate. Originalcode/weights/vendorunchanged; copiedpipelineonlyignoredartifacts. CPUextensionGLIBCXXerrorfellbacktoauthorNumba reference; no systemlibchanges. Evidence artifacts/carbon_gene_pipeline_v2/assessment and artifacts/full_gene_comparison_07dec/execution_report.json. Newsrc/minimol/cds_tiling.py keepsnative1024bp widths andcoveredends. Newfourfiledataindex configs/data/carbon_yeast_gene_eval_v1.json is separatefromdefaultcatalog. No fits/publication. ProposedownGene initial5Mcap, fungalannotations, phase/boundaryheads,longcontext,ownstructureddecoder; requiresdata/implementation/admissionbeforetraining; consumedyeastnotfreshfinaltest. Do not promiseCarbon-Awin or claim149modelsincludesanuntrainedGene model.
+
+<!-- GPU_VISIBILITY_AND_CARBON_LONG_CONTEXT_07DEC -->
+Latest follow-up: docs/GPU_Context_and_Carbon_Long_Context_v1.md. Host GPUs are healthy; restricted context hides /dev/nvidia*. Host-capable execution sees CUDA and both cards. Do not infer driver failure from restricted nvidia-smi/torch. New read-only python -m minimol.gpu_diagnostics distinguishes context visibility; receipts artifacts/gpu_visibility_07dec. No driver/system changes. GPU0 only used; GPU1 busy and untouched.
+Completed Carbon-A98,304bp native-head inference on same8consumed yeastcores, exactalignment/tokenframe. F1=1.0/Brier.00002572 vs our native1,024bp fixedCDSensemble F1.72648/Brier.14591 on12,192correlated interior labels. ShortGPUcontrol A F1.48102 unchanged fromCPU, so longcontext is keydiagnostic; not independent/SOTA/full-gene-pipeline evaluation. Optional98kb feed toourCNN is outside public1024bpcontract and exploratory, not canonicalcomparison. No fits/calibration/prompts/testHPO. Code scripts/benchmark_carbon_long_context_v1.py and benchmark_carbon_context_controls_v1.py; results artifacts/carbon_long_context_v1; summary artifacts/gpu_long_context_07dec/execution_report.json. Current followup configs/research/carbon_native_followup_v2.json. Preserve shortCPU evidence and old release archives/weights. Next full gene/exon pipeline and broader frozen assembly/context comparison. No automatic upload.
+
+<!-- CARBON_NATIVE_CPU_DIAGNOSTICS_07DEC -->
+User requested actual local Carbon-X and Carbon-A benchmarking. docs/Carbon_Native_CDS_Diagnostic_v1.md; scripts/benchmark_carbon_cds_v1.py and prepare_carbon_yeast_v1.py. Both actual models executed onCPU(BF16,8threads), no new fits/adaptation. GPU unavailable bynvidia-smi andtorch. Two8-window/16point-question collections: existing bacterialvalidation(domain-mismatchforCarbon-A eukaryote head) and author-documentedyeast eval/seen example GCF_000146045.2. Yeastpointaccuracy CarbonA12/16,ourfixedCDSensemble11/16,CarbonX10/16;XallNo/majority-only,balancedaccuracy.5. DensenucleotideF1 own.72144vsA.48102 onshort1020bpinputs,NOT full98kb authorpipeline/SOTA/independentsuperiority. Allpredictionspersistedbeforeassessmentlabelsdecoded;yeastreferenceNPZ preparedbeforeinference,notblind. No prompt/threshold/calibrationtuning. Source data urls/hashes/terms snapshot configs/data/carbon_yeast_eval_v1.json,rawdataignored;notdefaultcatalogcountchangeorApachedatarelicense. Receipts artifacts/carbon_cds_diagnostic_v1,artifacts/carbon_yeast_diagnostic_v2/benchmark,artifacts/carbon_comparison_07dec/execution_report.json. Abortedyeastv1 preparation retained(softmaskedFASTA parserrejection);v2uppercasesbaseswithoutcoordinatechange. Need realnative longcontext/gene-decoding and broaderfrozenmatchedcomparisons beforequalityclaims. ExistingMPRApilot/releases/scientificmodules/weightsunchanged. No automaticpublicupload.
+
+<!-- RESEARCH_AGENT_CHALLENGES_07DEC -->
+Queuev42: docs/Agent_Challenge_Benchmark_v1.md; python -m minimol.agent_benchmark prepare/start/grade. Fourteen public artifact-graded tasks: six native RNA inference, two bundle contracts, two scientific-evidence diagnoses, annotation/units diagnosis, local data discovery, actual CYP535 TRAIN/VAL three-control training and immutable reproduction. Agent workspace excludes goldens and test CSV; operator evaluator has answer/reference arrays. Grading compares arrays/splits/validation outputs/recipe and ancestry, not self-reported metrics. Scripted smoke is not independent external-agent acceptance; costs/tokens remain unmeasured. Current source addition is after frozen releasev2: old archive/wheel/source snapshot stay unchanged, not silently rebuilt. Numerical model modules, own weights and consumed tests remain fixed. Receipts under artifacts/agent_benchmark_v1; inspect actual execution report. No automatic public upload.
+
+<!-- UNIFIED_RELEASE_V2_07DEC -->
+Unified local release program: docs/Unified_Release_v2.md, bilingual Unified_Release_Install_v2, configs/research/release_candidate_v2.json, queuev41. New builder/bootstrap/source-export scan and minimol-release-demo integrate oldkit9+CYP12+MRL2+stability4=27nativeconfigurations,not27independentmodels. Unique source/kit/cyp/mrna/stability/examples/evidence/cyp-data archive roots; attributedRNA VALinputs andgoldenpredictions, notexperimentalRNAanswers. CYPdata separate andincludespreviouslyconsumedbenchmarktargets. No rawRNAtrain tables,Git history orlocaldatabases incodeexport. Runtimewheel allPythonmodules/entrypoints mustmatch exportedsource. Originalv1assets and frozenmodelcode/weights remainunchanged. Actualbuild/unpack/installedverification receipts belong under artifacts/release_candidate_v2 and artifacts/clean_runtime_v1; inspect them before claiming execution PASS. Source-exporthygiene checks everyexportfile andabsenceofGit;doesnotclearoriginalrepositoryhistory. No automaticpublicupload. Scientificquality/independentexternalagent/user limits unchanged; newdemo is API/replayverification, nottraining/testevaluation.
+
+<!-- RNA_AGENT_WORKFLOWS_07DEC -->
+Latest queuev40; docs/Agent_RNA_Workflows_v1.md. Added16typed routes,295total: dataset.index/available/show/verify/fetch, RNA bundle/input-schema inspection, native replay, Sugimoto/stability single+ensemble inference, frozen prepare/controls/train routes. Dataset terms/paths alreadyrecorded; metadata-only/missing/mismatched data verification is INCOMPLETE/nonzero. Stdlib bundleinspection neverdeserializestensors. Dataset defaultindexaccessv3 is pinned as implicit sessioninput; indexchangesstoprun evenwithsource-ID-only request. Existingfrozennumericalmodules/weightsunchanged.
+Two real scriptedcheckoutsessionplans session_rna_stability_native_v1.json(16jobs) andsession_mrna_native_v1.json(7jobs) completed23/23, all6predictionreplays exact0; resume createsnoduplicateattempts. One actual typedMRLseed11TRAIN/VALreproduction completed30epochs/best20 in8.5s, allweights/1450VALpredictions/checkpointSHA exactoriginal. This isoneverificationfit,nonewrecipe/model/qualityclaim; no newtesttargetdecoding. Installedwheel adapters passed20CLIchecks includingcorrectmissingdatafailure; sourcecheckout/data opensblocked, priorcleanCPUdepsreused,notnewresolver. Completeinstalledsessionrunnerwasnotexercised. Acceptance artifacts/rna_agent_workflows_v1/acceptance.json. Not independentexternalLLMagent/user acceptance. Models149logical/sourcecatalog58 unchanged,ownweightpolicyv11. Next: localRCv2 integrates separateMRL/stabilitypackages with latestsource/runtime/safeunpacking;preserveoldRCv1 andallconsumedtestgates. No automaticpublicupload/historyrewrite. EarlierRNAqualitygainsandnegativePERSISTtransferunchanged.
+
+<!-- RNA_STABILITY_SHARED_TWO_SPECIES_07DEC -->
+Latest queuev39, sourcecatalogv27/58, accessv3/158paths/20directfiles/44locallydata-bearing sources, registryv46/149logicalentries, ownweightpolicyv11.
+Completed new Saluki2022 CC-BY4 human/mouse aggregatePC1 task, NOT hours/MRL/cell-specific/authorSalukibenchmark. Source26662rows→inputQC26602; jointcasefoldgenes+same-role nonemptyregion groups acrossspecies, notfullorthology. Human9020TR/1996VAL/1889TEST;mouse9574TR/2107VAL/2016TEST. FreshsharedregionCNN+codon/spliceannotationbranch+speciesFiLM2heads:24762params single/74286fixed3seedmean servingbothcontexts vs148572for2separateensembles. Ninefreshfits all30epochs,batch512,CPU2threads,total102.4s; no pretrainedauthorweights. VALmacro1.397%gain passedfrozendevgate; all9checkpoint/control/normalizerreplays exact0. Testpredictionspersistedwhilealltargetdecodersblocked; then3905rows/2350groups assessedonce. PrimarymacroMAE.59626822vs.60385069,1.2557%gain,CI95[-.01116650,-.00399928],gatePASS. HumanMAE.58219943vs.59166090;mouse.60838246vs.61407087. Humansecondary97.5%CIbelow0;mousecrosses0,NOTseparatelyconfirmed. Everytestprediction/metric/groupinterval replay exact;holdoutCONSUMED/noHPO. Nativeinferencebundle347212bytes,threeownApache2tensors;sourceCCBY4; newminimol-rna-stabilityCLI requires explicitspeciesPC1context+realbinarysplicetrack. Two newlogicalregistrymodes share3tensors. Docs/RNA_Stability_v1.md; protocols rna_stability_v1.json/rna_stability_assessment_v1.json. Do not edit frozennewnumericalmodules. Separatelocalasset,old9profilekit/releasecandidateunchanged,no publicupload. PreservepreviousnegativeSugimoto→PERSISTtransfer andoriginalSugimotowithin-study gain. Newstudy/assay ormatchedpublishedsplit comparison neededforbroaderqualityclaim.
+
+<!-- FULL_CONTEXT_RNA_TRANSFER_07DEC -->
+Latest queuev38; docs/RNA_Context_Transfer_v1.md and frozen configs/research/mrna_transfer_v1.json.
+Zero new fits: all3Sugimoto checkpoints, fixedensemble, originalTRAIN normalization and3controls transferred to203PERSIST inputs. No exact fullsource/regionTRAIN overlaps. Same-role region graph has2groups,largest202; formalindependentconfirmation NO-GO. EnsembleSpearman−.141111 vsET+.103573; meanprediction4.901515 vsmeanlabel1.520136, rawMAE3.381379vsET2.974541,notcommensurate-assay superiority. Prediction-before-target guard PASS; all7freshprediction/cachedmetric replays exact0. PublicSugimoto contextguard unchanged. PERSISTcohort nowconsumed,notfreshholdoutforHPO/calibration. OriginalSugimoto11.33%within-study gain unchanged. Next: newmeasuredstudy with recordedcell/chemistry/assay/scale metadata and disconnectedgroups; boundedcontext-conditioned/endpoint-head candidate onlyafterTRAIN/devadmission. Separatezero-shotfromsupport/queryadaptation. No newweights/releaseprofiles/publicupload fromthisdiagnostic. Historicalpendingtransferwordingbelow superseded.
+
+<!-- FULL_CONTEXT_RNA_TRAINED_07DEC -->
+Current docs/Full_Context_RNA_v1.md; queuev37,registryv45,ownweightpolicyv10. New Sugimoto observedregion task,NOTold-eGFP-confirmation. 20633params single /61899fixedmean. INPUTQC9278/11693 records,split6488TRAIN/1450VAL/1340TEST,groups4472/964/941; gene+same-role exactnonempty region firewall,publicpreviewgenes forcedTRAIN. Frozen16bin3mermaps allobservedregions,shared24channelCNN; sameflatfeatures controls median/Ridge/ExtraTrees. Three fresh CPU2thread fits30epochs each; selectedVALepochs20/20/21;total18.8s fits. Explicit uint32Parquetlabel seal selectsTR/VAL beforefloatview; TESTfloats decodedonlyafterfixedpredictions,then Arrowdecoder independentlyverifiedbits. TESTensembleMAE.67234315 vs VAL-selectedET.75826016,11.33%lower,paired2000groupCI[-.11046468,-.06322746]. Allsinglespointbetter; no retuningnowtestconsumed. Cachedmetrics+CIverificationPASS; raw-regionbundle single/ensembleVALparity0; ownApache2tensor277469bytebundle. No literatureSOTA/independentlab/clinicalclaim. Frozenmrna modules tiedtoprotocol/bundles;extendbynewversion. OldRNAweights/sourceassays unchanged.
+
+<!-- EXTERNAL_RNA_INPUT_AUDIT_07DEC -->
+Latest docs/RNA_External_Data_v1.md; queuev36; sourcecatalogv26/56; dataaccessv2/156paths/18directfiles/42locallydata-bearing sources. Downloaded exact HF LFS objects: PERSIST203 and Sugimoto11693, CC-BY4 terms recorded, original studies not Sample2019. Input-only audit excludes targetcolumns: Persist122length50rows allONEUTR; Sugimoto9278complete-markerinputs/2415notadmitted(1761nocodingmarkers,654terminalincompletecodon),30length25/50rows=28distinctUTRs. Different full-mRNA/cell/reporter context, no compatible confirmation cohort; DO NOT crop/relabel contexts or count122sameUTRas122independenttests. Public HF viewer incidental few target previews disclosed; not strictlyblind. No modelcalls/fits/targetmetrics. New full-context pilot plan configs/research/rna_full_context_pilot_v1.json is separate task, backend unimplemented. Old37k/reference weights/tests unchanged; frozen independent confirmation remainsNOTACHIEVED. Network access required outside default DNS sandbox and publicfile fetch succeeded; do not keep reporting all upstream data inaccessible.
+
+<!-- RELEASE_RESOURCE_AND_BOOTSTRAP_07DEC -->
+CPU_Performance_v1.md / Release_Preview_v1.md. New minimol-benchmark:21 shipped profile modes, fresh CPU worker each, batch1/32, warmup2/repeats10, model/input hashes, nativeAPIwall/CPU timing and whole-process high-waterRSS. Repeated illustrative inputs, no independentquality/competitorspeed/tailSLA claim. RNAFP16storage didnotimprovelatency in thisrun. Local evidence artifacts/cpu_performance_v1/native. New scripts/build_release_candidate_v1.py and stdlib-only scripts/verify_release_v1.py assemble/verify/unpack separate source/data/weights/wheel; no historyrewrite/upload. Candidate directory artifacts/release_candidate_v1/preview. Dataasset only6CYP, NOTall54catalogentries orRNA/GB1train. Scientificcohort/externaluser/agentvalidation/publichosting remainpending; no labelsread/fits/modelchanges thisstage.
+
+<!-- USER_CSV_LAB_AND_JOURNAL_06DEC -->
+New minimol-lab inspect/train/predict/runs/compare/reproduce. docs/CSV_Lab_v1.md. User CSV: numeric or molecular features; regression/binary; fixed constant/linear/ExtraTrees comparison selected on validation only. Identity/scaffold/user connected groups; explicit train/validation accepted, no test rows. TRAIN-only normalization, numeric NPZ/JSON bundles, export parity, immutable run payloads and filesystem journal. Real technical integrations: CYP3A4substrate535 and AqSolDB7985 TRAIN/VALrows, no archivedtest scoring. Isolated wheel exact prediction replay bothtasks + journal + incompatibility + fresh binary reproduction PASS; matching threadpoolctl3.6.0 copied into newsite, old clean CPU environment unchanged. 117 relevant tests PASS. No new release neural model, independent quality gain, public upload or external-user acceptance. Numerical CSV modules now bound by model checksums; preserve oldruns when extending. Existing scientific queuev35 remains pending independent cohorts and external pilots.
+
+<!-- EXPLICIT_DATA_PATHS_06DEC -->
+User-facing data access is explicit paths/download URLs with terms already recorded, not a manual review workflow. DATASETS.md + configs/data/access_v1.json cover54 source/task IDs,154 file paths. minimol-data list/show/verify/fetch; --available checks actual local data, report-only entries do not count. Localverification153MATCH/1MISSING(rawGB1mixedshard);40sources have actual data;16directfiles have HTTPS+SHA256. Cached retrieval verified; newnetworkretrieval unverified due DNS. Existing source-policy limitations remain metadata, never silently cleared or delegated as user approval. No uploads/newfits/labeldecoding.
+
+<!-- FIRST_RUN_CPU_DEMO_06DEC -->
+First-run guide docs/First_Run_v1.md. New minimol-demo doctor/run CLI: metadata check and local CPU inference, no downloads/fits/test-label scoring. All9kit profiles +12CYP single/ensemble modes PASS; new wheel isolated replay matches21 prediction file hashes exactly, original checkout/data opens blocked. Dependencies reused from previous clean CPU install, not new resolver proof. Artifact receipts artifacts/onboarding_v1; external-user acceptance and independent biological confirmation remain pending. Current scientific queue remains v35.
 
 <!-- RELEASE_CANDIDATE_CYP_CLEAN_CPU_06DEC -->
 Current evidence docs/Release_Candidate_Evidence_v1.md; queue configs/research/bio_next_stage_v35.json; registry model_series_v44.json; own-weight policy v9. Six CYP endpoints, 18 fresh scientific models, 3 technical CPU replay fits. 7917 test rows consumed; 4 point gains vs ExtraTrees, ZERO adjusted positive gains, CYP2D6 inhibition adjusted loss. No test tuning. Real 35-package isolated CPU install: 15 CLI profiles exact parity; restored data manifest exact and test-label reads blocked during replay training. Separate Git-free source and attributed CC-BY data assets. Original history remains blocked by historical :memory:.ses; do not push it. Independent cohort, external-user and agent end-to-end evidence still pending. Older sections below are historical.

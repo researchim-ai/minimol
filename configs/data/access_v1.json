@@ -1,0 +1,1898 @@
+{
+  "schema": "minimol_data_access_v1",
+  "source_catalog": "configs/hub/sources_v25.json",
+  "sources": [
+    {
+      "id": "tdc.ames",
+      "title": "TDC ames",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#ames"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/ames/data.parquet",
+          "role": "data",
+          "sha256": "9d3afdf5716496b3cf4b4022caee0378b13abf30d058c756276ea66e154de2d5",
+          "bytes": 938018
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/ames/train.csv",
+          "role": "train",
+          "sha256": "b5df7f6dbfc215eb1bee076e38aad607d612d6ff438a0d5c93b02afec837fc3a",
+          "bytes": 501821
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/ames/validation.csv",
+          "role": "validation",
+          "sha256": "4eabf403965e9cbe9459dc0a054599cbe242db912828e97e891990214cf04531",
+          "bytes": 220616
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/ames/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "0d128be5bebfe14784ccf9f579a535ce831e42be6046123dce17a12f2e67b7df",
+          "bytes": 74169
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/ames/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "d87e29ad1f188d6ee4fcdd5c3c3aa4ba15e4fec657553353d0d951ad8df02d3f",
+          "bytes": 69441
+        }
+      ]
+    },
+    {
+      "id": "tdc.bbb_martins",
+      "title": "TDC bbb_martins",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#bbb_martins"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/bbb_martins/data.parquet",
+          "role": "data",
+          "sha256": "dbee941ad09c93fdccd9774dab9ecd2d1ed9bd56363c71a644c5eaf23ff69ce8",
+          "bytes": 316103
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/bbb_martins/train.csv",
+          "role": "train",
+          "sha256": "d03bacecdad4e89ef28dedeaf652a4d12bea8e154a934a7432c3948a5cbac975",
+          "bytes": 236109
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/bbb_martins/validation.csv",
+          "role": "validation",
+          "sha256": "fd378aa9d8112dc1bdcecbf5d781da54bfdbc6797da513631eb6e17e504cbdec",
+          "bytes": 70061
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/bbb_martins/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "46c79f2b0f8051142d25e8e9de7befddab867374861acbd17c26ea995d078840",
+          "bytes": 23471
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/bbb_martins/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "82d4fa96f671a8382e9d8e6de3dde8385b9f337854c83e6fde2e69a7be93754f",
+          "bytes": 22353
+        }
+      ]
+    },
+    {
+      "id": "tdc.bioavailability_ma",
+      "title": "TDC bioavailability_ma",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#bioavailability_ma"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/bioavailability_ma/data.parquet",
+          "role": "data",
+          "sha256": "b584a93daacd90bb7679749f74a096b10282c89ee25840a1e430c99597df750f",
+          "bytes": 119420
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/bioavailability_ma/train.csv",
+          "role": "train",
+          "sha256": "f4e8c6aa95a88388ebbefa72d1ab32347c1c0efba07a2c0bc244c605455d5ff3",
+          "bytes": 70257
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/bioavailability_ma/validation.csv",
+          "role": "validation",
+          "sha256": "363db3b5fc99aabbc54c923d39164f11b8a8656ef599c7ab9b61586b83f932b5",
+          "bytes": 23049
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/bioavailability_ma/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "779eb01bd536d8ae20aa3cc1c759c5b882233b4e7228865c351005ca0e4b71e2",
+          "bytes": 8799
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/bioavailability_ma/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "329a4a20a82975658d15bc488ad4f68d58bc68c511273360d9fdcaef61a9f281",
+          "bytes": 8515
+        }
+      ]
+    },
+    {
+      "id": "tdc.caco2_wang",
+      "title": "TDC caco2_wang",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#caco2_wang"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/caco2_wang/data.parquet",
+          "role": "data",
+          "sha256": "232ceca9817e537e50626cbb95c37186274fdad59215123f17ad8b1d7eb33f1c",
+          "bytes": 162083
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/caco2_wang/train.csv",
+          "role": "train",
+          "sha256": "09a11b747a1f8de2b1d94d1eeaa9ed712c855c491d99a1725cde607aa540b4a6",
+          "bytes": 130670
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/caco2_wang/validation.csv",
+          "role": "validation",
+          "sha256": "35d51c3223d32949a80b1f2a85c75d4f43749e5bc4c46371eb02ccc0e7c99dd0",
+          "bytes": 33886
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/caco2_wang/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "ca8157370c63024c45ee278ae338beaa8a84f170c2934f114566535aca7c33f1",
+          "bytes": 15971
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/caco2_wang/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "5380c15b0dd9c11e22d3e3843083362d535dae36062dfee08056d3af4cb444df",
+          "bytes": 17322
+        }
+      ]
+    },
+    {
+      "id": "tdc.clearance_hepatocyte_az",
+      "title": "TDC clearance_hepatocyte_az",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#clearance_hepatocyte_az"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/clearance_hepatocyte_az/data.parquet",
+          "role": "data",
+          "sha256": "49533b00a2acc175011a00b5146328b27fcaed374b148f1efd74db1150fe49bf",
+          "bytes": 184543
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/clearance_hepatocyte_az/train.csv",
+          "role": "train",
+          "sha256": "46d959366675ffca84cea3eea47defb27e567dfea501553d5f10a80442c63782",
+          "bytes": 111566
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/clearance_hepatocyte_az/validation.csv",
+          "role": "validation",
+          "sha256": "ed6d3b97ebfcf6d3f3d57b531757b47bc0eaef9350e5d23f5130c8eef509b7d7",
+          "bytes": 31143
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/clearance_hepatocyte_az/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "b87d4464bb060494bd882888ec59f8c8705288d6afc8e9ad85340ae81fec619a",
+          "bytes": 16895
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/clearance_hepatocyte_az/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "23e061c3fdc2627707c099be6a3082a55fd928a1f19e555f6f4f4b734ed8d314",
+          "bytes": 17054
+        }
+      ]
+    },
+    {
+      "id": "tdc.clearance_microsome_az",
+      "title": "TDC clearance_microsome_az",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#clearance_microsome_az"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/clearance_microsome_az/data.parquet",
+          "role": "data",
+          "sha256": "1c86320abcae3d6a926618a448fff67360410025ee7d6934a09acc860c9b45bf",
+          "bytes": 189422
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/clearance_microsome_az/train.csv",
+          "role": "train",
+          "sha256": "3fdfaed29551e7218916fd07dced3a9250816776f00b39a7fb9eabe1a4de5158",
+          "bytes": 151276
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/clearance_microsome_az/validation.csv",
+          "role": "validation",
+          "sha256": "db56f92a3791a1b61a71cb10ec4907fb95468db6426863bc41deae324f90b66a",
+          "bytes": 34217
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/clearance_microsome_az/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "08b778586ed90f7dfc1639cbd883f649dc3927a0aa0ee6ad7607f1c9e7509e1c",
+          "bytes": 15469
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/clearance_microsome_az/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "832c4479f007ea7b11a41301d20e55e226aa5f52ebbaa1ca7783854f64e4fdf5",
+          "bytes": 15515
+        }
+      ]
+    },
+    {
+      "id": "tdc.cyp2c9_substrate_carbonmangels",
+      "title": "TDC cyp2c9_substrate_carbonmangels",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "CC-BY-4.0 publisher dataset declaration",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "configs/rights/tdc_admet_v1.json#cyp2c9_substrate_carbonmangels"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/cyp2c9_substrate_carbonmangels/data.parquet",
+          "role": "data",
+          "sha256": "3b951113bf68b3703589b74ba0bd509910122e8e90127892a071128ecaa79028",
+          "bytes": 123065
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2c9_substrate_carbonmangels/train.csv",
+          "role": "train",
+          "sha256": "2d060fc9c6e40e42549d3bc567886d3dc3481930556700595919d45c6ae48919",
+          "bytes": 75587
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2c9_substrate_carbonmangels/validation.csv",
+          "role": "validation",
+          "sha256": "604f42d80e5fc3daf6896d5dc655e91dbd852bd07218a8c96550ac539b774a3e",
+          "bytes": 21504
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2c9_substrate_carbonmangels/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "7e3f6516d7945dfa80a38a3f13c1cdcbf392e2fd1bb41c3b7dbf96164d4e0310",
+          "bytes": 9656
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2c9_substrate_carbonmangels/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "2b4c4fc9babd751ff0cfdc7f04e671aa8d1d2ced0051825380711c1cbe2a8d2a",
+          "bytes": 9351
+        }
+      ]
+    },
+    {
+      "id": "tdc.cyp2c9_veith",
+      "title": "TDC cyp2c9_veith",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "CC-BY-4.0 publisher dataset declaration",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "configs/rights/tdc_admet_v1.json#cyp2c9_veith"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/cyp2c9_veith/data.parquet",
+          "role": "data",
+          "sha256": "78f411f69d45829caa456134d4a4ffe8a66bbc32353ef342cc9929bf94175017",
+          "bytes": 1902921
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2c9_veith/train.csv",
+          "role": "train",
+          "sha256": "cb934622cc4a6251b867c7427fd98512de5951b880e364bb94f2d5f1fd8dc56d",
+          "bytes": 1431939
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2c9_veith/validation.csv",
+          "role": "validation",
+          "sha256": "d5aca15dee5487f0641b3bbde89cd79150b75bc3e83a9c4d3ff324bd975da7b6",
+          "bytes": 384195
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2c9_veith/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "53aa840f94941c8dd4051852d863c9311f84417857d758465e28aae497f337c9",
+          "bytes": 147952
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2c9_veith/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "e62409b62d6adc69c25eb47d83bfb88379878d70656e0191a8f555ef733e2519",
+          "bytes": 139376
+        }
+      ]
+    },
+    {
+      "id": "tdc.cyp2d6_substrate_carbonmangels",
+      "title": "TDC cyp2d6_substrate_carbonmangels",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "CC-BY-4.0 publisher dataset declaration",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "configs/rights/tdc_admet_v1.json#cyp2d6_substrate_carbonmangels"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/cyp2d6_substrate_carbonmangels/data.parquet",
+          "role": "data",
+          "sha256": "f63ae913e06afc4ad65eb6f9a86e46de8d701fb225c2c4d8379d072f621eb21f",
+          "bytes": 122859
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2d6_substrate_carbonmangels/train.csv",
+          "role": "train",
+          "sha256": "eaaf27ca39728fd48068a0ae523da2671a4c2380054982f255e2286887534073",
+          "bytes": 75923
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2d6_substrate_carbonmangels/validation.csv",
+          "role": "validation",
+          "sha256": "7a3264f4561b52cf40a9bad11bd13b3f2a511785f404f733b3d8dfc8fa8df59e",
+          "bytes": 21124
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2d6_substrate_carbonmangels/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "7756958240218cf6d4838857e53d78bd50f0c272d6f33f988e14a1657a2b4d74",
+          "bytes": 9732
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2d6_substrate_carbonmangels/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "18b78567d7c0a0add39dae9e329c71c338db7666be42d3e81729ed3edb74d0da",
+          "bytes": 9427
+        }
+      ]
+    },
+    {
+      "id": "tdc.cyp2d6_veith",
+      "title": "TDC cyp2d6_veith",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "CC-BY-4.0 publisher dataset declaration",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "configs/rights/tdc_admet_v1.json#cyp2d6_veith"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/cyp2d6_veith/data.parquet",
+          "role": "data",
+          "sha256": "40d27acc6b06fab6fdb8ac67f7df09eee3ee19699ece4e24d86e807d682bc7a6",
+          "bytes": 2064082
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2d6_veith/train.csv",
+          "role": "train",
+          "sha256": "62aa269ce82600f5931b117b39ac466fe7c307d3b59e61091afb3aa03656c536",
+          "bytes": 1624439
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2d6_veith/validation.csv",
+          "role": "validation",
+          "sha256": "260819d315737fce2e1709e880ec09d063c95487f8c9430153dab65c35f20702",
+          "bytes": 382817
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2d6_veith/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "8b8264b3028138c6ce690ec098fd278530374c0388599fe35fa090b0ad4d02e1",
+          "bytes": 152548
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp2d6_veith/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "8e8f9ec13df932e38b6467051a1ac496d498bd87ef9d893fde3490757e676c16",
+          "bytes": 143144
+        }
+      ]
+    },
+    {
+      "id": "tdc.cyp3a4_substrate_carbonmangels",
+      "title": "TDC cyp3a4_substrate_carbonmangels",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "CC-BY-4.0 publisher dataset declaration",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "configs/rights/tdc_admet_v1.json#cyp3a4_substrate_carbonmangels"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/cyp3a4_substrate_carbonmangels/data.parquet",
+          "role": "data",
+          "sha256": "2fd6be01e4c6aa2b9c33a644dd849f9d966db540e6e7d02f18d07f48a6fefec6",
+          "bytes": 123429
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp3a4_substrate_carbonmangels/train.csv",
+          "role": "train",
+          "sha256": "31dc35f414902c161f702d947d35c2fd22b43fe8623de5d9f8af72c4e57f54db",
+          "bytes": 74380
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp3a4_substrate_carbonmangels/validation.csv",
+          "role": "validation",
+          "sha256": "06aa41010322fd09626b71a813c1f00f2527c10de06cfb64e8672149caae149c",
+          "bytes": 24274
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp3a4_substrate_carbonmangels/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "97460120fea339c2ead1098045873b149738321dbea8c4c17d74349b2af670ad",
+          "bytes": 9594
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp3a4_substrate_carbonmangels/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "6a1a41df7eacb6f7a98a9cf81d9117ec0d74b1f4ca5d3930579dcc8b861772f7",
+          "bytes": 9289
+        }
+      ]
+    },
+    {
+      "id": "tdc.cyp3a4_veith",
+      "title": "TDC cyp3a4_veith",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "CC-BY-4.0 publisher dataset declaration",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "configs/rights/tdc_admet_v1.json#cyp3a4_veith"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/cyp3a4_veith/data.parquet",
+          "role": "data",
+          "sha256": "343d213ce2efce3c0768df5e7672ce56faa80996d94da163b8e1c2389c365d00",
+          "bytes": 1944012
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp3a4_veith/train.csv",
+          "role": "train",
+          "sha256": "fd1665fd93ff6a4b9a0603d05d02a42e40ec02e621350801019eec4c3f6dec81",
+          "bytes": 1409421
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp3a4_veith/validation.csv",
+          "role": "validation",
+          "sha256": "14da38fe842cee3b280c50d905a8da7aa5f3b1dea37bdda33c4d440864d7652d",
+          "bytes": 393597
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp3a4_veith/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "fb203afe158099a8562eabbdb075b804acc8eaff47bb3b4311a1560fe004abf0",
+          "bytes": 156898
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/cyp3a4_veith/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "5b7d31656dd28ad48e2a1c9ee9b59cce39b6dfa268f5f285f939629a339ec9bc",
+          "bytes": 148130
+        }
+      ]
+    },
+    {
+      "id": "tdc.dili",
+      "title": "TDC dili",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#dili"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/dili/data.parquet",
+          "role": "data",
+          "sha256": "44d9c4553dff29a1a596cac149ba1e0352723fe56a02856330fce977bfd0f4ef",
+          "bytes": 88207
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/dili/train.csv",
+          "role": "train",
+          "sha256": "b385d99cb5de71e41792b55f1cf8cce3675cae6bf0e9063d54fa50a13c460b07",
+          "bytes": 41555
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/dili/validation.csv",
+          "role": "validation",
+          "sha256": "6a341e2b3d144290879f6f9a65f36c586a0e22999d900b9902fd1d467d124180",
+          "bytes": 18329
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/dili/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "12c850422af57cd33fa08f60fbcc1d1fc14f9b4053a60870c2f2b708bdd2e3f3",
+          "bytes": 5726
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/dili/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "eb4cacff67a3f25d1d5e6a4c15ada68239af630ec19979097c4c832b185478e8",
+          "bytes": 5726
+        }
+      ]
+    },
+    {
+      "id": "tdc.half_life_obach",
+      "title": "TDC half_life_obach",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#half_life_obach"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/half_life_obach/data.parquet",
+          "role": "data",
+          "sha256": "13ae01e6f278012e433ce7f683cd1901d287ae26b7cd6ed09bca6c394f5d5c06",
+          "bytes": 130845
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/half_life_obach/train.csv",
+          "role": "train",
+          "sha256": "8d0ecee6ee5480e60a4e9bef395ab72644f62453152c7189de8e0e20f3908bd8",
+          "bytes": 87400
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/half_life_obach/validation.csv",
+          "role": "validation",
+          "sha256": "ae7e8fb532f2496b7d85cf65f4198f4293f6dbf5003da293f5966f3de7e92c46",
+          "bytes": 24309
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/half_life_obach/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "b938605690dfecbd97ebbc46a765f8c0b0dde7a16b0929b0aff624bcfdce8c36",
+          "bytes": 10519
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/half_life_obach/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "ec68952751525bee83c40ad23be420da183b787b04319cbbf9877d3a2eb02316",
+          "bytes": 10529
+        }
+      ]
+    },
+    {
+      "id": "tdc.herg",
+      "title": "TDC herg",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#herg"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/herg/data.parquet",
+          "role": "data",
+          "sha256": "465fd1b7e4e97cfb27020d8da0cfe056141f05669093d62026f5eba9a0a4e5c1",
+          "bytes": 117312
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/herg/train.csv",
+          "role": "train",
+          "sha256": "b80c902fbc3dc8588c1bd2f71484684a9d63feb726720ba07e1995c3bcfe487e",
+          "bytes": 83426
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/herg/validation.csv",
+          "role": "validation",
+          "sha256": "149dc9a90b774918b387e4d40423d14b26ce9d4ab064470cd859dd67ca3d0571",
+          "bytes": 26052
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/herg/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "862507614c095a62a6c10e86a07ae9eb6aa8fd72bd83b7ba62603ec373c3137a",
+          "bytes": 9179
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/herg/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "14277bd932dce885e2f7a8d706effb455816f983e05b230f4f1c9590eb6c4248",
+          "bytes": 9147
+        }
+      ]
+    },
+    {
+      "id": "tdc.hia_hou",
+      "title": "TDC hia_hou",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#hia_hou"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/hia_hou/data.parquet",
+          "role": "data",
+          "sha256": "a977fafd0e17b2364ae485ea909d2d8cca06aa6a7e36e43d2fbc097167751840",
+          "bytes": 107735
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/hia_hou/train.csv",
+          "role": "train",
+          "sha256": "67790490c6a05fa45d71d2118e68198b9063f4898804a61689f8cd3ac1e8b955",
+          "bytes": 56419
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/hia_hou/validation.csv",
+          "role": "validation",
+          "sha256": "a5170e7b2a75bb76a22d470c4c3eeca3f3ccd69878216bdb25388c39caf817ec",
+          "bytes": 25242
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/hia_hou/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "1b4eda7dcd6ed1c0365cff8f857b478364dae95e21462a81def583105efc51f0",
+          "bytes": 8400
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/hia_hou/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "da702497c3c0a50dbdff77471517562a8813859f53f069ac5bb43126aa534351",
+          "bytes": 8149
+        }
+      ]
+    },
+    {
+      "id": "tdc.ld50_zhu",
+      "title": "TDC ld50_zhu",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#ld50_zhu"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/ld50_zhu/data.parquet",
+          "role": "data",
+          "sha256": "4e1e8a791c00a15ef11692b24d3e28c10bea84f6628b5867b12be323f503d411",
+          "bytes": 962127
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/ld50_zhu/train.csv",
+          "role": "train",
+          "sha256": "aa3091531bcbca6da8e2a2d69e8d1f3a7ca93ef26cc85f7773ec0df344c0b03e",
+          "bytes": 598139
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/ld50_zhu/validation.csv",
+          "role": "validation",
+          "sha256": "984b2eabb101cfd8337dd9705b18d9aa02e1e8b6c5dc3ffc60ec4036781aed17",
+          "bytes": 354979
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/ld50_zhu/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "e575926844f6c86da24bde3927438d233e86231970db4782427980c9a1472cc9",
+          "bytes": 151832
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/ld50_zhu/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "8a3fcc8311d78acd05594ffff6abcb610610f6ed15a60f8eb01dc3677f9b4fbe",
+          "bytes": 154225
+        }
+      ]
+    },
+    {
+      "id": "tdc.lipophilicity_astrazeneca",
+      "title": "TDC lipophilicity_astrazeneca",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#lipophilicity_astrazeneca"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/lipophilicity_astrazeneca/data.parquet",
+          "role": "data",
+          "sha256": "ce347b305436739585fb8cb941d215412154283603d265f0532eaa62c7ea1c2d",
+          "bytes": 665282
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/lipophilicity_astrazeneca/train.csv",
+          "role": "train",
+          "sha256": "3e389b488e4b26762835d6de72cbe7ecb72cc183578da281a1bcc662b3160416",
+          "bytes": 544928
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/lipophilicity_astrazeneca/validation.csv",
+          "role": "validation",
+          "sha256": "8c0454930747c828ba6a681dad7aa0a0ed78705a2441a6ee1f3e81dafadad492",
+          "bytes": 128170
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/lipophilicity_astrazeneca/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "d0ef235605e16727b2fa913201631fe5edb229d89b5f6c543c2a15f5ca4d7380",
+          "bytes": 57598
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/lipophilicity_astrazeneca/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "69f3870c9b6f2cec79a992a31d59d2e940962f7e2c4b27dabaed1fe1e767e2d8",
+          "bytes": 57467
+        }
+      ]
+    },
+    {
+      "id": "tdc.pgp_broccatelli",
+      "title": "TDC pgp_broccatelli",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#pgp_broccatelli"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/pgp_broccatelli/data.parquet",
+          "role": "data",
+          "sha256": "aabaaf9ac85fe545028d76d71907264e29533fb0f4fbbcad01c1d1803a35b03b",
+          "bytes": 200617
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/pgp_broccatelli/train.csv",
+          "role": "train",
+          "sha256": "59ee7af43c89e21e6db54f3b9ab8d34a041874d63410d1288928b6e7f112ed5c",
+          "bytes": 177045
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/pgp_broccatelli/validation.csv",
+          "role": "validation",
+          "sha256": "0e030ccf3261a7af6702a926bf07c0b4934071701f3b7242206315f5b48af40e",
+          "bytes": 49932
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/pgp_broccatelli/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "48a94c4d160fe60760d1f9f1185783ebc7f149b39c698bd843806f9c2f221f54",
+          "bytes": 23572
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/pgp_broccatelli/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "959e448d2b8927d65ede864838c2eee5b2075d4c01ca544aeec4c90d663b4ccb",
+          "bytes": 22937
+        }
+      ]
+    },
+    {
+      "id": "tdc.ppbr_az",
+      "title": "TDC ppbr_az",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#ppbr_az"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/ppbr_az/data.parquet",
+          "role": "data",
+          "sha256": "9e5dcba9348908b422bf03b52d13afee557339a048db48a54fdff18d50c546ae",
+          "bytes": 302824
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/ppbr_az/train.csv",
+          "role": "train",
+          "sha256": "a15db361697920d3f2f7884f6ddf68a07ef0f172a54ddf1989d3276655ea0529",
+          "bytes": 157510
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/ppbr_az/validation.csv",
+          "role": "validation",
+          "sha256": "851f365117707456246553983d322df8b9bdeb6636cd157434db47b0ed3e9a34",
+          "bytes": 34548
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/ppbr_az/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "c7d7d9f5b03053f6b77514cfc19d0924aac2c2eb376bb2a8b10788078e1bb7d8",
+          "bytes": 40471
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/ppbr_az/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "c3a0acbca0053a0d7aa8b6ed01e9873abeddde88fa1340c1edfb63d9cf728f42",
+          "bytes": 41047
+        }
+      ]
+    },
+    {
+      "id": "tdc.solubility_aqsoldb",
+      "title": "TDC solubility_aqsoldb",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "CC-BY-4.0 publisher dataset declaration",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "configs/rights/tdc_admet_v1.json#solubility_aqsoldb"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/solubility_aqsoldb/data.parquet",
+          "role": "data",
+          "sha256": "73c59bc61a33c87243e8bba1cb905797ad496b94b4a2fcf7be075052ec22ee1b",
+          "bytes": 1322193
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/solubility_aqsoldb/train.csv",
+          "role": "train",
+          "sha256": "7eb74dfc0ff085952bd85aff3671c55d30d1ec4e27dde67975f695a7d1aaef81",
+          "bytes": 829798
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/solubility_aqsoldb/validation.csv",
+          "role": "validation",
+          "sha256": "1195f2bfcfd523643e701eab72db8be6fe4f37fcc91bcfd1fee20bbe8ac2a9be",
+          "bytes": 447613
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/solubility_aqsoldb/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "baed0280277c72a8845d6bac06fc06b83e2d63d19d3e182ad45f299db71a58a7",
+          "bytes": 180091
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/solubility_aqsoldb/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "18cd02deec4e06c611a6e7e38fb44a1731bc0c0a96bc5d4ded098ff29da645fe",
+          "bytes": 187313
+        }
+      ]
+    },
+    {
+      "id": "tdc.vdss_lombardo",
+      "title": "TDC vdss_lombardo",
+      "domain": "molecule",
+      "version": "dataverse-4426004",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "citation": "Therapeutics Data Commons ADMET benchmark group; retain per-study attribution",
+      "terms": {
+        "license": "Ambiguous dataset notice;clarification required",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "configs/rights/tdc_admet_v1.json#vdss_lombardo"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/tdc_admet/vdss_lombardo/data.parquet",
+          "role": "data",
+          "sha256": "3f3ef1aeb4b8b38a86515fe59b884a959f31a3f13a0dcc4e22c323dc372b436a",
+          "bytes": 209973
+        },
+        {
+          "key": "file2",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/vdss_lombardo/train.csv",
+          "role": "train",
+          "sha256": "cba143bbe3660ac5711649e3ef4910085449d93c856526c76f3ef07c3f844ec6",
+          "bytes": 149426
+        },
+        {
+          "key": "file3",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/vdss_lombardo/validation.csv",
+          "role": "validation",
+          "sha256": "a4f4d8792770f2398b01968be4a92ce36386e562a4894360b38733bd4d95a6d9",
+          "bytes": 44451
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/vdss_lombardo/test_inputs.csv",
+          "role": "test_inputs",
+          "sha256": "0e14ff2fdfb8b06eb238f00165af77585f2b7e00c741ff476dcf57373e8a491c",
+          "bytes": 16154
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/admet_canonical_v1/prepare_agent_run/data/vdss_lombardo/test_reference.csv",
+          "role": "test_reference",
+          "sha256": "de60a8bf6752ec6795f836708da1eeb6e9b5b97cdde0776d8c7f279cb5020740",
+          "bytes": 16167
+        }
+      ]
+    },
+    {
+      "id": "kircher.satmut2019",
+      "title": "Kircher2019 measured variant effects",
+      "domain": "sequence",
+      "version": "5c82406a372370e709813b6ccc66d5ac6a232d5e",
+      "source_url": "https://kircherlab.bihealth.org/satMutMPRA/",
+      "citation": "Kircher et al. Nature Communications2019 doi:10.1038/s41467-019-11526-w",
+      "terms": {
+        "license": "Published-data terms with attribution; article CC-BY-4.0",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/data_registry.csv#kircher2019_satmut"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/processed/satmut_decision_v1/variants.parquet",
+          "role": "data",
+          "sha256": "0e7687c0ee8a7237f627878cd458d11c5d35b39954aa539aac314579d3490dd9",
+          "bytes": 2282800
+        }
+      ]
+    },
+    {
+      "id": "chembl.egfr_ic50",
+      "title": "ChEMBL37 EGFR single binding assay IC50",
+      "domain": "molecule_target",
+      "version": "ChEMBL_37",
+      "source_url": "https://www.ebi.ac.uk/chembl/",
+      "citation": "ChEMBL37 doi:10.6019/CHEMBL.database.37; original document identifiers retained in snapshot",
+      "terms": {
+        "license": "CC-BY-SA-3.0",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "https://www.ebi.ac.uk/chembl/"
+      },
+      "assets": []
+    },
+    {
+      "id": "chembl.bioactivity",
+      "title": "ChEMBL full bioactivity catalog",
+      "domain": "molecule_target",
+      "version": "unpinned",
+      "source_url": "https://www.ebi.ac.uk/chembl/",
+      "citation": "See upstream source/study metadata; review required for a selected task",
+      "terms": {
+        "license": "unverified for this hub recipe",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": ""
+      },
+      "assets": []
+    },
+    {
+      "id": "bindingdb.affinity",
+      "title": "BindingDB experimental binding",
+      "domain": "molecule_target",
+      "version": "unpinned",
+      "source_url": "https://www.bindingdb.org/",
+      "citation": "See upstream source/study metadata; review required for a selected task",
+      "terms": {
+        "license": "unverified for this hub recipe",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": ""
+      },
+      "assets": []
+    },
+    {
+      "id": "pubchem.bioassay",
+      "title": "PubChem BioAssay",
+      "domain": "molecule_target",
+      "version": "unpinned",
+      "source_url": "https://pubchem.ncbi.nlm.nih.gov/",
+      "citation": "See upstream source/study metadata; review required for a selected task",
+      "terms": {
+        "license": "unverified for this hub recipe",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": ""
+      },
+      "assets": []
+    },
+    {
+      "id": "ncbi.refseq",
+      "title": "NCBI RefSeq assemblies and annotations",
+      "domain": "sequence",
+      "version": "unpinned",
+      "source_url": "https://www.ncbi.nlm.nih.gov/refseq/",
+      "citation": "See upstream source/study metadata; review required for a selected task",
+      "terms": {
+        "license": "unverified for this hub recipe",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": ""
+      },
+      "assets": []
+    },
+    {
+      "id": "sample.utr2019",
+      "title": "Sample2019 5UTR translation",
+      "domain": "sequence",
+      "version": "unpinned",
+      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE114002",
+      "citation": "See upstream source/study metadata; review required for a selected task",
+      "terms": {
+        "license": "unverified for this hub recipe",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": ""
+      },
+      "assets": []
+    },
+    {
+      "id": "proteingym.dms",
+      "title": "ProteinGym variant fitness assays",
+      "domain": "protein",
+      "version": "unpinned",
+      "source_url": "https://github.com/OATML-Markslab/ProteinGym",
+      "citation": "See upstream source/study metadata; review required for a selected task",
+      "terms": {
+        "license": "unverified for this hub recipe",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": ""
+      },
+      "assets": []
+    },
+    {
+      "id": "retroenv.curated",
+      "title": "LiteFold RetroEnv Curated",
+      "domain": "reaction",
+      "version": "unpinned",
+      "source_url": "https://huggingface.co/datasets/LiteFold/RetroEnv-Curated",
+      "citation": "See upstream source/study metadata; review required for a selected task",
+      "terms": {
+        "license": "unverified for this hub recipe",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": ""
+      },
+      "assets": []
+    },
+    {
+      "id": "agarwal.lentimpra",
+      "title": "Agarwal2025 lentiMPRA",
+      "domain": "sequence",
+      "version": "unpinned",
+      "source_url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "citation": "See upstream source/study metadata; review required for a selected task",
+      "terms": {
+        "license": "unverified for this hub recipe",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": ""
+      },
+      "assets": []
+    },
+    {
+      "id": "chembl.egfr_ic50_5736995",
+      "title": "ChEMBL37 EGFR IC50 assay CHEMBL5736995",
+      "domain": "molecule_target",
+      "version": "ChEMBL_37",
+      "source_url": "https://www.ebi.ac.uk/chembl/",
+      "citation": "ChEMBL37 doi:10.6019/CHEMBL.database.37; original document identifiers retained in snapshot",
+      "terms": {
+        "license": "CC-BY-SA-3.0",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "https://www.ebi.ac.uk/chembl/"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/hub_v2/chembl_egfr_5736995/snapshot.json",
+          "role": "data",
+          "sha256": "0f78d95e519d7efb7af92992aa4bfd6af82968a32c83aaa00ebca73ffedd0009",
+          "bytes": 3725970
+        }
+      ]
+    },
+    {
+      "id": "geo.sample2019_egfp_unmod_rep2",
+      "title": "Sample2019 directional RNA 5UTR, eGFP unmodified U replicate2",
+      "domain": "sequence",
+      "version": "GSM3130436-2018-05-03-sha256-0a067d1a053b",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3130nnn/GSM3130436/suppl/GSM3130436_egfp_unmod_2.csv.gz",
+      "citation": "Sample et al. Nat Biotechnol 2019; doi:10.1038/s41587-019-0164-5; GEO GSE114002 / GSM3130436",
+      "terms": {
+        "license": "GEO public data terms; third-party rights caveat; local research only",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/Sample2019_GEO_Attribution.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/hub_rna_v1/GSM3130436_egfp_unmod_2.csv.gz",
+          "role": "data",
+          "sha256": "0a067d1a053bd39ccdd12515205138fcd2365e703a01292e8dc40cc78188d85f",
+          "bytes": 32042743,
+          "download_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3130nnn/GSM3130436/suppl/GSM3130436_egfp_unmod_2.csv.gz"
+        }
+      ]
+    },
+    {
+      "id": "nih.tox21_panel",
+      "title": "Tox21 challenge: multi-assay compound panel",
+      "domain": "molecule",
+      "version": "metadata-review-2026-11-30-payload-unpinned",
+      "source_url": "https://tripod.nih.gov/tox21/challenge/data.jsp",
+      "citation": "NIH/NCATS Tox21 Data Challenge2014: original12pathway assays; source and split review required",
+      "terms": {
+        "license": "unverified",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "https://tripod.nih.gov/tox21/challenge/data.jsp"
+      },
+      "assets": []
+    },
+    {
+      "id": "epa.toxcast_panel",
+      "title": "EPA ToxCast: assay-resolved bioactivity panel",
+      "domain": "molecule",
+      "version": "metadata-review-2026-11-30-payload-unpinned",
+      "source_url": "https://www.epa.gov/comptox-tools/exploring-toxcast-data",
+      "citation": "US EPA ToxCast / invitrodb; release-specific summary and assay metadata review required",
+      "terms": {
+        "license": "unverified",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "https://www.epa.gov/comptox-tools/exploring-toxcast-data"
+      },
+      "assets": []
+    },
+    {
+      "id": "nih.tox21_training2014",
+      "title": "NIH Tox21 challenge original TRAINING-only panel",
+      "domain": "molecule",
+      "version": "challenge2014-training-sha256-024a3ae2690bcd4a",
+      "source_url": "https://tripod.nih.gov/tox21/challenge/download?id=tox21_10k_data_allsdf&sec=",
+      "citation": "NIH/NCATS, EPA, NTP/NIEHS Tox21 challenge2014, original training archive; preserve source assay IDs",
+      "terms": {
+        "license": "NIH public training-data terms with third-party caveats; LOCAL_USE research review",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/Tox21_Training_Panel_Attribution.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/tox21_panel_v1/official_training.zip",
+          "role": "data",
+          "sha256": "024a3ae2690bcd4a593e6e0b10b455470b9bcb1d8f299dd36f220a250181517b",
+          "bytes": 2627177
+        }
+      ]
+    },
+    {
+      "id": "geo.sample2019_egfp_unmod_rep1",
+      "title": "Sample2019 directional RNA eGFP unmodified U replicate1: transfer evaluation",
+      "domain": "sequence",
+      "version": "GSM3130435-2018-05-04-sha256-23bbd468ff6c",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3130nnn/GSM3130435/suppl/GSM3130435_egfp_unmod_1.csv.gz",
+      "citation": "Sample PJ et al. Nat Biotechnol2019;doi:10.1038/s41587-019-0164-5;GSE114002/GSM3130435",
+      "terms": {
+        "license": "GEO public data terms;submitter rights caveat;local research only",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/Sample2019_Replicate1_Attribution.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/rna_transfer_v1/GSM3130435_egfp_unmod_1.csv.gz",
+          "role": "data",
+          "sha256": "23bbd468ff6c6905f11e7dfdd7509601730e0f99c8ad2a78f37f3dfe99c31719",
+          "bytes": 63726742,
+          "download_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3130nnn/GSM3130435/suppl/GSM3130435_egfp_unmod_1.csv.gz"
+        }
+      ]
+    },
+    {
+      "id": "geo.sample2019_designed_library",
+      "title": "Sample2019 designed/human/SNV eGFP library: reviewed zero-shot evaluation only",
+      "domain": "sequence",
+      "version": "GSM3130443-payload-sha256-b72ac298cb0f",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3130nnn/GSM3130443/suppl/GSM3130443_designed_library.csv.gz",
+      "citation": "Sample PJ et al. Nat Biotechnol2019;doi:10.1038/s41587-019-0164-5;GSE114002/GSM3130443",
+      "terms": {
+        "license": "GEO public data terms; submitter caveat; bounded local zero-shot evaluation only",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/Sample2019_Designed_Evaluation_Review.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/rna_designed_v1/GSM3130443_designed_library.csv.gz",
+          "role": "data",
+          "sha256": "b72ac298cb0f4d21f911d330c0def06f8d94f15d9f8cc22f3a50ae87a7ef7ee5",
+          "bytes": 17332142,
+          "download_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3130nnn/GSM3130443/suppl/GSM3130443_designed_library.csv.gz"
+        }
+      ]
+    },
+    {
+      "id": "geo.sample2019_variable_length",
+      "title": "Sample2019 variable-length 25-100nt RNA: reviewed grouped data task",
+      "domain": "sequence",
+      "version": "GSM4084997-sha256-067dafb97027",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4084nnn/GSM4084997/suppl/GSM4084997_varying_length_25to100.csv.gz",
+      "citation": "Sample PJ et al. Nat Biotechnol2019;doi:10.1038/s41587-019-0164-5;GSE114002/GSM4084997",
+      "terms": {
+        "license": "GEO public data terms;submitter rights caveat;bounded task-specific local research/training",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/Sample2019_Pretrained_RNA_Review.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/rna_variable_v1/GSM4084997_varying_length_25to100.csv.gz",
+          "role": "data",
+          "sha256": "067dafb970278953cad66c5e5caa0cd97e235cef04f5aff36b2d32bfffa1e36c",
+          "bytes": 15437518,
+          "download_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4084nnn/GSM4084997/suppl/GSM4084997_varying_length_25to100.csv.gz"
+        }
+      ]
+    },
+    {
+      "id": "proteingym.gb1_wu2016",
+      "title": "Measured GB1 four-site fitness (ProteinGym/Wu2016)",
+      "domain": "protein",
+      "version": "HF-1ea2aa10a328cc085b64328e790c54755fe32b10-SPG1_STRSG_Wu_2016",
+      "source_url": "https://huggingface.co/datasets/OATML-Markslab/ProteinGym_v1",
+      "citation": "Wu et al.eLife2016;5:e16965,doi:10.7554/eLife.16965;ProteinGym Notin et al.NeurIPS2023",
+      "terms": {
+        "license": "ProteinGym MIT distribution and original CC-BY article; narrow LOCAL_USE, no public release approval",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/ProteinGym_GB1_Review.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/gb1_proteingym_v1/assay.parquet",
+          "role": "data",
+          "sha256": "960a8b546c2c048e89b63bd257c15a39948b16ed1bcdb0e80e0625e40387cef0",
+          "bytes": 5390725
+        },
+        {
+          "key": "file2",
+          "path": "data/raw/gb1_proteingym_v1/source_shard.parquet",
+          "role": "raw_mixed_assay_shard",
+          "sha256": "aba5c14a7a9b2abdf90ced45ea5aa9140e5726237ef47825294d08e7b7bc2cef",
+          "download_url": "https://huggingface.co/datasets/OATML-Markslab/ProteinGym_v1/resolve/1ea2aa10a328cc085b64328e790c54755fe32b10/DMS_substitutions/train-00004-of-00005.parquet"
+        }
+      ]
+    },
+    {
+      "id": "refseq.cds_bsub168",
+      "title": "Bacillus subtilis168 reference CDS annotations",
+      "domain": "sequence",
+      "version": "GCF_000009045.1-GFF-a3e6d29c34ac0d4b7581e17902f9efc1d7737726ec3d5c1896d8ed40eaa0a881",
+      "source_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000009045.1/",
+      "citation": "NCBI RefSeq GCF_000009045.1;retain assembly submitter and annotation attribution",
+      "terms": {
+        "license": "NCBI source/submitter terms,narrow LOCAL_USE;not blanket CC0 or public release approval",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/RefSeq_CDS_Pilot_Review.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/refseq_cds_pilot_v1/GCF_000009045.1_ASM904v1_genomic.fna.gz",
+          "role": "data",
+          "sha256": "1a9e4f66533db783e9ecb6727355993a16a00ef36fa512dcac2de39eff1ae8c5",
+          "bytes": 1248396
+        },
+        {
+          "key": "file2",
+          "path": "data/raw/refseq_cds_pilot_v1/GCF_000009045.1_ASM904v1_genomic.gff.gz",
+          "role": "annotation",
+          "sha256": "a3e6d29c34ac0d4b7581e17902f9efc1d7737726ec3d5c1896d8ed40eaa0a881",
+          "bytes": 550736
+        }
+      ]
+    },
+    {
+      "id": "refseq.cds_blichen_dsm13",
+      "title": "Bacillus licheniformisDSM13 reference CDS annotations",
+      "domain": "sequence",
+      "version": "GCF_000011645.1-GFF-8d1e564771a64177d6d84d3016a5f7da6d409331af2e046347a374d399e9c6bb",
+      "source_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000011645.1/",
+      "citation": "NCBI RefSeq GCF_000011645.1;retain assembly submitter and annotation attribution",
+      "terms": {
+        "license": "NCBI source/submitter terms,narrow LOCAL_USE;not blanket CC0 or public release approval",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/RefSeq_CDS_Pilot_Review.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/refseq_cds_pilot_v1/GCF_000011645.1_ASM1164v1_genomic.fna.gz",
+          "role": "data",
+          "sha256": "bd6f0f2aadb1f617b45fcdd90914b4f6adb3794f0cafeb6e9357f35deecaf215",
+          "bytes": 1251094
+        },
+        {
+          "key": "file2",
+          "path": "data/raw/refseq_cds_pilot_v1/GCF_000011645.1_ASM1164v1_genomic.gff.gz",
+          "role": "annotation",
+          "sha256": "8d1e564771a64177d6d84d3016a5f7da6d409331af2e046347a374d399e9c6bb",
+          "bytes": 368023
+        }
+      ]
+    },
+    {
+      "id": "davis.bind_precision_pilot",
+      "title": "Davis WT binding and matched canonical point-mutant delta pilot",
+      "domain": "molecule",
+      "version": "a546a8433a6822e958f36171c4356ad6f414d623",
+      "source_url": "https://github.com/hkmztrk/DeepDTA/tree/a546a8433a6822e958f36171c4356ad6f414d623/data/davis",
+      "citation": "Davis et al.Nature Biotechnology2011,doi:10.1038/nbt.1990;DeepDTA author benchmark distribution;UniProt reviewed canonical references2026_04",
+      "terms": {
+        "license": "Author repository no data license;narrow LOCAL_USE,not blanket CC-BY or redistribution approval",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/Davis_Bind_Precision_Review.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/davis_pilot_v1/report.json",
+          "role": "metadata",
+          "sha256": "64707bcba18c0d4115807d51c99ea218f4868d3a6f55d6a68d2377bf8eedd6d4",
+          "bytes": 2038
+        },
+        {
+          "key": "file2",
+          "path": "data/raw/davis_pilot_v1/ligands_iso.txt",
+          "role": "raw",
+          "sha256": "58b3cd168ed12962eb856e4e4e5dab1abbd42d6c0912eed2b9987bf578c7fafd",
+          "bytes": 5452
+        },
+        {
+          "key": "file3",
+          "path": "data/raw/davis_pilot_v1/proteins.txt",
+          "role": "raw",
+          "sha256": "187cedeee10cd3b58af915a2861a5ed0c4ff42a2d728f4dea5e0b47e3d75b291",
+          "bytes": 355211
+        },
+        {
+          "key": "file4",
+          "path": "data/raw/davis_pilot_v1/drug-target_interaction_affinities_Kd__Davis_et_al.2011v1.txt",
+          "role": "raw",
+          "sha256": "e2c3d003d49aff61f70be24feafd8d084b0df9404d919338088855828e252d88",
+          "bytes": 164306
+        }
+      ]
+    },
+    {
+      "id": "medmnist.blood28",
+      "title": "BloodMNIST28RGB eight measured cell-type categories",
+      "domain": "image_text",
+      "version": "zenodo10519652-v3.0-md5-7053d0359d879ad8a5505303e11de1dc",
+      "source_url": "https://zenodo.org/records/10519652",
+      "citation": "Yang et al.MedMNISTv2 ScientificData2023;Acevedo et al.Data inBrief2020 doi:10.1016/j.dib.2020.105474",
+      "terms": {
+        "license": "CC-BY-4.0 with source attribution;combined model kept LOCAL_USE",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/BloodMNIST_Local_Review.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/bloodmnist_v1/bloodmnist.npz",
+          "role": "data",
+          "sha256": "062023e186f537e26b3c21ea3b2614ddfc475e8a14825dfd20663bbb7e37bddc",
+          "bytes": 35461855,
+          "download_url": "https://zenodo.org/records/10519652/files/bloodmnist.npz?download=1"
+        }
+      ]
+    },
+    {
+      "id": "retroenv.corpus_train_witness_v2",
+      "title": "RetroEnv frozen corpus/stock and TRAIN-only witness source",
+      "domain": "reaction",
+      "version": "59e54ce336297dca637e0d69b6b71eddd1c6c820-corpus-stock-TRAIN-only",
+      "source_url": "https://huggingface.co/datasets/LiteFold/RetroEnv-Curated",
+      "citation": "LiteFold/RetroEnv-Curated;Genheden/Bjerrum PaRoutesv2 Zenodo7341155,CC-BY-4.0",
+      "terms": {
+        "license": "CC-BY-4.0 data;no upstream code executed or vendored,LOCAL_USE",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/Retro_Corpus_Verifier_Review.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/retroenv_runtime_v2/report.json",
+          "role": "metadata",
+          "sha256": "8dbaab052e26a6eaed6646431ddd2a2b8d58623e016be9258002a5981bd21c09",
+          "bytes": 1380
+        },
+        {
+          "key": "file2",
+          "path": "data/raw/retroenv_runtime_v2/library/reactions.jsonl.gz",
+          "role": "raw",
+          "sha256": "28c02ab233027892b4161d98b7f3e00c11fee5b104ebe0c3ce88273f1959b956",
+          "bytes": 20082440,
+          "download_url": "https://huggingface.co/datasets/LiteFold/RetroEnv-Curated/resolve/59e54ce336297dca637e0d69b6b71eddd1c6c820/library/reactions.jsonl.gz?download=true"
+        },
+        {
+          "key": "file3",
+          "path": "data/raw/retroenv_runtime_v2/stocks/paroutes-archive-leaves.smi",
+          "role": "raw",
+          "sha256": "fef3c876efa32c2584b171bfd95d3f8d40ec7195d379b2b782d667423d84b1c7",
+          "bytes": 3469648,
+          "download_url": "https://huggingface.co/datasets/LiteFold/RetroEnv-Curated/resolve/59e54ce336297dca637e0d69b6b71eddd1c6c820/stocks/paroutes-archive-leaves.smi?download=true"
+        },
+        {
+          "key": "file4",
+          "path": "data/raw/retroenv_runtime_v2/tasks-private/train.jsonl",
+          "role": "raw",
+          "sha256": "cf764fec0c15afee12722a811e27b68d60a1028dd4d250f703df6d314c98cdf7",
+          "bytes": 29083532,
+          "download_url": "https://huggingface.co/datasets/LiteFold/RetroEnv-Curated/resolve/59e54ce336297dca637e0d69b6b71eddd1c6c820/tasks-private/train.jsonl?download=true"
+        }
+      ]
+    },
+    {
+      "id": "retroenv.visible_templates_v1",
+      "title": "RetroEnv train-visible aggregate SMARTS dictionary",
+      "domain": "reaction",
+      "version": "59e54ce336297dca637e0d69b6b71eddd1c6c820-visible-sha3c64d9caa44b",
+      "source_url": "https://huggingface.co/datasets/LiteFold/RetroEnv-Curated",
+      "citation": "LiteFold/RetroEnv-Curated;Genheden/Bjerrum PaRoutesv2 Zenodo7341155,CC-BY-4.0",
+      "terms": {
+        "license": "CC-BY-4.0 data,retain attribution;LOCAL_USE combined artifacts",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/Retro_Visible_Template_Pilot_Review.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/retro_visible_templates_v1/templates-visible.json",
+          "role": "data",
+          "sha256": "3c64d9caa44bed8fe02575da65d7dbf35c2046954528969f29a7def40d6f6c81",
+          "bytes": 3642156
+        }
+      ]
+    },
+    {
+      "id": "b3db.author_v1",
+      "title": "Author B3DB classification/logBB source;label-free overlap audit",
+      "domain": "molecule",
+      "version": "75dab1cc607bb7a03f3de5c576cffd223e767844",
+      "source_url": "https://github.com/theochem/B3DB",
+      "citation": "Meng F,Xi Y,Huang J,Ayers PW.Scientific Data8,289(2021),doi:10.1038/s41597-021-01069-5;retain pinned README citations",
+      "terms": {
+        "license": "CC0-1.0 explicit author data statement",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/B3DB_Release_Source_Review_v1.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/b3db_release_v1/source.json",
+          "role": "metadata",
+          "sha256": "0ca08f59ac1ecdc623638ac06196657d3d17e2403367480337a7151c268a8901",
+          "bytes": 2327
+        },
+        {
+          "key": "file2",
+          "path": "data/raw/b3db_release_v1/B3DB/B3DB_classification.tsv",
+          "role": "raw",
+          "sha256": "47a160aea1551423ead2aab70b301fb1646aea03cf151fd614eb37c78fa55b82",
+          "bytes": 2635683,
+          "download_url": "https://raw.githubusercontent.com/theochem/B3DB/75dab1cc607bb7a03f3de5c576cffd223e767844/B3DB/B3DB_classification.tsv"
+        },
+        {
+          "key": "file3",
+          "path": "data/raw/b3db_release_v1/B3DB/B3DB_classification_external.tsv",
+          "role": "raw",
+          "sha256": "84940d866f7cb53b361c38e787143c20b65641b57040006e020609f9d6f242cf",
+          "bytes": 63728,
+          "download_url": "https://raw.githubusercontent.com/theochem/B3DB/75dab1cc607bb7a03f3de5c576cffd223e767844/B3DB/B3DB_classification_external.tsv"
+        },
+        {
+          "key": "file4",
+          "path": "data/raw/b3db_release_v1/B3DB/B3DB_regression.tsv",
+          "role": "raw",
+          "sha256": "1be4e33ab1fa1d99897541b6e0a9a00cd6061cf970a36dc838e640407735eba1",
+          "bytes": 378224,
+          "download_url": "https://raw.githubusercontent.com/theochem/B3DB/75dab1cc607bb7a03f3de5c576cffd223e767844/B3DB/B3DB_regression.tsv"
+        }
+      ]
+    },
+    {
+      "id": "bigsolv2.metadata",
+      "title": "BigSolDB 2.0: A Comprehensive Dataset of Solubility Values for Organic Compounds in Organic Solvents and Water at Various Temperatures",
+      "domain": "molecule",
+      "version": "zenodo-record-15094979",
+      "source_url": "https://zenodo.org/records/15094979",
+      "citation": "Krasnov, Lev; Malikov, Dmitry; Kiseleva, Marina; Tatarin, Sergei;Zenodo record15094979",
+      "terms": {
+        "license": "CC-BY-4.0 (publisher record;endpoint scope review pending)",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "artifacts/solubility_source_candidates_v1/15094979.json"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "artifacts/solubility_source_candidates_v1/15094979.json",
+          "role": "metadata",
+          "sha256": "543d3a564b49d10306fc7cdff9f5d075cf6e814f181776401872ab04a87ad9db",
+          "bytes": 7907
+        }
+      ]
+    },
+    {
+      "id": "bigsolv22.metadata",
+      "title": "BigSolDB2.2 measured context source and protocol tables",
+      "domain": "molecule",
+      "version": "zenodo-record-22648301",
+      "source_url": "https://zenodo.org/records/22648301",
+      "citation": "Krasnov, Lev; Malikov, Dmitry; Kiseleva, Marina; Tatarin, Sergei;Zenodo record22648301",
+      "terms": {
+        "license": "CC-BY-4.0 publisher declaration",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/BigSolDB22_Source_Review_v1.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/bigsolv22_v1/report.json",
+          "role": "metadata",
+          "sha256": "13ece736cef2ed965a72d8a10a3854764f8521807956a21b7a08d7f7fdcb0bb3",
+          "bytes": 1875
+        },
+        {
+          "key": "file2",
+          "path": "data/raw/bigsolv22_v1/BigSolDBv2.2.csv",
+          "role": "raw",
+          "sha256": "6b63f86601369f92530bedf6b93c3fb92a2731390b28a0aabf55ad005acba401",
+          "bytes": 24678209,
+          "download_url": "https://zenodo.org/api/records/22648301/files/BigSolDBv2.2.csv/content"
+        },
+        {
+          "key": "file3",
+          "path": "data/raw/bigsolv22_v1/BigSolDBv2.2_methods.csv",
+          "role": "raw",
+          "sha256": "1ed6e3aadfd6095c4ff3e5f9307087ba7ec4a688201b94e8b5efc4827a635eae",
+          "bytes": 164212,
+          "download_url": "https://zenodo.org/api/records/22648301/files/BigSolDBv2.2_methods.csv/content"
+        },
+        {
+          "key": "file4",
+          "path": "data/raw/bigsolv22_v1/BigSolDBv2.2_solid_forms.csv",
+          "role": "raw",
+          "sha256": "e2f62971eb32a6806daac6da4e2d39a029235b496452c4d2e03cfdf4d9df2584",
+          "bytes": 429267,
+          "download_url": "https://zenodo.org/api/records/22648301/files/BigSolDBv2.2_solid_forms.csv/content"
+        }
+      ]
+    },
+    {
+      "id": "solprop12.metadata",
+      "title": "SolProp Dataset for: Predicting Solubility Limits of Organic Solutes for a Wide Range of Solvents and Temperatures",
+      "domain": "molecule",
+      "version": "zenodo-record-5970538",
+      "source_url": "https://zenodo.org/records/5970538",
+      "citation": "Vermeire, Florence; Chung, Yunsie; Green, William;Zenodo record5970538",
+      "terms": {
+        "license": "CC-BY-4.0 (publisher record;endpoint scope review pending)",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "artifacts/solubility_source_candidates_v1/5970538.json"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "artifacts/solubility_source_candidates_v1/5970538.json",
+          "role": "metadata",
+          "sha256": "eec61bf582aa279c35f09564bcccee5a575c17146466aa92bf84ee2958f80936",
+          "bytes": 5542
+        }
+      ]
+    },
+    {
+      "id": "mixturesoldb.metadata",
+      "title": "MixtureSolDB v3 measured binary solvent mixtures",
+      "domain": "molecule",
+      "version": "zenodo-record-18660057-v3",
+      "source_url": "https://zenodo.org/records/18660057",
+      "citation": "Malikov et al. Scientific Data13,727(2026),doi:10.1038/s41597-026-07047-z;Zenodo18660057",
+      "terms": {
+        "license": "CC-BY-4.0 publisher declaration",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/MixtureSolDB_Source_Review_v1.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/mixturesol_v1/report.json",
+          "role": "metadata",
+          "sha256": "01689d2c05d830845ba274db0d0aac09150c4a5bb83947c71b505f6d6ba0dc8a",
+          "bytes": 989
+        },
+        {
+          "key": "file2",
+          "path": "data/raw/mixturesol_v1/MixtureSolDB.csv",
+          "role": "raw",
+          "sha256": "be72940b1d9ba03eacf142cfb26e774b658617dbf8fefb3cfb96f27c4da5e51d",
+          "bytes": 41107737,
+          "download_url": "https://zenodo.org/api/records/18660057/files/MixtureSolDB.csv/content"
+        }
+      ]
+    },
+    {
+      "id": "rna.castillohair2024",
+      "title": "Castillo-Hair2024 fully random end N25/N50 measured MRL",
+      "domain": "sequence",
+      "version": "zenodo11398662-v1-selectedS13S14",
+      "source_url": "https://zenodo.org/records/11398662",
+      "citation": "Castillo-Hair et al. Nature Communications15,5284(2024),doi:10.1038/s41467-024-49508-2;Zenodo11398662",
+      "terms": {
+        "license": "CC-BY-4.0 explicit author data record",
+        "recorded_status": "LOCAL_USE",
+        "evidence": "LICENSES/CastilloHair2024_RNA_Source_Review_v1.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "artifacts/rna_castillo_training_v1/prepare_agent_run/data/report.json",
+          "role": "metadata",
+          "sha256": "7735f5e595de1bbdff25c530a7c79089e6209727c7848b675fd1db356a4cea4a",
+          "bytes": 1680
+        },
+        {
+          "key": "file2",
+          "path": "data/raw/rna_castillo2024_v1/Fig_S13.csv",
+          "role": "raw",
+          "sha256": "a888d585e7ec5abba5a487646fbd369ca850d44223abb2bc074ea545d805320e",
+          "bytes": 49436001
+        },
+        {
+          "key": "file3",
+          "path": "data/raw/rna_castillo2024_v1/Fig_S14.csv",
+          "role": "raw",
+          "sha256": "a844b8ce2469a040e9b208b6d717517cf456ea19730e749793e0b35883acb7e7",
+          "bytes": 49541904
+        },
+        {
+          "key": "file4",
+          "path": "artifacts/rna_castillo_training_v1/prepare_agent_run/data/train_inputs.parquet",
+          "role": "train_inputs",
+          "sha256": "ccbc8098c88bcdf6550348834c0e5d2c02c780d1c0430440d3b40a7d238d7afe",
+          "bytes": 19887045
+        },
+        {
+          "key": "file5",
+          "path": "artifacts/rna_castillo_training_v1/prepare_agent_run/data/train_labels.parquet",
+          "role": "train_labels",
+          "sha256": "9b8cb82f5864ebf67f0f5c246b3b68b8e4503b9dc4e44e35f79f8501ea6f3eb6",
+          "bytes": 9599605
+        },
+        {
+          "key": "file6",
+          "path": "artifacts/rna_castillo_training_v1/prepare_agent_run/data/validation_inputs.parquet",
+          "role": "validation_inputs",
+          "sha256": "fd34f157338b2dae7d84fbce524135376c145db91ced601af27c54ddc18e0fa4",
+          "bytes": 5053608
+        },
+        {
+          "key": "file7",
+          "path": "artifacts/rna_castillo_training_v1/prepare_agent_run/data/validation_labels.parquet",
+          "role": "validation_labels",
+          "sha256": "1a7da95938433238d44c2c2d069f1ea14928b23e1276b3fbb5fbdb532b5d4a33",
+          "bytes": 2414062
+        },
+        {
+          "key": "file8",
+          "path": "artifacts/rna_castillo_training_v1/prepare_agent_run/data/future_test_inputs.parquet",
+          "role": "future_test_inputs",
+          "sha256": "393f71a3a17d2a0a86970c7ac8f280ff136d32cbd0dd49b811445a928aa7166c",
+          "bytes": 3676733
+        }
+      ]
+    },
+    {
+      "id": "rna.castillohair2024.fixed_end_cells",
+      "title": "Castillo-Hair2024 fixed-end HepG2/T-cell MRL source review",
+      "domain": "sequence",
+      "version": "zenodo11398662-v1-figure1-schema-review-only",
+      "source_url": "https://zenodo.org/records/11398662",
+      "citation": "Castillo-Hair et al.,Nature Communications15,5284(2024),doi:10.1038/s41467-024-49508-2;Zenodo11398662",
+      "terms": {
+        "license": "CC-BY-4.0 author data record;schema and measured-table review pending",
+        "recorded_status": "REVIEW_REQUIRED",
+        "evidence": "LICENSES/CastilloHair2024_Cell_Transfer_Review_v1.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "artifacts/rna_context_review_v1/headers_agent_run/review/report.json",
+          "role": "metadata",
+          "sha256": "0a87702815d2a0e0de5eb7a4bbf9c279655be6ec4fde0d8c77a0374eae28bc0f",
+          "bytes": 477
+        }
+      ]
+    }
+  ]
+}

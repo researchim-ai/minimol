@@ -1,0 +1,172 @@
+{
+  "schema": "minimol_own_series_registry_v1",
+  "families": {
+    "mrna": {
+      "directory": "mrna",
+      "endpoint": "observed-region MRL",
+      "units": "source_reported_MRL",
+      "single_parameters": 20633,
+      "ensemble_parameters": 61899,
+      "evidence": "docs/Full_Context_RNA_v1.md",
+      "limitations": "Sugimoto observed-region task; not universal expression or cross-study transfer"
+    },
+    "stability": {
+      "directory": "stability",
+      "endpoint": "species-specific aggregate stability PC1",
+      "units": "explicit species PC1 context",
+      "single_parameters": 24762,
+      "ensemble_parameters": 74286,
+      "evidence": "docs/RNA_Stability_v1.md",
+      "limitations": "Requires real splice annotation; not half-life in hours; secondary mouse gain inconclusive"
+    },
+    "cyp": {
+      "directory": "cyp",
+      "endpoint": "six separate molecular substrate/inhibitor endpoints",
+      "units": "binary source-endpoint probability",
+      "single_parameters": 207217,
+      "ensemble_parameters": 621651,
+      "evidence": "docs/CYP_Canonical_Models_v1.md",
+      "limitations": "Consumed archived public tests; no all-endpoint superiority or calibrated clinical risk"
+    }
+  },
+  "profiles": [
+    {
+      "id": "mrna-single",
+      "task_id": "rna-mrl-sugimoto",
+      "family": "mrna",
+      "single": true,
+      "context": {
+        "study": "Sugimoto2022",
+        "cell": "human_kidney_cancer",
+        "endpoint": "reported_isoform_MRL"
+      }
+    },
+    {
+      "id": "stability-human-single",
+      "task_id": "rna-stability-human",
+      "family": "stability",
+      "single": true,
+      "context": "saluki_human_pc1"
+    },
+    {
+      "id": "stability-mouse-single",
+      "task_id": "rna-stability-mouse",
+      "family": "stability",
+      "single": true,
+      "context": "saluki_mouse_pc1"
+    },
+    {
+      "id": "cyp2c9_substrate_carbonmangels-single",
+      "task_id": "cyp2c9_substrate_carbonmangels",
+      "family": "cyp",
+      "single": true,
+      "context": "cyp2c9_substrate_carbonmangels"
+    },
+    {
+      "id": "cyp2c9_veith-single",
+      "task_id": "cyp2c9_veith",
+      "family": "cyp",
+      "single": true,
+      "context": "cyp2c9_veith"
+    },
+    {
+      "id": "cyp2d6_substrate_carbonmangels-single",
+      "task_id": "cyp2d6_substrate_carbonmangels",
+      "family": "cyp",
+      "single": true,
+      "context": "cyp2d6_substrate_carbonmangels"
+    },
+    {
+      "id": "cyp2d6_veith-single",
+      "task_id": "cyp2d6_veith",
+      "family": "cyp",
+      "single": true,
+      "context": "cyp2d6_veith"
+    },
+    {
+      "id": "cyp3a4_substrate_carbonmangels-single",
+      "task_id": "cyp3a4_substrate_carbonmangels",
+      "family": "cyp",
+      "single": true,
+      "context": "cyp3a4_substrate_carbonmangels"
+    },
+    {
+      "id": "cyp3a4_veith-single",
+      "task_id": "cyp3a4_veith",
+      "family": "cyp",
+      "single": true,
+      "context": "cyp3a4_veith"
+    },
+    {
+      "id": "mrna-ensemble",
+      "task_id": "rna-mrl-sugimoto",
+      "family": "mrna",
+      "single": false,
+      "context": {
+        "study": "Sugimoto2022",
+        "cell": "human_kidney_cancer",
+        "endpoint": "reported_isoform_MRL"
+      }
+    },
+    {
+      "id": "stability-human-ensemble",
+      "task_id": "rna-stability-human",
+      "family": "stability",
+      "single": false,
+      "context": "saluki_human_pc1"
+    },
+    {
+      "id": "stability-mouse-ensemble",
+      "task_id": "rna-stability-mouse",
+      "family": "stability",
+      "single": false,
+      "context": "saluki_mouse_pc1"
+    },
+    {
+      "id": "cyp2c9_substrate_carbonmangels-ensemble",
+      "task_id": "cyp2c9_substrate_carbonmangels",
+      "family": "cyp",
+      "single": false,
+      "context": "cyp2c9_substrate_carbonmangels"
+    },
+    {
+      "id": "cyp2c9_veith-ensemble",
+      "task_id": "cyp2c9_veith",
+      "family": "cyp",
+      "single": false,
+      "context": "cyp2c9_veith"
+    },
+    {
+      "id": "cyp2d6_substrate_carbonmangels-ensemble",
+      "task_id": "cyp2d6_substrate_carbonmangels",
+      "family": "cyp",
+      "single": false,
+      "context": "cyp2d6_substrate_carbonmangels"
+    },
+    {
+      "id": "cyp2d6_veith-ensemble",
+      "task_id": "cyp2d6_veith",
+      "family": "cyp",
+      "single": false,
+      "context": "cyp2d6_veith"
+    },
+    {
+      "id": "cyp3a4_substrate_carbonmangels-ensemble",
+      "task_id": "cyp3a4_substrate_carbonmangels",
+      "family": "cyp",
+      "single": false,
+      "context": "cyp3a4_substrate_carbonmangels"
+    },
+    {
+      "id": "cyp3a4_veith-ensemble",
+      "task_id": "cyp3a4_veith",
+      "family": "cyp",
+      "single": false,
+      "context": "cyp3a4_veith"
+    }
+  ],
+  "weights_license": "Apache-2.0",
+  "carbon_required": false,
+  "model_training_included": false,
+  "note": "Three architecture/task families, nine endpoint/context tasks, eighteen inference profiles; ensemble/species profiles reuse stored weights. Not eighteen distinct architectures."
+}

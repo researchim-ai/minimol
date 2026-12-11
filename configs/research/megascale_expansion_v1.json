@@ -1,0 +1,27 @@
+{
+  "schema": "minimol_megascale_expansion_v1",
+  "source": "data/raw/megascale_expansion_v1/dataset3.parquet",
+  "out": "artifacts/megascale_expansion_v1/prepared",
+  "prior_split": "artifacts/protein_stability_v1/data/split_lock.json",
+  "expected_raw_rows": 607839,
+  "expected_prior_references": 64,
+  "minimum_input_variants": 50,
+  "edit_similarity_threshold": 0.5,
+  "pins": {
+    "src/minimol/megascale_data.py": "48f7e9f15630f0ff9e30bbaa7a872318daf38ab7025936f8249525c190d7ab7a",
+    "scripts/prepare_megascale_v1.py": "8d681ee32ec8eb9a8fbd26d2c5e6b2815abfeb0579eaa1c142676ba1817545bd",
+    "src/minimol/protein_stability.py": "c165e40c12ba90c8a3766eee46617e0ac1747f5ebef6615c2a4421a0a8c5d7b4",
+    "src/minimol/fluoro_model.py": "c631f9ee38354402936f674e1ff0dc2a52d8eb51b64644b21fd808742ecb78ef",
+    "src/minimol/agent_rna.py": "ef0e3d0b0376cc0a9035e60b87eadd253f07c33f61fef1d6cee405983083225a",
+    "src/minimol/carbon_lab.py": "931f46060719dd844afdbeea69f2f70a7bff1c17b7e9aae0ebf301885ee9fe52",
+    "configs/data/megascale_expansion_v1.json": "42863dd853349faef87016c93678f51f5c8581c596f7b0f9cdb2d4415872b7fc",
+    "LICENSES/MegaScale_Expansion_v1.md": "cd7620d12a00966677520471982e2bc3798f9e5a167af82fd368d8d5a31d4c65",
+    "data/raw/megascale_expansion_v1/dataset3.parquet": "02b805b7cecb2d895dabf249d9699745a6bd1161981c422302b7062267cbe14d",
+    "artifacts/protein_stability_v1/data/split_lock.json": "c5cabc8258313268e350e2db25d07355f7d0fed938df9c8aedabcb24c1668988"
+  },
+  "deduplication": "First raw input row per exact(reference,variant sequence), before targets. No label-based replicate selection.",
+  "roles": "Publisher WT_cluster plus edit similarity>=0.5 components; quarantine full components connected to ANY prior64context; deterministic component split\u224870/15/15 by fixedhash.",
+  "numeric_policy": "After all input roles persist, request ddG_ML only for fresh TRAIN/validation WT_names. Keep first raw input occurrence and finite parse only. TEST input-only, no ddG projection.",
+  "limitations": "Public same-study data, not independent-lab or proven family benchmark; Arrow projection not byte-level label isolation. No model fits or endpoint equivalence claim yet.",
+  "automatic_publication": false
+}

@@ -1,0 +1,63 @@
+{
+  "cohorts": {
+    "coccidioides": "artifacts/gene_warmup_v1/data",
+    "mycena": "artifacts/mycena_development_v1/data"
+  },
+  "lr": 0.0002,
+  "eval_every": 40,
+  "wall_cap_seconds": 240,
+  "independent_test": false,
+  "mycena_used_for_gradient": false,
+  "reserved_assessment_opened": false,
+  "last_and_best_weights_required": true,
+  "microbatch_by_length": {
+    "16384": 64,
+    "32768": 32
+  },
+  "accumulation": 1,
+  "max_steps": 300,
+  "minimum_free_bytes": 23622320128,
+  "f1_tolerance": 0.01,
+  "brier_tolerance": 0.0,
+  "criterion": "minimum mean16kbBrier with each genus no-worseBrier and F1>=parent-0.01; parent fallback",
+  "dice_weight": 0.0,
+  "schema": "minimol_gene_data_capacity_screen_v7",
+  "parent": "artifacts/gene_diagnosis_v6/bce/best.pt",
+  "parent_sha256": "9556ab1132cedf1e7885b4b7651f20a7b23886a719e562fe4ff118cb1a736a53",
+  "parent_predictions": {
+    "coccidioides": "artifacts/gene_basidio_v7/initial_predictions/compact_coccidioides.npz",
+    "mycena": "artifacts/gene_basidio_v7/initial_predictions/compact_mycena.npz"
+  },
+  "seed": 109,
+  "parameter_cap": 6000000,
+  "model_variants": [
+    "compact",
+    "expanded"
+  ],
+  "code_sha256": {
+    "scripts/train_gene_capacity_v7.py": "87c54f085fb46fe428e51b66e931011745b160174699bd8ca09268f37f61da4a",
+    "src/minimol/gene_capacity_model.py": "5cef6ace8a176a7de5452fe1442021b132e2bd3d92de398f5e85eac95551d073",
+    "src/minimol/gene_context_model.py": "7dd65c914416cb675ea60f39ff36b052bee14fd8a00e648121daa5b693ba710c",
+    "src/minimol/gene_warmup_model.py": "e920d161d1b6a6d3737ca35d0ca9b47ff2a52aef600cc2cf5d3ab9d5f28a5d19",
+    "src/minimol/gene_objectives.py": "21d1b3f683d85e33849932db46992461b79e9aa70ecba288530f665f9c03711b",
+    "scripts/train_gene_context_v3.py": "2d784f1c83d5678dc862017fafa56668f1edcd3812a99600e28e52b01f33f0d2",
+    "scripts/train_gene_warmup_v1.py": "714941a75148fd3783069dea3c834a1711a3e25c3e46fa3de7aceb26063b5959",
+    "scripts/assess_gene_context_v3.py": "fd56222cf9fcb90ed920ec476b7a3e7653eca89dfb0d7bcbce362cd36c9c59e2",
+    "scripts/prepare_basidio_targets_v2.py": "0cd9ec22be9870120da7f8dfced64e1960ccf8c80a04d35bd7b9864a03c76afc",
+    "src/minimol/carbon_targets_v2.py": "18f547c3cb751a4dfc43840c0922fccd5a2efd5c03b54c719e4afd61a97f37fa",
+    "tests/unit/test_gene_capacity.py": "05145162ccb88c7a445d503ebed525305717e6b196ca612d4033497eeb3fb18a",
+    "tests/unit/test_carbon_targets_v2.py": "de3e7ad0ff0429c31f32cfc2db258c5a140b161523d56c9ac0e55cb7a0509819"
+  },
+  "initialization_proof_sha256": "69e51b96509a13a882ca8b823f6a7048587bc578c2f088bf6003157660a07308",
+  "profile_sha256": "0a44c98a6d5187e9b487479a77a75d08d34690d0cc4e4301630d23e2267de4ea",
+  "source_plan_sha256": "5275c96a1af24eb034d5ad5226de7db1909d420c3facb145fd1801eb896ecbd2",
+  "design": "old-data compact vs expanded-data compact vs expanded-data extraFFN; identical initial function, GPU0, input-base/update budget; one seed, not proof of converged capacity limits",
+  "arm": "compact_control",
+  "model_variant": "compact",
+  "train_data": "artifacts/gene_expansion_v4/data2",
+  "data_report_sha256": {
+    "train": "b72b67211797aeb2094a41089d01947dbc4f4a26f57009c1613a1b91989b2e63",
+    "coccidioides": "4c28110e0e3b6122b63405530fd814c5178cf2c3b5376fe05180893c40333db2",
+    "mycena": "452187282ef3c32cb6aa4bce7600beaa50fcf19e7f83b8f4a719e511436e2d7a"
+  }
+}

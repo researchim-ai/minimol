@@ -1,0 +1,50 @@
+{
+  "train_data": "artifacts/gene_expansion_v4/data2",
+  "cohorts": {
+    "coccidioides": "artifacts/gene_warmup_v1/data",
+    "mycena": "artifacts/mycena_development_v1/data"
+  },
+  "data_report_sha256": {
+    "train": "b72b67211797aeb2094a41089d01947dbc4f4a26f57009c1613a1b91989b2e63",
+    "coccidioides": "4c28110e0e3b6122b63405530fd814c5178cf2c3b5376fe05180893c40333db2",
+    "mycena": "452187282ef3c32cb6aa4bce7600beaa50fcf19e7f83b8f4a719e511436e2d7a"
+  },
+  "lr": 0.0002,
+  "eval_every": 40,
+  "wall_cap_seconds": 240,
+  "independent_test": false,
+  "mycena_used_for_gradient": false,
+  "reserved_assessment_opened": false,
+  "last_and_best_weights_required": true,
+  "schema": "minimol_gene_objective_pair_v6",
+  "parent": "artifacts/gene_multicohort_v5/last.pt",
+  "parent_sha256": "9c2a6c3181da1e0ac8bfcf55f9ff9cb3d50b8e086f102107fda718dd67345556",
+  "parent_predictions": {
+    "coccidioides": "artifacts/gene_multicohort_v5/last_coccidioides.npz",
+    "mycena": "artifacts/gene_multicohort_v5/last_mycena.npz"
+  },
+  "microbatch_by_length": {
+    "16384": 64,
+    "32768": 32
+  },
+  "accumulation": 1,
+  "seed": 97,
+  "max_steps": 300,
+  "minimum_free_bytes": 23622320128,
+  "f1_tolerance": 0.01,
+  "brier_tolerance": 0.0,
+  "code_sha256": {
+    "scripts/train_gene_recipe_v6.py": "13c9065ef17f79d2658cff7d29efae1e5282d243b36757cec5573b4c236e5ba6",
+    "src/minimol/gene_objectives.py": "21d1b3f683d85e33849932db46992461b79e9aa70ecba288530f665f9c03711b",
+    "scripts/train_gene_context_v3.py": "2d784f1c83d5678dc862017fafa56668f1edcd3812a99600e28e52b01f33f0d2",
+    "scripts/train_gene_warmup_v1.py": "714941a75148fd3783069dea3c834a1711a3e25c3e46fa3de7aceb26063b5959",
+    "scripts/assess_gene_context_v3.py": "fd56222cf9fcb90ed920ec476b7a3e7653eca89dfb0d7bcbce362cd36c9c59e2",
+    "src/minimol/gene_context_model.py": "7dd65c914416cb675ea60f39ff36b052bee14fd8a00e648121daa5b693ba710c",
+    "src/minimol/gene_warmup_model.py": "e920d161d1b6a6d3737ca35d0ca9b47ff2a52aef600cc2cf5d3ab9d5f28a5d19",
+    "tests/unit/test_gene_objectives.py": "84cdd0a3a971fe5587633ae22e1bde0eabf6ea4c78674a0108872094c5bf4834"
+  },
+  "criterion": "minimum mean16kbBrier with each genus no-worseBrier and F1>=parent-0.01; parent fallback",
+  "pair_changes": "Dice coefficient0 vs0.25 only; same GPU1 sequential, model/data/crops/seed/batches/LR/steps",
+  "arm": "bce_dice",
+  "dice_weight": 0.25
+}

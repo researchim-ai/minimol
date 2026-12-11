@@ -129,6 +129,9 @@ def create(config, out):
     # Pin all literal path inputs at creation. prepare() performs the existing tool path checks at run time.
     state["literal_inputs"] = {}
     for job in plan.jobs:
+        for value in research.TOOLS[job.request.operation].get("implicit_inputs", []):
+            path = WORKSPACE / value
+            state["literal_inputs"][str(path.resolve())] = input_identity(path)
         for key, value in job.request.parameters.items():
             if key in PATH_KEYS:
                 path = Path(value)

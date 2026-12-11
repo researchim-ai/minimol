@@ -1,5 +1,7 @@
 # Minimol local release candidate: evidence and remaining work
 
+Current technical packaging/resource update: [release preview, 7 December](Release_Preview_v1.md). Scientific limitations below remain in force.
+
 A useful first release can be a compact, reproducible bio/molecule research kit
 with exact task contracts, explicit source rights, agent-callable research tools
 and honest model cards. It does not need an unsupported claim of beating every

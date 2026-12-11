@@ -1,0 +1,8 @@
+{
+  "operation": "rna.mrna.train",
+  "parameters": {
+    "config": "configs/research/mrna_context_v1.json",
+    "seed": "11"
+  },
+  "wall_seconds": 180
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "minimol_data_access_v1",
+  "sources": [
+    {
+      "id": "carbon_a.mycena_development",
+      "title": "Carbon-A TRAIN Mycena reserved as own development",
+      "domain": "sequence",
+      "version": "f44c21572ff7117179506df2eda72c9e7b0a2b3bb0021fe1de961d45ee7041b7",
+      "source_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data",
+      "citation": "HuggingFaceBio Carbon-A RefSeq-derived training corpus",
+      "terms": {
+        "license": "Apache-2.0 publisher packed-training release",
+        "recorded_status": "DEVELOPMENT_ONLY_SOURCE_TERMS_RECORDED",
+        "evidence": "LICENSES/Mycena_Development_v1.md"
+      },
+      "upstream_split": "train",
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/mycena_development_v1/source.parquet",
+          "role": "development_validation",
+          "sha256": "15b62ca1bc61b9b7de92c6d343df5fbe0b775dd3fec8981c4518273016d7bd58",
+          "bytes": 180297866,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/train/fungi/seq_fungi_part8_sub15.parquet"
+        }
+      ]
+    },
+    {
+      "id": "refseq.mycena_indigotica_development",
+      "title": "Mycena indigotica original RefSeq FASTA/GFF, development only",
+      "domain": "sequence",
+      "version": "GCF_014461135.1",
+      "source_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_014461135.1/",
+      "citation": "NCBI RefSeq GCF_014461135.1, Academia Sinica, strain171206Taipei",
+      "terms": {
+        "license": "NCBI molecular data policy; original submitter attribution retained",
+        "recorded_status": "REFERENCE_DEVELOPMENT_SOURCE_TERMS_RECORDED",
+        "evidence": "LICENSES/Mycena_Development_v1.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/mycena_provenance_v1/md5checksums.txt",
+          "role": "development_reference",
+          "sha256": "80ee737387fbb500ee55bbdf8183a0e18c8a336d78c5d48fd85b22174739d9bc",
+          "bytes": 1465,
+          "download_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/461/135/GCF_014461135.1_ASM1446113v1/md5checksums.txt"
+        },
+        {
+          "key": "file2",
+          "path": "data/raw/mycena_provenance_v1/GCF_014461135.1_ASM1446113v1_assembly_report.txt",
+          "role": "development_reference",
+          "sha256": "252e8cf355517cbad46aea02958f6cdefa9c6659bca5fd4b58784fa1b2828628",
+          "bytes": 4347,
+          "download_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/461/135/GCF_014461135.1_ASM1446113v1/GCF_014461135.1_ASM1446113v1_assembly_report.txt"
+        },
+        {
+          "key": "file3",
+          "path": "data/raw/mycena_provenance_v1/GCF_014461135.1_ASM1446113v1_genomic.gff.gz",
+          "role": "development_reference",
+          "sha256": "bedbe7527387187b753cdb087cba09f43b5ff3b8fe8fd8ee0c5feb7d3113cba8",
+          "bytes": 3263785,
+          "download_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/461/135/GCF_014461135.1_ASM1446113v1/GCF_014461135.1_ASM1446113v1_genomic.gff.gz"
+        },
+        {
+          "key": "file4",
+          "path": "data/raw/mycena_provenance_v1/GCF_014461135.1_ASM1446113v1_genomic.fna.gz",
+          "role": "development_reference",
+          "sha256": "faba2dd189c6e1808a113239aa6ff763377e76339944a6174cdb346e1be21e85",
+          "bytes": 22297061,
+          "download_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/461/135/GCF_014461135.1_ASM1446113v1/GCF_014461135.1_ASM1446113v1_genomic.fna.gz"
+        }
+      ]
+    }
+  ]
+}

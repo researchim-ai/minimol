@@ -15,7 +15,7 @@ from minimol.hub.core import (
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--catalog", default=str(WORKSPACE/"configs/hub/sources_v25.json"))
+    parser.add_argument("--catalog", default=str(WORKSPACE/"configs/hub/sources_v27.json"))
     sub = parser.add_subparsers(dest="command", required=True)
     listing = sub.add_parser("list")
     listing.add_argument("--domain")
@@ -23,7 +23,7 @@ def main(argv=None):
     show = sub.add_parser("show")
     show.add_argument("source")
     models = sub.add_parser("models")
-    models.add_argument("--registry",default=str(WORKSPACE/"configs/hub/model_series_v44.json"))
+    models.add_argument("--registry",default=str(WORKSPACE/"configs/hub/model_series_v46.json"))
     portfolio = sub.add_parser("model-coverage")
     portfolio.add_argument("--coverage", default="configs/hub/model_coverage_v27.json")
     portfolio.add_argument("--out", required=True)

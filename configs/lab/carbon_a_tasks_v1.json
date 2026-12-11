@@ -1,0 +1,185 @@
+{
+  "schema": "minimol_carbon_a_task_catalog_v1",
+  "backend": "minimol.carbon_lab",
+  "entrypoints": [
+    "minimol-lab carbon",
+    "minimol-carbon",
+    "python -m minimol.carbon_lab"
+  ],
+  "snapshot": "configs/lab/carbon_a_local_v1.json",
+  "model_family": "third-party eukaryotic DNA CDS annotation, not a universal bio/molecule model",
+  "scenarios": [
+    {
+      "id": "cds_tracks",
+      "status": "implemented",
+      "description": "FASTA to two strand-specific CDS probability tracks and threshold BED intervals",
+      "inputs": [
+        "FASTA or JSON DNA records"
+      ],
+      "outputs": [
+        "record_*.npz: probabilities/valid_mask",
+        "cds_intervals.bed"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "reference_benchmark",
+      "status": "implemented",
+      "description": "F1/Brier/AUPRC/AUROC against separate binary reference arrays",
+      "inputs": [
+        "DNA records",
+        "separate NPZ binary CDS labels"
+      ],
+      "outputs": [
+        "per-record F1/Brier/AUPRC/AUROC"
+      ],
+      "metrics": [
+        "pooled-strand F1@0.5",
+        "Brier",
+        "AUPRC",
+        "AUROC"
+      ]
+    },
+    {
+      "id": "rc_consistency",
+      "status": "implemented",
+      "description": "Reverse-complement equivariance diagnostic and two-pass averaged tracks",
+      "inputs": [
+        "DNA records"
+      ],
+      "outputs": [
+        "RC-averaged tracks",
+        "mean/max absolute RC difference"
+      ],
+      "metrics": [
+        "RC score disagreement"
+      ]
+    },
+    {
+      "id": "context_sensitivity",
+      "status": "implemented",
+      "description": "Matched central core with and without surrounding sequence",
+      "inputs": [
+        "DNA records with flanks (>=18nt)"
+      ],
+      "outputs": [
+        "central6mer-aligned core-only probabilities",
+        "mean core score change"
+      ],
+      "metrics": [
+        "context score sensitivity"
+      ]
+    },
+    {
+      "id": "substitution_scan",
+      "status": "implemented",
+      "description": "Equal-length reference/alternate substitutions; changes in model scores",
+      "inputs": [
+        "DNA records",
+        "1..32 exact REF/ALT substitutions (0-based local positions)"
+      ],
+      "outputs": [
+        "whole-record and site score deltas"
+      ],
+      "metrics": [
+        "model score change (not clinical effect)"
+      ]
+    },
+    {
+      "id": "pseudo_labels",
+      "status": "implemented",
+      "description": "High-confidence masked CDS targets for explicitly TRAIN-only sequences",
+      "inputs": [
+        "explicit TRAIN-only JSON records"
+      ],
+      "outputs": [
+        "uint8 binary/255-ignore targets"
+      ],
+      "metrics": [
+        "selected strand bases; no quality claim"
+      ]
+    },
+    {
+      "id": "hard_examples",
+      "status": "implemented",
+      "description": "Rank fixed-size reference-disagreement blocks for TRAIN-only error analysis",
+      "inputs": [
+        "explicit TRAIN-only JSON records",
+        "reference NPZ"
+      ],
+      "outputs": [
+        "ranked1020bp disagreement blocks"
+      ],
+      "metrics": [
+        "block Brier; fixed input pool"
+      ]
+    },
+    {
+      "id": "genome_gene_models",
+      "status": "upstream_pipeline",
+      "description": "Full gene/transcript/CDS structures and CDS/protein FASTA via upstream decoder"
+    },
+    {
+      "id": "gene_reference_evaluation",
+      "status": "upstream_pipeline",
+      "description": "Nucleotide/exon/gene evaluation through upstream reference evaluator"
+    },
+    {
+      "id": "busco_completeness",
+      "status": "upstream_pipeline",
+      "description": "Optional upstream BUSCO workflow with separate lineage dependencies"
+    },
+    {
+      "id": "compact_distillation",
+      "status": "prepared_targets_only",
+      "description": "Masked training targets available; student fitting is a separate experiment"
+    },
+    {
+      "id": "lora_adaptation",
+      "status": "planned",
+      "description": "Requires verified TRAIN labels and adapter/gradient validation; not implemented here"
+    }
+  ],
+  "data_tracks": [
+    {
+      "id": "fungal_train_development",
+      "sources": [
+        "configs/data/carbon_training_sources_v1.json",
+        "configs/data/gene_basidio_downloads_v7.json"
+      ],
+      "role": "TRAIN or already-consumed development as assigned; no split reclassification"
+    },
+    {
+      "id": "yeast_reference",
+      "sources": [
+        "configs/data/carbon_yeast_gene_eval_v1.json"
+      ],
+      "role": "publisher eval/seen, not unseen Carbon test"
+    },
+    {
+      "id": "mycena_development",
+      "sources": [
+        "configs/data/mycena_development_v1.json"
+      ],
+      "role": "development only; not pseudo-label TRAIN"
+    },
+    {
+      "id": "external_eukaryotes",
+      "sources": [],
+      "role": "user-supplied FASTA/GFF for plants, vertebrates, invertebrates or protists; assembly/lineage validation required; no newly acquired corpus or measured quality claimed"
+    }
+  ],
+  "reserved_sources": [
+    "Pseudomassariella",
+    "Desarmillaria"
+  ],
+  "automatic_training": false,
+  "automatic_download": false,
+  "automatic_publication": false,
+  "limitations": [
+    "DNA CDS occupancy only; not expression, binding, ADMET or protein function",
+    "Upstream gene decoder distinct from native mask intervals",
+    "Local model snapshot has documented Transformers5 patch",
+    "Teacher-derived targets are not ground truth or independent-test evidence"
+  ]
+}

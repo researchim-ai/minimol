@@ -1,0 +1,45 @@
+{
+  "schema": "minimol_protein_stability_pilot_v1",
+  "source_manifest": "configs/data/protein_stability_v1.json",
+  "reference": "data/raw/protein_multitask_v1/reference.csv",
+  "expected_assays": 64,
+  "edit_similarity_threshold": 0.5,
+  "out": "artifacts/protein_stability_v1/data",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "updates": 1000,
+  "batch": 2048,
+  "learning_rate": 0.001,
+  "wall_seconds": 300,
+  "pins": {
+    "scripts/prepare_protein_stability_v1.py": "e6f8c517694fccfeebab1aff958b7ee340b02bf31fe60ff02e0fb008648b7af7",
+    "scripts/train_protein_stability_v1.py": "e7a89824dd6d320e5dbf58f6d4223ea2e5cecb4be31a5a1d4b69f097e29bfd73",
+    "src/minimol/protein_stability.py": "c165e40c12ba90c8a3766eee46617e0ac1747f5ebef6615c2a4421a0a8c5d7b4",
+    "src/minimol/fluoro_data.py": "caad81545057ef576e7bbfd019110aadf434c59a54d3bb7031004c4d473e169b",
+    "src/minimol/fluoro_model.py": "c631f9ee38354402936f674e1ff0dc2a52d8eb51b64644b21fd808742ecb78ef",
+    "src/minimol/fluoro_projection.py": "781e5bd9fab7870f7ba9ae0d1bbc359a48fc5bc0f4690ed1c343c53222855940",
+    "src/minimol/lab_runtime.py": "0e671887111c0ffddc9492d2a408c46bf16fb4ad40fd0c78d2e9f90e0dba566f",
+    "src/minimol/agent_rna.py": "ef0e3d0b0376cc0a9035e60b87eadd253f07c33f61fef1d6cee405983083225a",
+    "src/minimol/carbon_lab.py": "931f46060719dd844afdbeea69f2f70a7bff1c17b7e9aae0ebf301885ee9fe52",
+    "configs/data/protein_stability_v1.json": "edc36c72e5743f118297982d9dc6ca975e63d309d2c44c7aa6161152ad4c5702",
+    "LICENSES/Protein_Stability_v1.md": "3744dbfb621fe9156ee9f450752f7ba6e2fe35309e7ec19f2735f49d8d22eef9",
+    "data/raw/protein_multitask_v1/reference.csv": "a8f498011532a74aa9fe556a50555a75e928c5837d19c06a87592ae04049b308"
+  },
+  "endpoint": "ProteinGym processed ddG_ML_float, higher is more stable",
+  "split": "Connected components of same UniProt OR normalized global edit similarity>=0.5; metadata-only deterministic 60/20/20 approximately by components",
+  "family_holdout_claim": false,
+  "primary_comparison": "Mean of three MLP seeds versus ExtraTrees; protein-macro Spearman on development proteins",
+  "secondary": [
+    "Per-seed Spearman",
+    "Protein-macro MAE",
+    "Ridge",
+    "TRAIN-only mean"
+  ],
+  "test_policy": "Do not request TEST labels in this development run; no final holdout assessment or promotion",
+  "training": "From scratch, physically bounded601 mutation features,85,377parameters; inverse-assay-size weighted MSE; TRAIN-only float64 target mean/std",
+  "data_limit": "64 ProteinGym assays, not all original MegaScale data; shared publication, no independent-lab claim",
+  "automatic_publication": false
+}

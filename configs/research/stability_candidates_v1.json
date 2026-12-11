@@ -1,0 +1,58 @@
+{
+  "schema": "minimol_stability_candidates_v1",
+  "data": "artifacts/protein_stability_v1/data",
+  "ridge": "artifacts/protein_stability_v1/run/ridge.npz",
+  "previous_report": "artifacts/protein_stability_v1/run/report.json",
+  "out": "artifacts/stability_candidates_v1/run",
+  "arms": [
+    "residual",
+    "additive"
+  ],
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "updates": 1000,
+  "batch": 2048,
+  "learning_rate": 0.001,
+  "wall_seconds": 300,
+  "rho_tolerance": 0.01,
+  "pins": {
+    "scripts/train_stability_candidates_v1.py": "0064135fd71b366e8070fe578da6bc64c6778e864118ee96e0a9d282e7e72926",
+    "src/minimol/stability_candidates.py": "39e90933289275226a1e829fb8f164f29c947f0bb6911a7472ed6abf6157a237",
+    "src/minimol/protein_stability.py": "c165e40c12ba90c8a3766eee46617e0ac1747f5ebef6615c2a4421a0a8c5d7b4",
+    "src/minimol/fluoro_model.py": "c631f9ee38354402936f674e1ff0dc2a52d8eb51b64644b21fd808742ecb78ef",
+    "src/minimol/fluoro_data.py": "caad81545057ef576e7bbfd019110aadf434c59a54d3bb7031004c4d473e169b",
+    "src/minimol/fluoro_projection.py": "781e5bd9fab7870f7ba9ae0d1bbc359a48fc5bc0f4690ed1c343c53222855940",
+    "src/minimol/lab_runtime.py": "0e671887111c0ffddc9492d2a408c46bf16fb4ad40fd0c78d2e9f90e0dba566f",
+    "src/minimol/carbon_lab.py": "931f46060719dd844afdbeea69f2f70a7bff1c17b7e9aae0ebf301885ee9fe52",
+    "src/minimol/agent_rna.py": "ef0e3d0b0376cc0a9035e60b87eadd253f07c33f61fef1d6cee405983083225a",
+    "LICENSES/Protein_Stability_v1.md": "3744dbfb621fe9156ee9f450752f7ba6e2fe35309e7ec19f2735f49d8d22eef9",
+    "artifacts/protein_stability_v1/data/prepared.json": "814d35e24ed0cdb0357bb0a0e08b77585a9d5abb88366bd78fb3b6b8a1930c76",
+    "artifacts/protein_stability_v1/data/split_lock.json": "c5cabc8258313268e350e2db25d07355f7d0fed938df9c8aedabcb24c1668988",
+    "artifacts/protein_stability_v1/run/report.json": "66cf097ce87c1d8322309bc7b1e55b43509c5ad1db927be4abc0010e056f1b8b",
+    "artifacts/protein_stability_v1/run/ridge.npz": "80c934af08a1590a15b8497854d36a9adc40d1d1a98d59a08ca9068ff95fa177",
+    "artifacts/protein_stability_v1/run/manifest.json": "fb0d1bccd5b517017cb57c9376266f8234034c3a4dc82d0d760c57af26609fca",
+    "artifacts/protein_stability_v1/data/train_features.npy": "52812d6b54a3f0b91dbb1623d2f77ce6634ec4f3b4d7e50229294626774a87de",
+    "artifacts/protein_stability_v1/data/train_targets.npy": "1002a47da89ad8723f7684c2d2e7aace33f8a673565d68e7cafcdbd32c510fba",
+    "artifacts/protein_stability_v1/data/train_assays.npy": "8869e16ba5e5dc5e5f655fffa322c899e67721a30c777e65e164e1f52498cdc6",
+    "artifacts/protein_stability_v1/data/train_rows.json": "6b72a74e54b08973e12ee1a72c71457e35944fd996af31f9630516840da567e3",
+    "artifacts/protein_stability_v1/data/validation_features.npy": "cced7e3a675733a68182a10e77a12320e33918260b84d60b43b979717b75e38c",
+    "artifacts/protein_stability_v1/data/validation_targets.npy": "92fd5abad2772ef4102e312640b00ab9a6f4599fa4afe7cb8e7533c1915c9470",
+    "artifacts/protein_stability_v1/data/validation_assays.npy": "78c925e39deccbd6b700dc64d85791e8f99aca6b325113f6c0cea91e172caeec",
+    "artifacts/protein_stability_v1/data/validation_rows.json": "2cf59f3505ae94ab32c4b7eb32ede4efdda0715aa6d4dc733a072c23a65d639a"
+  },
+  "primary": "Lowest protein-macro validation MAE among two neural means, only if lower than frozen Ridge and Spearman>=Ridge-0.01; otherwise no candidate advances",
+  "secondary": [
+    "Per-seed results",
+    "Single versus double substitutions",
+    "Per-protein bias and rank",
+    "Existing standalone MLP mean"
+  ],
+  "matched_budget": "Same TRAIN/VAL,seeds,updates,batch,optimizer,assay weights and MSE as prior pilot. Residual changes initialization and target normalization; additive changes features,capacity,centering and inductive bias. Not a causal one-factor architecture ablation.",
+  "test_policy": "No raw shards or TEST targets accessed; no TEST assessment or automatic promotion",
+  "weights_license": "Apache-2.0 for eligible own weights",
+  "source_notice": "LICENSES/Protein_Stability_v1.md",
+  "automatic_publication": false
+}

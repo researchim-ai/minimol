@@ -1,0 +1,8 @@
+{
+  "schema": "minimol_stability_execution_amendment_v2",
+  "base_protocol_sha256": "260b0f24322f3edda081ee48c0f50935297485b172948fca9eec4c6b5a172fcf",
+  "runner_sha256": "87fa5eb7a4f16a28603b04e6300fa4a5b9d1d0fbbeaaff70f160d65e3557f375",
+  "out": "artifacts/protein_stability_v1/run_v2",
+  "change": "Only append completion.json instead of overwriting exclusive status.json; identical data, loss, seeds, updates, controls and endpoint",
+  "executed": false
+}

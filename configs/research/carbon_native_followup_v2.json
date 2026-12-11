@@ -1,0 +1,34 @@
+{
+  "schema": "minimol_carbon_native_followup_v1",
+  "status": "GPU_VISIBILITY_RESOLVED_LONG_CONTEXT_AND_SAME_DEVICE_CONTROLS_COMPLETE",
+  "completed": [
+    "eight bacterial validation windows: domain-mismatched Carbon-A diagnostic",
+    "eight nuclear yeast midpoint windows from author eval/seen example: short-context diagnostic",
+    "host GPU visibility verified; GPU0 used, GPU1 untouched",
+    "same8yeast cores: Carbon-A98kb head and native1024bp compact comparison",
+    "same-GPU short controls separate context from CPU/CUDA effects"
+  ],
+  "evidence": "artifacts/gpu_long_context_07dec/execution_report.json",
+  "next": [
+    {
+      "id": "carbon-a-native-pipeline",
+      "requires": "host-capable CUDA execution on an admitted free GPU and separately frozen wall/memory budget",
+      "task": "native98kb head check complete; now full gene/exon decoder on same author reference, then broader frozen assemblies"
+    },
+    {
+      "id": "broader-matched-comparison",
+      "task": "freeze more assemblies/organisms and input contexts before fitting; document pretraining overlap; separate adapted matched-training track from frozen transfer"
+    },
+    {
+      "id": "carbon-x-native-tasks",
+      "task": "fixed DNA question schemas and prompts on source-backed variant/sequence tasks; score generation and conditional options separately; retain all failures"
+    },
+    {
+      "id": "external-agent-track",
+      "task": "supervised independent agent runs of the14artifact tasks with transcripts and usage receipts; Carbon-A alone is not a chat/coding agent"
+    }
+  ],
+  "new_training_this_stage": false,
+  "scored_cohorts_for_hpo": false,
+  "automatic_publication": false
+}

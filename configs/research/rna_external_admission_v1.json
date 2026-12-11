@@ -1,0 +1,103 @@
+{
+  "schema": "minimol_rna_external_admission_v1",
+  "minimum_groups": 200,
+  "sources": [
+    {
+      "id": "rna.persistseq2022",
+      "kind": "persist",
+      "file": "data/raw/rna_external_v1/mrl-hl-lbkwk.parquet",
+      "sha256": "770254c1d84e9479aee1ef43780dd0cb4036358f855505d1822211d3d72e2982",
+      "endpoint": "mean_ribosome_load",
+      "lineage": [
+        "Leppek2022_GSE173083"
+      ],
+      "context": {
+        "cell": "not_resolved_from_redistributed_card",
+        "reporter": "heterogeneous_construct_CDS",
+        "chemistry": "not_resolved_from_redistributed_card",
+        "leader": "endogenous_or_designed_full_mRNA"
+      },
+      "complete_utr_prefix_verified": false,
+      "public_label_preview_seen": true
+    },
+    {
+      "id": "rna.sugimoto2022",
+      "kind": "sugimoto",
+      "file": "data/raw/rna_external_v1/mrl-sugimoto.parquet",
+      "sha256": "20cbcdb5104bd950e84973a69f003e28a1bf67dc43f36687621d7263b533e1ec",
+      "endpoint": "mean_ribosome_load",
+      "lineage": [
+        "Sugimoto2022_s41594_022_00819_2"
+      ],
+      "context": {
+        "cell": "human_kidney_cancer",
+        "reporter": "endogenous_transcripts",
+        "chemistry": "not_resolved_from_redistributed_card",
+        "leader": "endogenous_or_designed_full_mRNA"
+      },
+      "complete_utr_prefix_verified": false,
+      "public_label_preview_seen": true
+    }
+  ],
+  "pins": {
+    "src/minimol/rna_cohort.py": "c7797c992f4ef1dd52234090e4d6c50a0033e3e7dd940aec3323267db014ce52",
+    "src/minimol/rna_castillo_inference.py": "a74a8f8998bfeab6a678990b2b065b144327bd69e7a2e462837153ae91863998",
+    "LICENSES/RNA_External_2022_Source_Review_v1.md": "be2c8b93a7ae61f67a4f20178e2a6c1cb59d14a418556e4e7e311ae95b2d5e46",
+    "data/raw/rna_external_v1/report.json": "286b0db47e6b3b9825cd6ab53f0855b57a03d583ae187bbf0da96be8d4766315",
+    "artifacts/rna_independent_v1/primary_metadata/mrl-hl-lbkwk.json": "9d3b3b54247b9f55dd739ca417938ea3398fd59e85ba7a4df07e51f51a8e999d",
+    "artifacts/rna_independent_v1/primary_metadata/mrl-hl-lbkwk.md": "0e5783319a6f04b9facef8d6dd67f8cf4527f11607af11820b420052eaacfff8",
+    "data/raw/rna_external_v1/mrl-hl-lbkwk.parquet": "770254c1d84e9479aee1ef43780dd0cb4036358f855505d1822211d3d72e2982",
+    "artifacts/rna_independent_v1/primary_metadata/mrl-sugimoto.json": "d2727158f26e487cfa1b1704a002b3ce2604284d6d880f8609b18d97b0f5f614",
+    "artifacts/rna_independent_v1/primary_metadata/mrl-sugimoto.md": "eb79f0c68c398dca7caaf1a6cf0fc260e2c7bd8dd66a59d300be0a729fd0f3b1",
+    "data/raw/rna_external_v1/mrl-sugimoto.parquet": "20cbcdb5104bd950e84973a69f003e28a1bf67dc43f36687621d7263b533e1ec",
+    "artifacts/rna_castillo_continue_v1/seed11_agent_run/model/model.pt": "a25af019e0e9c6c0546dfa4ef5766f597df71c3d0bc2e1a61ab73b0477aeb19d",
+    "artifacts/rna_castillo_continue_v1/seed11_agent_run/model/normalization.json": "8d91688faeebda67774006c69507f66f94db9e7635cdc3066389aced746eae7d",
+    "artifacts/rna_castillo_continue_v1/seed29_agent_run/model/model.pt": "07c9fff57a1e53271f1d1c2109719bd026326b4dee73d17d4e56cf53245c0537",
+    "artifacts/rna_castillo_continue_v1/seed29_agent_run/model/normalization.json": "8d91688faeebda67774006c69507f66f94db9e7635cdc3066389aced746eae7d",
+    "artifacts/rna_castillo_continue_v1/seed47_agent_run/model/model.pt": "b697ef1aef80791b6c0b161bafab78bd7b6ffd65aaf2c7bc4d46dd0c193aac93",
+    "artifacts/rna_castillo_continue_v1/seed47_agent_run/model/normalization.json": "8d91688faeebda67774006c69507f66f94db9e7635cdc3066389aced746eae7d",
+    "artifacts/rna_castillo_train_v1/reference475k_seed11_chunk0/model/model.pt": "4193ae9e0493e460f7bb12538a104fa288ffca35e1d2ed73ff4e2c2fa16260fb",
+    "artifacts/rna_castillo_train_v1/reference475k_seed11_chunk0/model/normalization.json": "8d91688faeebda67774006c69507f66f94db9e7635cdc3066389aced746eae7d",
+    "artifacts/rna_castillo_train_v1/reference475k_seed29_chunk0/model/model.pt": "e90a00119e6f73fcb9ff215f91ec7112a0f5fa0b74c216cc1be0be7e78d37ac2",
+    "artifacts/rna_castillo_train_v1/reference475k_seed29_chunk0/model/normalization.json": "8d91688faeebda67774006c69507f66f94db9e7635cdc3066389aced746eae7d",
+    "artifacts/rna_castillo_train_v1/reference475k_seed47_chunk0/model/model.pt": "0282fd3a133c581b98d78361e4f04e05521668069b69111db4bff452dd28d169",
+    "artifacts/rna_castillo_train_v1/reference475k_seed47_chunk0/model/normalization.json": "8d91688faeebda67774006c69507f66f94db9e7635cdc3066389aced746eae7d"
+  },
+  "frozen_models": [
+    {
+      "family": "gated37k",
+      "run": "artifacts/rna_castillo_continue_v1/seed11_agent_run/model",
+      "seed": 11
+    },
+    {
+      "family": "gated37k",
+      "run": "artifacts/rna_castillo_continue_v1/seed29_agent_run/model",
+      "seed": 29
+    },
+    {
+      "family": "gated37k",
+      "run": "artifacts/rna_castillo_continue_v1/seed47_agent_run/model",
+      "seed": 47
+    },
+    {
+      "family": "reference475k",
+      "run": "artifacts/rna_castillo_train_v1/reference475k_seed11_chunk0/model",
+      "seed": 11
+    },
+    {
+      "family": "reference475k",
+      "run": "artifacts/rna_castillo_train_v1/reference475k_seed29_chunk0/model",
+      "seed": 29
+    },
+    {
+      "family": "reference475k",
+      "run": "artifacts/rna_castillo_train_v1/reference475k_seed47_chunk0/model",
+      "seed": 47
+    }
+  ],
+  "primary_if_future_admitted": "fixed3seed mean per family; raw-MRL MAE only for exact supported context; paired group bootstrap2000, no calibration or fitting",
+  "prediction_before_target_decoding": true,
+  "public_viewer_exposure_disclosed": true,
+  "automatic_training": false,
+  "automatic_publication": false
+}

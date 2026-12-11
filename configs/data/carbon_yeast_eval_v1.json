@@ -1,0 +1,36 @@
+{
+  "schema": "minimol_data_access_v1",
+  "sources": [
+    {
+      "id": "carbon.yeast_eval_seen",
+      "title": "Carbon-A documented RefSeq yeast evaluation example",
+      "domain": "sequence",
+      "version": "GCF_000146045.2",
+      "source_url": "https://huggingface.co/HuggingFaceBio/Carbon-A-1.2B",
+      "citation": "Saccharomyces cerevisiae S288C RefSeq GCF_000146045.2; NCBI reference genome and CDS annotation via Carbon-A documented eval/seen bucket",
+      "terms": {
+        "license": "Dataset-specific license not stated in model README; do not extend model Apache-2.0 to NCBI reference files",
+        "recorded_status": "LOCAL_BENCHMARK_SNAPSHOT_NO_DATA_REDISTRIBUTION",
+        "evidence": "data/raw/carbon_yeast_eval_v1/download.json; local model README benchmark example"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/carbon_yeast_eval_v1/GCF_000146045.2_R64_genomic.fna",
+          "role": "raw_sequence",
+          "sha256": "fe42735d3e6242f8c40b457a232940e34ef15eb4502717e54a34ed118face4c1",
+          "bytes": 12310392,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/eval/seen/GCF_000146045.2/GCF_000146045.2_R64_genomic.fna"
+        },
+        {
+          "key": "file2",
+          "path": "data/raw/carbon_yeast_eval_v1/genomic.gff",
+          "role": "reference_annotation",
+          "sha256": "b96a0c177bad15c7d81147178aab28a4ba8535e5ebdca0d7ac04604321645abc",
+          "bytes": 12437498,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/eval/seen/GCF_000146045.2/genomic.gff"
+        }
+      ]
+    }
+  ]
+}

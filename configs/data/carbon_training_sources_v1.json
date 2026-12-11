@@ -1,0 +1,67 @@
+{
+  "schema": "minimol_data_access_v1",
+  "sources": [
+    {
+      "id": "carbon_a.fungi_train",
+      "title": "Carbon-A signed two-strand fungal CDS training windows",
+      "domain": "sequence",
+      "version": "bucket-metadata-snapshot-2026-12-07",
+      "source_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data",
+      "citation": "HuggingFaceBio Carbon-A training corpus; RefSeq-derived strand-specific CDS windows",
+      "terms": {
+        "license": "Apache-2.0 publisher dataset declaration",
+        "recorded_status": "PUBLISHER_TERMS_RECORDED_TRAIN_PILOT",
+        "evidence": "LICENSES/Carbon_Training_Data_v1.md; data/raw/carbon_training_catalog_v1/carbon_a_README.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/carbon_training_pilot_v1/carbon_a_fungi.parquet",
+          "role": "train",
+          "sha256": "25e56e6f10b562b09618fe0010e026a52c3c32568a14558240433391f5199911",
+          "bytes": 138529139,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/train/fungi/seq_fungi_part34_sub4.parquet"
+        },
+        {
+          "key": "card",
+          "path": "data/raw/carbon_training_catalog_v1/carbon_a_README.md",
+          "role": "metadata",
+          "sha256": "8ab6daa8e11c2c2baa0a2257c90e7be2df7de563ec6188badde927665774ba9e",
+          "bytes": 3048,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/README.md"
+        }
+      ]
+    },
+    {
+      "id": "carbon_x.finedna_sequence_analysis",
+      "title": "FineDNA Carbon-X sequence-analysis SFT training conversations",
+      "domain": "sequence",
+      "version": "e918c3649ffc614684d10e46e1eb5ba41170e7f9",
+      "source_url": "https://huggingface.co/datasets/HuggingFaceBio/FineDNA",
+      "citation": "Ben Allal et al., FineDNA,2026; HuggingFaceBio Carbon-X training corpus",
+      "terms": {
+        "license": "Apache-2.0 publisher dataset declaration; third-party mid-training sources retain their original terms",
+        "recorded_status": "PUBLISHER_TERMS_RECORDED_TRAIN_PILOT",
+        "evidence": "LICENSES/Carbon_Training_Data_v1.md; data/raw/carbon_training_catalog_v1/finedna_README.md"
+      },
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/carbon_training_pilot_v1/finedna_sequence_analysis.parquet",
+          "role": "train",
+          "sha256": "9647f4f4b369cea2521f6528ad1799b2294c4bc2e061b763ca3f91365583f041",
+          "bytes": 35922821,
+          "download_url": "https://huggingface.co/datasets/HuggingFaceBio/FineDNA/resolve/e918c3649ffc614684d10e46e1eb5ba41170e7f9/sft/sequence_analysis/train-00000-of-00001.parquet"
+        },
+        {
+          "key": "card",
+          "path": "data/raw/carbon_training_catalog_v1/finedna_README.md",
+          "role": "metadata",
+          "sha256": "a7cf5f42f5cc1474e9448996e2e610b04606d4c330b16d2d871cc4f5d0f822dd",
+          "bytes": 20842,
+          "download_url": "https://huggingface.co/datasets/HuggingFaceBio/FineDNA/resolve/e918c3649ffc614684d10e46e1eb5ba41170e7f9/README.md"
+        }
+      ]
+    }
+  ]
+}

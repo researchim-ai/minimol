@@ -1,0 +1,29 @@
+{
+  "schema": "minimol_data_access_v1",
+  "sources": [
+    {
+      "id": "protein.megascale_curated_v1",
+      "title": "MegaScale curated stability dataset3",
+      "domain": "protein",
+      "version": "f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508",
+      "source_url": "https://huggingface.co/datasets/RosettaCommons/MegaScale",
+      "citation": "Tsuboyama et al.Nature620,434\u2013444(2023),doi10.1038/s41586-023-06328-6",
+      "terms": {
+        "license": "CC-BY-4.0",
+        "recorded_status": "SOURCE_TERMS_RECORDED",
+        "evidence": "LICENSES/MegaScale_Expansion_v1.md"
+      },
+      "upstream_split": "train (storage label only; own reference roles frozen separately)",
+      "assets": [
+        {
+          "key": "dataset3",
+          "path": "data/raw/megascale_expansion_v1/dataset3.parquet",
+          "role": "curated_mixed_storage_only_not_training_split",
+          "bytes": 233585731,
+          "sha256": "02b805b7cecb2d895dabf249d9699745a6bd1161981c422302b7062267cbe14d",
+          "download_url": "https://huggingface.co/datasets/RosettaCommons/MegaScale/resolve/f27fb1f61a7e835a1c05aa7fd3c2ea9fbbdf8508/dataset3/data/train-00000-of-00001.parquet"
+        }
+      ]
+    }
+  ]
+}

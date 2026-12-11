@@ -1,0 +1,56 @@
+{
+  "schema": "minimol_own_series_registry_v2",
+  "core_directory": "core",
+  "extras": {
+    "solv-single": {
+      "family": "solv",
+      "directory": "models/solv-single",
+      "active_parameters": 381634,
+      "task_id": "aqsoldb-aqueous-logs",
+      "units": "log10(mol/L)",
+      "scientific_status": "ARCHIVED_COHORT_PRIMARY_GAIN",
+      "limitations": "Mixed-source AqSolDB; no fixed pH/temperature or general solvent claim; fixed TRAIN-median invalid fallback"
+    },
+    "solv-ensemble": {
+      "family": "solv",
+      "directory": "models/solv-ensemble",
+      "active_parameters": 1144902,
+      "task_id": "aqsoldb-aqueous-logs",
+      "units": "log10(mol/L)",
+      "scientific_status": "ARCHIVED_COHORT_PRIMARY_GAIN",
+      "limitations": "Mixed-source AqSolDB; no fixed pH/temperature or general solvent claim; fixed TRAIN-median invalid fallback"
+    },
+    "bbb-single": {
+      "family": "bbb",
+      "directory": "models/bbb-single",
+      "active_parameters": 1175491,
+      "task_id": "b3db-joint-bbb-logbb",
+      "units": {
+        "probability": "BBB+ source label",
+        "logbb": "source logBB"
+      },
+      "scientific_status": "NO_CONFIRMED_PRIMARY_GAIN",
+      "limitations": "Optional unconfirmed research screen; no confirmed primary gain or clinical permeability claim; invalid structures return null outputs"
+    },
+    "gb1-single": {
+      "family": "gb1",
+      "directory": "models/gb1-single",
+      "active_parameters": 19073,
+      "task_id": "gb1-wu2016-four-site",
+      "units": "ProteinGym_DMS_score",
+      "scientific_status": "ARCHIVED_RANK_GAIN",
+      "limitations": "Measured Wu2016 GB1 four-site assay only; no other-protein or pathogenicity prediction; consumed test cannot drive HPO"
+    },
+    "gb1-ensemble": {
+      "family": "gb1",
+      "directory": "models/gb1-ensemble",
+      "active_parameters": 57219,
+      "task_id": "gb1-wu2016-four-site",
+      "units": "ProteinGym_DMS_score",
+      "scientific_status": "ARCHIVED_RANK_GAIN",
+      "limitations": "Measured Wu2016 GB1 four-site assay only; no other-protein or pathogenicity prediction; consumed test cannot drive HPO"
+    }
+  },
+  "carbon_required": false,
+  "note": "Six families,12task contracts,23profiles. Joint BBB profile returns probability and logBB; optional unconfirmed research screen, not release superiority. No new training."
+}

@@ -1,0 +1,241 @@
+{
+  "schema_version": "minimol_research_session_v1",
+  "title": "RNA stability: dataset index -> byte verification -> both-species native inference -> golden prediction replay",
+  "wall_budget_seconds": 900,
+  "max_attempts_per_job": 2,
+  "jobs": [
+    {
+      "id": "catalog",
+      "request": {
+        "operation": "dataset.index",
+        "parameters": {},
+        "wall_seconds": 30
+      },
+      "depends_on": [],
+      "bindings": {}
+    },
+    {
+      "id": "available",
+      "request": {
+        "operation": "dataset.available",
+        "parameters": {},
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "catalog"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "human_source",
+      "request": {
+        "operation": "dataset.show",
+        "parameters": {
+          "source": "rna.saluki2022.human"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "catalog"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "human_fetch",
+      "request": {
+        "operation": "dataset.fetch",
+        "parameters": {
+          "source": "rna.saluki2022.human",
+          "asset": "file1"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "human_source"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "human_verify",
+      "request": {
+        "operation": "dataset.verify",
+        "parameters": {
+          "source": "rna.saluki2022.human"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "human_fetch"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "mouse_source",
+      "request": {
+        "operation": "dataset.show",
+        "parameters": {
+          "source": "rna.saluki2022.mouse"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "catalog"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "mouse_verify",
+      "request": {
+        "operation": "dataset.verify",
+        "parameters": {
+          "source": "rna.saluki2022.mouse"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "mouse_source"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "inspect",
+      "request": {
+        "operation": "rna.native.inspect",
+        "parameters": {
+          "bundle": "artifacts/rna_multitask_v1/package/bundle"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [],
+      "bindings": {}
+    },
+    {
+      "id": "human_single",
+      "request": {
+        "operation": "rna.stability.single.predict",
+        "parameters": {
+          "bundle": "artifacts/rna_multitask_v1/package/bundle",
+          "input": "artifacts/rna_multitask_v1/package/input0.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "inspect",
+        "human_verify"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "human_single_replay",
+      "request": {
+        "operation": "rna.native.replay",
+        "parameters": {
+          "reference": "artifacts/rna_multitask_v1/package/expected0_seed11.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "human_single"
+      ],
+      "bindings": {
+        "predictions": "human_single"
+      }
+    },
+    {
+      "id": "human_ensemble",
+      "request": {
+        "operation": "rna.stability.ensemble.predict",
+        "parameters": {
+          "bundle": "artifacts/rna_multitask_v1/package/bundle",
+          "input": "artifacts/rna_multitask_v1/package/input0.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "inspect",
+        "human_verify"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "human_ensemble_replay",
+      "request": {
+        "operation": "rna.native.replay",
+        "parameters": {
+          "reference": "artifacts/rna_multitask_v1/package/expected0_ensemble.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "human_ensemble"
+      ],
+      "bindings": {
+        "predictions": "human_ensemble"
+      }
+    },
+    {
+      "id": "mouse_single",
+      "request": {
+        "operation": "rna.stability.single.predict",
+        "parameters": {
+          "bundle": "artifacts/rna_multitask_v1/package/bundle",
+          "input": "artifacts/rna_multitask_v1/package/input1.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "inspect",
+        "mouse_verify"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "mouse_single_replay",
+      "request": {
+        "operation": "rna.native.replay",
+        "parameters": {
+          "reference": "artifacts/rna_multitask_v1/package/expected1_seed11.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "mouse_single"
+      ],
+      "bindings": {
+        "predictions": "mouse_single"
+      }
+    },
+    {
+      "id": "mouse_ensemble",
+      "request": {
+        "operation": "rna.stability.ensemble.predict",
+        "parameters": {
+          "bundle": "artifacts/rna_multitask_v1/package/bundle",
+          "input": "artifacts/rna_multitask_v1/package/input1.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "inspect",
+        "mouse_verify"
+      ],
+      "bindings": {}
+    },
+    {
+      "id": "mouse_ensemble_replay",
+      "request": {
+        "operation": "rna.native.replay",
+        "parameters": {
+          "reference": "artifacts/rna_multitask_v1/package/expected1_ensemble.json"
+        },
+        "wall_seconds": 30
+      },
+      "depends_on": [
+        "mouse_ensemble"
+      ],
+      "bindings": {
+        "predictions": "mouse_ensemble"
+      }
+    }
+  ]
+}

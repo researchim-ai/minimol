@@ -1,0 +1,31 @@
+{
+  "schema": "minimol_gene_multigenus_training_v2",
+  "data": "artifacts/gene_multigenus_v2/data",
+  "data_report_sha256": "e3a1472ae946b7f897f240513fbc683ae414dfa32066d282941a4da14fe58659",
+  "parent": "artifacts/gene_warmup_v1/followup",
+  "parent_checkpoint_sha256": "76ab89d305fa6c6ccbcd38e1bc24456164bd5f5267e3935b858e82fb5acb35b6",
+  "seed": 23,
+  "lr": 0.0002,
+  "max_steps": 300,
+  "eval_every": 24,
+  "wall_cap_seconds": 360,
+  "minimum_free_bytes": 13958643712,
+  "batch_by_length": {
+    "16384": 32,
+    "32768": 16
+  },
+  "code_sha256": {
+    "scripts/acquire_gene_multigenus_v2.py": "3fa1c12d26f96c80d443213b06826593bc92c8dce4b3039d617feede04cca6e0",
+    "scripts/prepare_gene_multigenus_v2.py": "8dbcf2d891b5161c5558c0d092b37f770162f8bf6178f9ce8776e0174f9f1ded",
+    "scripts/train_gene_multigenus_v2.py": "57c65cfd4e338e22e77d40280ea4d4ba8390c95920269f0d634f710d2f4ded95",
+    "scripts/prepare_gene_warmup_v1.py": "242aa913f4217c8b02362c79090610bd31292a5075f8e58ab885db247965b047",
+    "scripts/train_gene_warmup_v1.py": "714941a75148fd3783069dea3c834a1711a3e25c3e46fa3de7aceb26063b5959",
+    "src/minimol/gene_warmup_model.py": "e920d161d1b6a6d3737ca35d0ca9b47ff2a52aef600cc2cf5d3ab9d5f28a5d19",
+    "src/minimol/carbon_training_data.py": "b9a7668902241fa6ddcea2f91e9ff20e4f4dcd69d8c878168d71075190b73dec",
+    "tests/unit/test_gene_multigenus.py": "e85e47b93d4481fa9ba52b1ee10dda26f057f34c377cb9d935ef099f19c1c60a"
+  },
+  "criterion": "maximum development 16kb macro-F1 at0.5; tie lowerBrier; retain parent if no improvement",
+  "secondary": "32kb context on identical 16kb cores; not checkpoint selection",
+  "independent_test": false,
+  "previous_attempt": "artifacts/gene_multigenus_v2/run/failure.json; progress writer bug, retained; restart from unchanged v1 parent"
+}

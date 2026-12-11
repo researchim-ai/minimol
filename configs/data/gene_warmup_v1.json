@@ -1,0 +1,29 @@
+{
+  "schema": "minimol_data_access_v1",
+  "sources": [
+    {
+      "id": "carbon_a.coccidioides_development",
+      "title": "Carbon-A TRAIN shard reserved for compact pilot development, Coccidioides",
+      "domain": "sequence",
+      "version": "23b5f71b1e43596a41c3b942fdd502a7963fa37167ce3021b9cf73f52c46b21b",
+      "source_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data",
+      "citation": "HuggingFaceBio Carbon-A RefSeq-derived training corpus",
+      "terms": {
+        "license": "Apache-2.0 publisher training bucket declaration",
+        "recorded_status": "PUBLISHER_TERMS_RECORDED_DEVELOPMENT_SOURCE",
+        "evidence": "LICENSES/Carbon_Training_Data_v1.md"
+      },
+      "upstream_split": "train",
+      "assets": [
+        {
+          "key": "file1",
+          "path": "data/raw/gene_warmup_v1/validation_source.parquet",
+          "role": "development_validation",
+          "sha256": "2dac5a6ac993c366f4fab48d947ac03a5e264fb3d095ff14579b14c5c7f3b6e2",
+          "bytes": 145341547,
+          "download_url": "https://huggingface.co/buckets/HuggingFaceBio/Carbon-A-training-data/resolve/train/fungi/seq_fungi_part14_sub9.parquet"
+        }
+      ]
+    }
+  ]
+}

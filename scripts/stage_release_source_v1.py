@@ -48,6 +48,7 @@ def build(out):
     top = {
         "README.md",
         "README.ru.md",
+        "DATASETS.md",
         "pyproject.toml",
         "LICENSE",
         "LICENSE-WEIGHTS",

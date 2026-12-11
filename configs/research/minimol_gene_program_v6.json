@@ -1,0 +1,435 @@
+{
+  "schema": "minimol_gene_program_v1",
+  "status": "TWO_GENUS_DEVELOPMENT_FIT_COMPLETED_LIMITED_TRANSFER_STRUCTURED_GENE_MODEL_PENDING",
+  "purpose": "Own compact eukaryotic gene models; genuine quality-win goal against Carbon-A within declared scope, no guaranteed improvement",
+  "current_baseline": "artifacts/carbon_gene_pipeline_v2/assessment/report.json",
+  "first_scope": "fungal CDS warmup from published Carbon-A TRAIN windows; original RefSeq/GFF assembly mappings required for structured targets",
+  "initial_parameter_cap": 5000000,
+  "conditional_size_targets": [
+    1000000,
+    20000000
+  ],
+  "initial_training_wall_cap_seconds": 1200,
+  "training_automatic_now": false,
+  "holdout_reuse_for_tuning": false,
+  "actor_or_reinforce_required": false,
+  "automatic_publication": false,
+  "stages": [
+    {
+      "id": "gene-data-contract",
+      "depends_on": [],
+      "acceptance": [
+        "Exact source URLs/paths/revisions/terms for a bounded fungal dataset; declare isoform/partial/pseudogene/phase/noncanonical policies and count all exclusions.",
+        "TRAIN/VAL/reserved assembly/species grouping plus input/homology overlap audit; no scored yeast diagnostic reused as blind test.",
+        "Use actual published Carbon-A Parquet format: signed raw strand labels retained and nonzero binary mapping checked; union masks are not transcript-phase targets."
+      ],
+      "status": "MYCENA_ASSEMBLY_REFERENCE_VERIFIED_TRAIN_MAPPING_AND_HOMOLOGY_PENDING"
+    },
+    {
+      "id": "gene-structured-targets",
+      "depends_on": [
+        "gene-data-contract"
+      ],
+      "acceptance": [
+        "Generate strand-aware7state phase labels and4boundary targets only from reference annotations.",
+        "Coordinate/strand/phase roundtrips and interrupted exon fixtures pass; no reference-dependent inference inputs."
+      ],
+      "status": "LOCAL_CDS_PHASE_DEVELOPMENT_EXPORTED_STRUCTURED_TRAIN_TARGETS_PENDING"
+    },
+    {
+      "id": "gene-compact-architecture",
+      "depends_on": [
+        "gene-structured-targets"
+      ],
+      "acceptance": [
+        "Implement local base encoder+coarse long-context branch and separate state/boundary heads, at most5M measured parameters.",
+        "Native16\u201398kb context contracts, per-position local normalization, exact coordinate alignment and inference export parity; do not register an untrained model as ready."
+      ],
+      "status": "BINARY_ARCHITECTURE_IMPLEMENTED_STRUCTURED_OUTPUTS_PENDING"
+    },
+    {
+      "id": "gene-own-decoder",
+      "depends_on": [
+        "gene-structured-targets"
+      ],
+      "acceptance": [
+        "Implement own frame/start-stop/splice grammar and Viterbi; independent exact small-sequence brute-force checks.",
+        "Own pipeline has no required Carbon-A learned decoder/confidence weights; any borrowed code/notices explicit."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "gene-fixed-training-backend",
+      "depends_on": [
+        "gene-compact-architecture",
+        "gene-own-decoder"
+      ],
+      "acceptance": [
+        "TRAIN-only objectives/normalization/sampling, validation-only checkpoint selection; supervised baseline before structured-loss ablation.",
+        "Bounded native-GPU profile, then one20minute initial screen; no implicit training launched by this plan."
+      ],
+      "status": "BINARY_TWO_COHORT_TRAIN_GRAD_ACCUM_BEST_LAST_EXECUTED"
+    },
+    {
+      "id": "gene-matched-development",
+      "depends_on": [
+        "gene-fixed-training-backend"
+      ],
+      "acceptance": [
+        "Evaluate our complete pipeline and frozen native Carbon-A on identical complete VAL assemblies with matched labels and output conventions.",
+        "Gene/exon/boundary/base metrics plus confidence-free counts; distinguish pretrained transfer from matched-data adaptation."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "gene-independent-assessment",
+      "depends_on": [
+        "gene-matched-development"
+      ],
+      "acceptance": [
+        "Freeze a reserved source-backed cohort and all weights/thresholds/decoders before final scoring.",
+        "Primary proposed target:positive macro gene-F1 delta with paired genome-level uncertainty; noninferiority bounds for other metrics fixed before fitting; no superiority from consumed yeast examples."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "gene-confirmation-and-package",
+      "depends_on": [
+        "gene-independent-assessment"
+      ],
+      "acceptance": [
+        "Only after promising development:three predeclared seed confirmation within explicit remaining budget.",
+        "Own model/runtime/cards/provenance, actual parameter/time/memory, source notices, Apache2ownweights only when provenance supports it; public upload separate."
+      ],
+      "status": "NOT_IMPLEMENTED"
+    }
+  ],
+  "evidence_done": [
+    "whole yeast chromosome-I native Carbon-A pipeline",
+    "compact native1024bp tiling with same author decoder as negative hybrid",
+    "both default and all-gene threshold scoring, warning retained",
+    "independent nucleotide count replay",
+    "published Carbon-A TRAIN fungal shard downloaded and verified:3176windows",
+    "FineDNA pinned sequence-analysis TRAIN shard downloaded and verified:7561dialogs",
+    "bounded32window raw/binary CDS export and128conversation SFT export preserving371assistantturns/templatekwargs",
+    "actual3.5Mparameter from-scratch binaryCDS candidate,seed11",
+    "genus-separated Histoplasma512TR to Coccidioides32VAL; exact overlap checks,not strict homology",
+    "profiled batches8/16/32/64; initial10epochs+bounded80epoch followup,316.47seconds total",
+    "native Carbon-A98kb reference and negative compact98kb extrapolation recorded",
+    "selected-checkpoint replay exact; safetensors all tensors exact; CPU smoke"
+  ],
+  "not_completed": [
+    "own eukaryotic gene training data/targets",
+    "new trainable structured architecture and own gene decoder",
+    "independent or matched-training superiority",
+    "contig-to-assembly mapping and cross-source overlap audit for packed training windows"
+  ],
+  "training_data_index": "configs/data/carbon_training_sources_v1.json",
+  "training_data_plan": "configs/data/carbon_training_plan_v1.json",
+  "trained_research_candidate": {
+    "parameters": 3855006,
+    "bundle": "artifacts/gene_multicohort_v5/bundle",
+    "development_macro_genus_f1": 0.5265669864076413,
+    "development_cohorts": {
+      "coccidioides": {
+        "macro_f1": 0.7100281405457365,
+        "macro_brier": 0.09175160986426525,
+        "strand_f1": [
+          0.7368522786409932,
+          0.6832040024504799
+        ],
+        "strand_brier": [
+          0.09793699511939534,
+          0.08556622460913516
+        ],
+        "known_bases_per_strand": 507904,
+        "counts": [
+          [
+            99114,
+            36823,
+            33969,
+            337998
+          ],
+          [
+            66913,
+            23877,
+            38177,
+            378937
+          ]
+        ]
+      },
+      "mycena": {
+        "macro_f1": 0.34310583226954616,
+        "macro_brier": 0.15475853834143294,
+        "strand_f1": [
+          0.3195151076123804,
+          0.36669655692671194
+        ],
+        "strand_brier": [
+          0.17839123792963169,
+          0.13112583875323416
+        ],
+        "known_bases_per_strand": 507904,
+        "counts": [
+          [
+            28229,
+            109887,
+            10354,
+            359434
+          ],
+          [
+            25763,
+            62918,
+            26070,
+            393153
+          ]
+        ]
+      }
+    },
+    "secondary32": {
+      "coccidioides": {
+        "native32": {
+          "macro_f1": 0.7218828843634408,
+          "macro_brier": 0.0893432014047928,
+          "strand_f1": [
+            0.7497370282886437,
+            0.6940287404382378
+          ],
+          "strand_brier": [
+            0.09461037246029791,
+            0.08407603034928768
+          ],
+          "known_bases_per_strand": 507904,
+          "counts": [
+            [
+              100142,
+              33914,
+              32941,
+              340907
+            ],
+            [
+              67639,
+              22188,
+              37451,
+              380626
+            ]
+          ]
+        },
+        "rc_average32": {
+          "macro_f1": 0.7350455832245401,
+          "macro_brier": 0.08668409914079997,
+          "strand_f1": [
+            0.7501528314028314,
+            0.7199383350462487
+          ],
+          "strand_brier": [
+            0.09125747369683125,
+            0.08211072458476867
+          ],
+          "known_bases_per_strand": 507904,
+          "counts": [
+            [
+              93259,
+              22298,
+              39824,
+              352523
+            ],
+            [
+              72852,
+              24442,
+              32238,
+              378372
+            ]
+          ]
+        }
+      },
+      "mycena": {
+        "native32": {
+          "macro_f1": 0.35761555174012144,
+          "macro_brier": 0.15326555420344387,
+          "strand_f1": [
+            0.3251252755509638,
+            0.39010582792927906
+          ],
+          "strand_brier": [
+            0.17918624340749165,
+            0.1273448649993961
+          ],
+          "known_bases_per_strand": 507904,
+          "counts": [
+            [
+              29424,
+              112994,
+              9159,
+              356327
+            ],
+            [
+              27702,
+              62488,
+              24131,
+              393583
+            ]
+          ]
+        },
+        "rc_average32": {
+          "macro_f1": 0.3517285713191093,
+          "macro_brier": 0.14520575916152473,
+          "strand_f1": [
+            0.32669744810537193,
+            0.3767596945328466
+          ],
+          "strand_brier": [
+            0.14583598692202795,
+            0.1445755314010215
+          ],
+          "known_bases_per_strand": 507904,
+          "counts": [
+            [
+              24977,
+              89346,
+              13606,
+              379975
+            ],
+            [
+              29774,
+              76446,
+              22059,
+              379625
+            ]
+          ]
+        }
+      }
+    },
+    "independent_test": false,
+    "full_gene_model": false,
+    "public_release": false,
+    "mycena_native_brier_worsened": true,
+    "last_checkpoint_saved": true,
+    "optimizer_resume_state_saved": false
+  },
+  "evidence": "artifacts/gene_warmup_v1/execution_report.json",
+  "next_priorities": [
+    "Resolve TRAIN accession-to-assembly/GFF mappings with the now-verified Mycena sequence/label audit pattern.",
+    "Increase Basidiomycota TRAIN diversity; keep Mycena and Coccidioides development-only and Pseudomassariella unopened.",
+    "Before any future fit, predeclare F1 plus proper-score criteria; current F1 gain worsens Mycena Brier and is not uniform superiority.",
+    "Create TRAIN phase targets and partial-aware intron/boundary paths; Mycena4state export is validation only.",
+    "Train phase-aware heads, implement own structured decoder, then freeze pipeline before reserved assessment; save both best and last."
+  ],
+  "latest_execution": "artifacts/mycena_development_v1/execution_report.json",
+  "latest_recipe": "configs/research/gene_multicohort_v5.json",
+  "latest_documentation": "docs/Mycena_Development_and_Multicohort_v5.md",
+  "multigenus_continuation": {
+    "status": "COMPLETE_BOUNDED_MULTIGENUS_MIXED_CONTEXT_DEVELOPMENT",
+    "parameters": 3497170,
+    "train_genera": 3,
+    "train_windows": 1536,
+    "validation_windows": 32,
+    "primary_context_bp": 16384,
+    "secondary_context_bp": 32768,
+    "validation": {
+      "macro_f1": 0.7060912415317968,
+      "macro_brier": 0.09656407208085632,
+      "strand_f1": [
+        0.7206818803222368,
+        0.6915006027413569
+      ],
+      "strand_brier": [
+        0.1025822096055591,
+        0.09054593455615356
+      ],
+      "known_bases_per_strand": 507904,
+      "counts": [
+        [
+          90936,
+          28342,
+          42147,
+          346479
+        ],
+        [
+          69696,
+          26793,
+          35394,
+          376021
+        ]
+      ]
+    },
+    "validation_32k": {
+      "macro_f1": 0.7130927467876804,
+      "macro_brier": 0.09205317834567758,
+      "strand_f1": [
+        0.7337307402069018,
+        0.692454753368459
+      ],
+      "strand_brier": [
+        0.09723956219848695,
+        0.0868667944928682
+      ],
+      "known_bases_per_strand": 507904,
+      "counts": [
+        [
+          91884,
+          25490,
+          41199,
+          349331
+        ],
+        [
+          68275,
+          23832,
+          36815,
+          378982
+        ]
+      ]
+    },
+    "seconds": 109.73221066199994,
+    "own_bundle": "artifacts/gene_multigenus_v2/bundle",
+    "independent_test": false,
+    "full_gene_model": false,
+    "carbon_a_beaten": false
+  },
+  "latest_quality_recipe": "configs/research/gene_multicohort_v5.json",
+  "latest_architecture_comparison": {
+    "primary16kb_delta_recurrent_minus_control": 0.0019955111500121747,
+    "native32kb_control_better": true,
+    "comparison": "recipe-level, one seed, reused development, not substantial architecture win"
+  },
+  "expanded_training": {
+    "train_windows": 3584,
+    "train_genera": 9,
+    "steps_completed": 400,
+    "seconds": 144.822153221,
+    "best_step": 0,
+    "status": "NO_NEW_DEVELOPMENT_BEST_PARENT_RETAINED",
+    "last_unselected_checkpoint_saved": false,
+    "data_manifest": "configs/data/gene_expansion_downloads_v4.json"
+  },
+  "reserved_source_groups": {
+    "assessment_candidate": "Pseudomassariella",
+    "assessment_labels_read": false,
+    "development": "Mycena",
+    "development_consumed": true,
+    "independent_test_ready": false,
+    "all_carbon_upstream_train": true
+  },
+  "new_development_evidence": {
+    "genus": "Mycena",
+    "assembly": "GCF_014461135.1",
+    "selected_rows": 32,
+    "prefixes": 17,
+    "independent_genomes": 1,
+    "exact_reference_sequence_mismatches": 0,
+    "exact_reference_binary_cds_mismatches": 0,
+    "former_recurrent_native16_f1": 0.2815254005330551,
+    "native_carbon_a_f1": 0.9811028392396504,
+    "reserved_assessment_opened": false,
+    "homology_audited": false,
+    "source_is_carbon_a_training_corpus": true
+  },
+  "local_coding_phase_development_export": {
+    "path": "artifacts/mycena_development_v1/reference_audit_v2/coding_phase_targets.npz",
+    "classes": "0nonCDS,1/2/3codon positions,255ignore",
+    "partial_mask_separate": true,
+    "eligible_phase_chains": 13735,
+    "seven_state_gene_paths": false,
+    "used_for_gradient": false
+  }
+}

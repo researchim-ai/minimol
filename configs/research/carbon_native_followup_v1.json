@@ -1,0 +1,31 @@
+{
+  "schema": "minimol_carbon_native_followup_v1",
+  "status": "TWO_CPU_DIAGNOSTICS_COMPLETE_NATIVE_LONG_CONTEXT_PENDING",
+  "completed": [
+    "eight bacterial validation windows: domain-mismatched Carbon-A diagnostic",
+    "eight nuclear yeast midpoint windows from author eval/seen example: short-context diagnostic"
+  ],
+  "evidence": "artifacts/carbon_comparison_07dec/execution_report.json",
+  "next": [
+    {
+      "id": "carbon-a-native-pipeline",
+      "requires": "working GPU and separately frozen wall/memory budget",
+      "task": "documented long-context raw CDS tracks plus full gene/exon decoder on same author reference; distinguish SDPA vs FA2 and full-pipeline vs head metrics"
+    },
+    {
+      "id": "broader-matched-comparison",
+      "task": "freeze more assemblies/organisms and input contexts before fitting; document pretraining overlap; separate adapted matched-training track from frozen transfer"
+    },
+    {
+      "id": "carbon-x-native-tasks",
+      "task": "fixed DNA question schemas and prompts on source-backed variant/sequence tasks; score generation and conditional options separately; retain all failures"
+    },
+    {
+      "id": "external-agent-track",
+      "task": "supervised independent agent runs of the14artifact tasks with transcripts and usage receipts; Carbon-A alone is not a chat/coding agent"
+    }
+  ],
+  "new_training_this_stage": false,
+  "scored_cohorts_for_hpo": false,
+  "automatic_publication": false
+}
